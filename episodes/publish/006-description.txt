@@ -1,0 +1,49 @@
+Friday night, 4 December 2026, Bitcoin fell about 13% in roughly 35 minutes, to its lowest price in almost three years. Nobody hacked it. No key was stolen. For three days, the US government, Cloudflare's CEO and the biggest names in crypto had been talking about something AI labs had found in cryptography, and nobody would say what.
+
+Bitcoin has crashed like this before: China in 2013, 2017 and 2021, Mt. Gox, the pandemic, FTX. Every time, it came back. This video asks whether this time is the same, and lays out what is actually on the record: the joint NSA / CISA / ONCD statement, the posts that moved the market, the developers who sold, and what Bitcoin is doing about it (BIP-360 and the post-quantum signature drafts promised for January 2027).
+
+STATUS AS OF 5 DECEMBER 2026 (the date this video was made): no one has publicly shown a way to recover a Bitcoin private key, with AI or with a quantum computer. The US government says the discoveries do not present an immediate and widespread threat; it has not said what they are. BIP-360 is a draft. If any of this changes, we will update this description.
+
+DISCLOSURE: Anthropic, one of the companies in this story, makes the AI (Claude) that helps write this channel. We used only public, dated sources and quote Anthropic's own statements word for word.
+
+This is not financial advice. Nothing here is a recommendation to buy, sell or hold anything.
+
+Narrated by Thomas Archer, an AI presenter. Voice and graphics are synthetic.
+
+CHAPTERS
+0:00 Friday night
+1:04 Every time
+3:03 The one-way door
+4:25 The warning
+5:36 The sell-off
+7:13 Friday
+7:59 The fix
+9:11 Is this time the same?
+
+SOURCES
+[S1] Bitcoin price history and the 3–4 December 2026 moves: CoinMarketCap / CoinGecko historical data (approximate key points)
+[S2] People's Bank of China and four ministries, notice on Bitcoin risks, 5 December 2013 (Reuters)
+[S3] Mt. Gox suspends withdrawals and files for bankruptcy, February 2014 (Reuters, WSJ)
+[S4] PBoC and regulators ban initial coin offerings, 4 September 2017; exchange closures, September 2017
+[S5] China's State Council on Bitcoin mining, May 2021; FTX collapse, November 2022 (Reuters)
+[S6] bitcoindeaths.com (Bitcoin Obituaries, by 99Bitcoins), count as of 1 December 2026
+[S7] Peter Schiff on X: x.com/i/status/2128980441336025160 and x.com/i/status/2128470566286033167
+[S8] Scott Aaronson, Shtetl-Optimized, 25 November 2026; Anthropic and OpenAI proof announcements, November 2026
+[S9] Chamath Palihapitiya, essay, 27 November 2026
+[S10] Adam Back on X: x.com/i/status/2127006507699195963
+[S11] Anthropic, four papers and statement on lattice cryptography, 30 November 2026
+[S12] ONCD, NSA and CISA, joint statement, 2 December 2026; NSA guidance to national security system owners
+[S13] Cloudflare on X (joint industry statement): x.com/i/status/2128331729010115041
+[S14] Matthew Prince on X: x.com/i/status/2128329678633287903, x.com/i/status/2128333858798186982; deleted reply as captured by x.com/i/status/2128395243078979921
+[S15] BitPaine and Hunter Beast on X: x.com/i/status/2128356400552374419, x.com/i/status/2128358312773357768, x.com/i/status/2129029246412861460, x.com/i/status/2128698925788070169
+[S16] Elon Musk and Michael Saylor on X: x.com/i/status/2128373091260633307, x.com/i/status/2128496979781058717
+[S17] Financial Times (Criddle, Morris, Wilson), 3 December 2026
+[S18] Joint statement by nine Bitcoin developers, Delving Bitcoin, 3 December 2026, 21:22 UTC
+[S19] CoinGlass liquidation data, 4–5 December 2026
+[S20] Arkham "Satoshi Nakamoto" label, 50 BTC moved 5 December 2026 (block 30178 coins, early miner); Cointelegraph on X: x.com/i/status/2129169247372812734
+[S21] BeInCrypto, Willy Woo sells 80% of his bitcoin, 5 December 2026
+[S22] BIP-360 (Hunter Beast, Ethan Heilman, Isabel Foxen Duke), github.com/bitcoin/bips, merged as Draft 11 February 2026
+[S23] Estimates of coins with exposed public keys: ARK Invest (~6.9M BTC), Presidio Bitcoin (~6.5M BTC)
+[S24] NIST FIPS 205 (SLH-DSA): SLH-DSA-128s signature size 7,856 bytes; BIP-340 Schnorr signatures, 64 bytes
+
+#Bitcoin #Quantum #AI #Cryptography #Crypto

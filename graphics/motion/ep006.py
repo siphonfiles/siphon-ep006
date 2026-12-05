@@ -61,7 +61,7 @@ def build(tl):
     add(s("t8"), h, E.statement_v, v=3, line="Is this time the same?")
     c = card(h)
     add(h, c, S.black)
-    add(c, s("i1"), S.title_card, title="THE ONE-WAY DOOR")
+    add(c, s("i1"), S.title_card, title="THE LOCK")
 
     # ---------------- INTRO ----------------
     add(s("i1"), s("i2"), S.statement, line="Every claim has a source. They're all in the description.", color=S.GREY)
