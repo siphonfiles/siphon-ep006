@@ -25,7 +25,7 @@ p.inputs["Metallic"].default_value = 0.6
 oi = nt.nodes.new("ShaderNodeObjectInfo")
 em_in = p.inputs.get("Emission Color") or p.inputs.get("Emission")
 nt.links.new(oi.outputs["Color"], em_in)
-p.inputs["Emission Strength"].default_value = 5.0
+p.inputs["Emission Strength"].default_value = 2.6
 
 COLS, ROWS, GAP = 21, 10, 0.24
 cubes = []

@@ -75,12 +75,15 @@ for i, p in enumerate(H):
         for fr, v in ((f + 6, 0.0), (f + 10, 9.0), (f + 26, 2.5), (190, 2.5), (232, 0.0)):
             s.default_value = v
             s.keyframe_insert("default_value", frame=fr)
+        for fr, hid in ((1, True), (f + 6, False), (233, True)):
+            cyl.hide_render = hid
+            cyl.keyframe_insert("hide_render", frame=fr)
 
 # camera: slow push along the curve, then a pull back to show the whole thing
-cam, tgt = lib.camera((-1.0, -7.2, 0.6), (0.4, 0, 0.0), lens=38)
-lib.key(cam, "location", 1, (-1.6, -6.6, 0.9))
-lib.key(cam, "location", 160, (0.9, -6.0, 0.4))
-lib.key(cam, "location", F, (0.6, -9.6, 1.6))
+cam, tgt = lib.camera((-1.0, -9.5, 0.6), (0.4, 0, 0.0), lens=35)
+lib.key(cam, "location", 1, (-2.0, -9.0, 1.2))
+lib.key(cam, "location", 160, (1.0, -8.6, 0.6))
+lib.key(cam, "location", F, (0.6, -12.5, 2.0))
 lib.key(tgt, "location", 1, (-0.6, 0, 0.0))
 lib.key(tgt, "location", 160, (1.2, 0, 0.0))
 lib.key(tgt, "location", F, (0.5, 0, 0.0))

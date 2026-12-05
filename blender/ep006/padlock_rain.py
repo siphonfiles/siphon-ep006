@@ -89,7 +89,7 @@ st.instance_object = drop
 st.particle_size = 1.0
 st.use_rotations = False
 st.effector_weights.gravity = 0
-em.hide_render = True
+st.use_render_emitter = False
 sc.render.use_motion_blur = False
 
 # light: cold blue rim from behind, a soft key from the front left
@@ -97,9 +97,9 @@ lib.area_light((1.6, 2.4, 1.6), (math.radians(-65), 0, math.radians(150)), 2.5, 
 lib.area_light((-2.2, -2.6, 1.2), (math.radians(70), 0, math.radians(-40)), 3, 90, (0.85, 0.9, 1.0))
 lib.area_light((0, 1.5, 4), (math.radians(-20), 0, 0), 2, 120, (0.5, 0.7, 1.0))
 
-cam, tgt = lib.camera((0.3, -4.6, 0.7), (0, 0, 0.55), lens=50)
-lib.key(cam, "location", 1, (0.5, -4.9, 0.8))
-lib.key(cam, "location", F, (0.2, -4.0, 0.6))
+cam, tgt = lib.camera((0.3, -6.0, 1.0), (0, 0, 0.9), lens=45)
+lib.key(cam, "location", 1, (0.6, -6.6, 1.2))
+lib.key(cam, "location", F, (0.2, -5.4, 0.9))
 cam.data.dof.use_dof = True
 cam.data.dof.focus_object = body
 cam.data.dof.aperture_fstop = 2.2
