@@ -19,6 +19,7 @@ import scenes_ep006 as X  # noqa: E402
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 _IMG = os.path.join(ROOT, "illustrations", "ep006", "img")
 S.ILL_DIR = _IMG
+S.END_NOTE = "Sources in the description · Narrated by an AI voice"
 OUTSIDE = {"a14_blank_headstones", "c1_government_building", "c6_balcony_phone", "e1_rain_street", "g1_dawn_city",
            "g8_padlock_rain", "a12_island_penthouse"}
 # light sources per image (x, y in the 1920x1080 frame of the still, radius, mode): every light flickers (owner rule)
@@ -144,15 +145,12 @@ def build(tl):
     add(s("t8"), h, E.statement_v, v=3, line="Is this time the same?")
     c = card(h)
     add(h, c, S.black)
-    add(c, s("i1"), S.title_card, title="THE LOCK")
+    add(c, s("i3"), S.title_card, title="THE LOCK")
 
-    # ---------------- INTRO ----------------
-    add(s("i1"), s("i2"), S.statement, line="Every claim has a source. They're all in the description.", color=S.GREY)
-    add(s("i2"), s("i3"), E.explainer_v, v=0, name="A NOTE BEFORE WE START",
-        lines=[(0.3, "Anthropic is one of the companies in this story."),
-               (frac("i2", 0.45) - s("i2"), "Anthropic's AI helps write this channel.")])
+    # ---------------- INTRO (no self-introduction, no on-screen note: owner, 5 Dec 2026) ----------------
     c = card(e("i3"))
-    add(s("i3"), c, S.statement, line="As of 5 December 2026.", color=S.GREY)
+    add(s("i3"), c, E.explainer_v, v=0, name="AS OF 5 DECEMBER 2026",
+        lines=[(0.4, "Narrated by an AI voice."), (1.2, "Every claim is sourced. Sources in the description.")])
 
     # ---------------- ACT 1: EVERY TIME ----------------
     add(c, s("a1"), E.chapter_v, v=0, title="Every time", kicker="CHAPTER 1 · THIRTEEN YEARS OF CRASHES")
@@ -317,7 +315,7 @@ def build(tl):
     add(s("g7"), s("g8"), E.statement_v, v=0, line="This one is about trust in mathematics.", color=S.AMBER)
     IL(s("g8"), s("g9"), "g8_padlock_rain", "in", statement="Under $42,000. And no lock had been opened.")
     add(s("g9"), s("g10"), S.statement, line="If that changes, we'll update the description below.")
-    add(s("g10"), e("g10") + .6, S.statement, line="This was Siphon Files.", color=S.GREY)
+    add(s("g10"), e("g10") + .6, S.statement, line="This is Siphon Files.", color=S.GREY)
     add(e("g10") + .6, total, S.end_card)
 
     ins(s("a1"), frac("a1", 0.6), "a1_bank_grille", kicker="5 DECEMBER 2013 · CHINA'S CENTRAL BANK",

@@ -867,13 +867,16 @@ def timeline(ctx, t, d, points, title=None, source=None):
         source_tag(ctx, source, a)
 
 
+END_NOTE = "Sources in the description · Narrated by Thomas Archer, an AI presenter"
+
+
 def end_card(ctx, t, d):
     a = ease_in_out(prog(t, 0, 1.0))
     siphon_mark(ctx, 960, 330, 0.26, a)
     text(ctx, "SIPHON FILES", 960, 560, INK, a, align="center", size=64, tracking=6)
     text(ctx, "Follow the money. It always leaves a trail.", 960, 640, AMBER, a * prog(t, 0.6, 0.6),
          align="center", face=SERIF, size=44, italic=True)
-    text(ctx, "Sources in the description · Narrated by Thomas Archer, an AI presenter", 960, 930, GREY,
+    text(ctx, END_NOTE, 960, 930, GREY,
          a * prog(t, 1.0, 0.6), align="center", face=MONO, size=26, bold=False)
 
 

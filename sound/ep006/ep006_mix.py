@@ -1,5 +1,7 @@
 """Ep. 006 (the AI-cryptography scare, Bitcoin under $42k, 2-5 Dec 2026) sound plan, same engine as ep. 001-005.
-No Thomas on screen in this episode (owner, 5 Dec 2026): his voice narrates, music may run under any line.
+No Thomas on screen and no self-introduction in this episode (owner, 5 Dec 2026): the AI voice narrates; i1 and i2 (the Anthropic note) are not
+used, the disclosure stays in the description;
+and g10 is cut to "This is Siphon Files." (renders:audio/voice_ep006_g10.wav).
 
 Usage: python3 sound/ep006/ep006_mix.py <voice_dir> <out.wav>   (writes <out>.timeline.json too)
 """
@@ -32,7 +34,7 @@ P += [("voice", "t7"), ("hit",), ("pause", 0.6)]
 P += [("voice", "t8"), ("pause", 0.25), ("hit",), ("music", "fade")]
 P += [("pause", 1.4), ("drop",), ("card", 4.6)]                          # title
 # ---------------- INTRO (dry) ----------------
-P += V("i1", .5) + V("i2", .6) + [("voice", "i3"), ("hit",), ("pause", SECTION + .4)]
+P += [("voice", "i3"), ("hit",), ("pause", SECTION + .4)]
 # ---------------- ACT 1: EVERY TIME ----------------
 P += [("card", 2.4), ("level", "narration"), ("music", "pulse@3")] \
     + V("a1", .6) + V("a2", .6) + V("a3", .6) + [("voice", "a4"), ("hit",), ("pause", .7)] + V("a5", .9) \
