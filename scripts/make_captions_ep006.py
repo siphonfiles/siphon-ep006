@@ -35,6 +35,9 @@ R = [("thirteen percent", "13%"), ("thirty-five minutes", "35 minutes"), ("almos
      ("he replies: there are things worse than that.", "he replies: \"There are things worse than that.\""),
      ("Then he writes: do not ignore this. Yes, we were briefed on something. Yes, it's a big deal.",
       "Then he writes: \"Do not ignore this. Yes, we were briefed on something. Yes, it's a big deal.\""),
+     ("I'll be honest, he writes. I just sold also. I live on bitcoin, and I can't risk the volatility.",
+      "\"I'll be honest,\" he writes. \"I just sold also. I live on bitcoin, and I can't risk the volatility.\""),
+     ("Why now, he asks.", "\"Why now?\" he asks."),
      ("he wrote: assume anything", "he wrote: \"Assume anything"), ("elliptic curve cryptography.", "elliptic curve cryptography.\"")]
 TEXT = {}
 for d in json.load(open(os.path.join(ROOT, "sound/ep006/ep006_lines.json"))):
@@ -47,19 +50,35 @@ OUT = os.path.join(ROOT, "episodes/publish/006-captions-en.srt")
 MAX = 84
 
 
+def _balanced(p):
+    """Split a long sentence into the fewest pieces <= MAX, cutting at commas/colons when close to the
+    balanced point, otherwise at a space; no short widows."""
+    words = p.split(" ")
+    k = -(-len(p) // MAX)
+    while True:
+        target = len(p) / k
+        out, cur = [], ""
+        for w in words:
+            cand = (cur + " " + w).strip()
+            if cur and len(cand) > target + 12 and len(out) < k - 1:
+                out.append(cur)
+                cur = w
+            elif cur and cur.endswith((",", ":", ";")) and len(cur) >= target * 0.7 and len(out) < k - 1:
+                out.append(cur)
+                cur = w
+            else:
+                cur = cand
+        out.append(cur)
+        if all(len(x) <= MAX for x in out):
+            return out
+        k += 1
+
+
 def chunks(text):
-    parts = re.split(r"(?<=[.!?])\s+", text.strip())
+    parts = re.split(r"(?<=[.!?\"])\s+(?=[A-Z\"])", text.strip())
     out = []
     for p in parts:
-        while len(p) > MAX:
-            cut = max(p.rfind(", ", 0, MAX), p.rfind(": ", 0, MAX), p.rfind("; ", 0, MAX))
-            if cut < 20:
-                cut = p.rfind(" ", 0, MAX)
-            out.append(p[:cut + 1].strip())
-            p = p[cut + 1:].strip()
-        if p:
-            out.append(p)
-    # merge very short neighbours when they fit on one cue
+        out += _balanced(p) if len(p) > MAX else [p]
     merged = []
     for c in out:
         if merged and len(merged[-1]) + 1 + len(c) <= MAX and (len(c) < 30 or len(merged[-1]) < 30):
