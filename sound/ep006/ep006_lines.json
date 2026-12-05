@@ -345,6 +345,10 @@
   "thomas": false
  },
  {
+  "id": "e4b",
+  "text": "By Saturday afternoon, Bitcoin is below forty-one thousand dollars. Its lowest price since January twenty twenty-four."
+ },
+ {
   "id": "e5",
   "text": "It wasn't Satoshi. A developer traced the coins to an early miner. And Cointelegraph reported that Arkham said its system had been hacked, to add fake Satoshi labels.",
   "thomas": false
@@ -436,7 +440,7 @@
  },
  {
   "id": "g8",
-  "text": "Friday night, Bitcoin fell under forty-two thousand dollars. And no lock had been opened.",
+  "text": "By Saturday, Bitcoin had fallen below forty-one thousand dollars. And no lock had been opened.",
   "thomas": false
  },
  {

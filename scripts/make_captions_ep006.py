@@ -7,7 +7,8 @@ import os
 import re
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-R = [("thirteen percent", "13%"), ("thirty-five minutes", "35 minutes"), ("almost three years", "almost 3 years"),
+R = [("forty-one thousand dollars", "$41,000"), ("January twenty twenty-four", "January 2024"),
+     ("thirteen percent", "13%"), ("thirty-five minutes", "35 minutes"), ("almost three years", "almost 3 years"),
      ("forty-two thousand dollars", "$42,000"), ("forty-two thousand", "$42,000"),
      ("December the fifth, twenty twenty-six", "5 December 2026"),
      ("Thirteen years ago today, on December the fifth, twenty thirteen", "13 years ago today, on 5 December 2013"),

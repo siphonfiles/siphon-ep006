@@ -108,7 +108,7 @@ def blank(ctx, t, d, **p):
 
 
 def nxt_after(lst, after):
-    return min(x for x in lst if x >= after - 1e-6)
+    return min(x for x in lst if x >= after - 0.05)
 
 
 def build(tl):
@@ -158,7 +158,7 @@ def build(tl):
        line="Bitcoin falls 13% in about 35 minutes.", source="[S1]")
     c = card(e("t2"))
     add(s("t2"), c, E.statement_v, v=0, line="Its lowest price in almost three years.")
-    add(c, s("t3"), E.big_number_v, v=0, value=41666, prefix="$", suffix="", caption="4 DECEMBER 2026 · THE LOW",
+    add(c, s("t3"), E.big_number_v, v=0, value=41666, prefix="$", suffix="", caption="FRIDAY NIGHT · 4 DECEMBER 2026",
         count_for=0.9, source="[S1]")
     CL(s("t3"), s("t4"), "padlock_turn", statement="Nobody hacked it. No key was stolen.")
     IL(s("t4"), s("t5"), "t4_coat_hook_empty", "left", statement="Some of the people who built it had already sold.")
@@ -300,8 +300,10 @@ def build(tl):
         count_for=0.8, source="[S1]")
     add(s("e3"), s("e4"), S.big_number, value=4, prefix="≈ $", suffix=" BILLION",
         caption="leveraged bets liquidated in a day", count_for=1.0, source="[S19]")
-    add(s("e4"), s("e5"), E.address_card, addr="50 BTC", label="ARKHAM LABEL · “SATOSHI NAKAMOTO”",
+    add(s("e4"), s("e4b"), E.address_card, addr="50 BTC", label="ARKHAM LABEL · “SATOSHI NAKAMOTO”",
         note="SATURDAY 5 DECEMBER · MOVED", source="[S20]")
+    add(s("e4b"), s("e5"), E.countdown_v, v=1, label="< $41,000",
+        sub="SATURDAY 5 DECEMBER · LOWEST SINCE JANUARY 2024", source="[S25]")
     post(s("e5"), s("e6"), "13_cointelegraph_arkham_fake_labels_2129169247372812734.png", kicker="COINTELEGRAPH · ON X",
          source="[S20]")
     c = card(e("e6")) if any(x > e("e6") for x in cards) else e("e6") + 1.2
@@ -342,11 +344,11 @@ def build(tl):
     add(s("g6"), s("g7"), S.dominoes, labels=["EXCHANGES", "GOVERNMENTS", "FOUNDERS"])
     add(s("g7"), s("g8"), E.statement_v, v=0, line="This one is about trust in mathematics.", color=S.AMBER)
     if X.have_clip("padlock_rain"):
-        CL(s("g8"), s("g9"), "padlock_rain", fo=0.0, statement="Under $42,000. And no lock had been opened.")
+        CL(s("g8"), s("g9"), "padlock_rain", fo=0.0, statement="Below $41,000. And no lock had been opened.")
         CL(s("g9"), s("g10"), "padlock_rain", start=s("g9") - s("g8"), fi=0.0,
            statement="If that changes, we'll update the description below.")
     else:
-        IL(s("g8"), s("g9"), "g8_padlock_rain", "in", statement="Under $42,000. And no lock had been opened.")
+        IL(s("g8"), s("g9"), "g8_padlock_rain", "in", statement="Below $41,000. And no lock had been opened.")
         add(s("g9"), s("g10"), S.statement, line="If that changes, we'll update the description below.")
     add(s("g10"), e("g10") + .6, S.statement, line="This is Siphon Files.", color=S.GREY)
     add(e("g10") + .6, total, S.end_card)

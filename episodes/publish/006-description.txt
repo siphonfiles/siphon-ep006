@@ -2,7 +2,7 @@ Friday night, 4 December 2026, Bitcoin fell about 13% in roughly 35 minutes, to 
 
 Bitcoin has crashed like this before: China in 2013, 2017 and 2021, Mt. Gox, the pandemic, FTX. Every time, it came back. This video asks whether this time is the same, and lays out what is actually on the record: the joint NSA / CISA / ONCD statement, the posts that moved the market, the developers who sold, and what Bitcoin is doing about it (BIP-360 and the post-quantum signature drafts promised for January 2027).
 
-STATUS AS OF 5 DECEMBER 2026 (the date this video was made): no one has publicly shown a way to recover a Bitcoin private key, with AI or with a quantum computer. The US government says the discoveries do not present an immediate and widespread threat; it has not said what they are. BIP-360 is a draft. If any of this changes, we will update this description.
+STATUS AS OF 5 DECEMBER 2026 (the date this video was made): on Saturday 5 December Bitcoin traded below $41,000, its lowest price since January 2024. no one has publicly shown a way to recover a Bitcoin private key, with AI or with a quantum computer. The US government says the discoveries do not present an immediate and widespread threat; it has not said what they are. BIP-360 is a draft. If any of this changes, we will update this description.
 
 DISCLOSURE: Anthropic, one of the companies in this story, makes the AI (Claude) that helps write this channel. We used only public, dated sources and quote Anthropic's own statements word for word.
 
@@ -44,6 +44,7 @@ SOURCES
 [S21] BeInCrypto, Willy Woo sells 80% of his bitcoin, 5 December 2026
 [S22] BIP-360 (Hunter Beast, Ethan Heilman, Isabel Foxen Duke), github.com/bitcoin/bips, merged as Draft 11 February 2026
 [S23] Estimates of coins with exposed public keys: ARK Invest (~6.9M BTC), Presidio Bitcoin (~6.5M BTC)
+[S25] Reuters, "Bitcoin down 13.8% at $41,399", 5 December 2026, 13:05 GMT; PANews / OKX market data, BTC below $41,000, 5 December 2026
 [S24] NIST FIPS 205 (SLH-DSA): SLH-DSA-128s signature size 7,856 bytes; BIP-340 Schnorr signatures, 64 bytes
 
 #Bitcoin #Quantum #AI #Cryptography #Crypto

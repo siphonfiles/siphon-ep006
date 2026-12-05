@@ -59,7 +59,7 @@ P += [("card", 2.4), ("track", "vault_run"), ("level", "key"), ("music", "full@3
     + V("d12", .8) + V("d13", SECTION)
 # ---------------- ACT 5: FRIDAY ----------------
 P += [("hit",), ("card", 3.0)] + V("e1", .7) + [("voice", "e2"), ("hit",), ("pause", .3), ("card", 2.0)] \
-    + V("e3", .8) + V("e4", .8) + [("voice", "e5"), ("hit",), ("pause", .9)] + V("e6", SECTION)
+    + V("e3", .8) + V("e4", .6) + V("e4b", .8) + [("voice", "e5"), ("hit",), ("pause", .9)] + V("e6", SECTION)
 # ---------------- ACT 6: THE FIX ----------------
 P += [("card", 2.8), ("track", "memory_piano"), ("level", "feature"), ("music", "full@3")] \
     + V("f1", .7) + V("f2", .8) + V("f3", .8) + V("f4", .7) + V("f5", .8) + [("voice", "f6"), ("hit",), ("pause", .8)] \
