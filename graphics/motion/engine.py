@@ -93,6 +93,20 @@ elif THEME == "ep005":
     MONO = os.environ.get("SIPHON_MONO", "Noto Sans Mono")
     SERIF = os.environ.get("SIPHON_SERIF", "Source Serif 4")
 
+# SIPHON_THEME=ep006 (AI cryptography scare, "the lock"): near-black slate background, electric-blue accent,
+# red only for the crashes; backdrop: the faint curve y^2 = x^3 + 7 with a point walking along it and slow
+# columns of hex digits. Oswald (OFL, downloaded) / JetBrains Mono / Noto Serif, Lato / Lora as fallbacks.
+elif THEME == "ep006":
+    BG = (0x0B / 255, 0x0E / 255, 0x13 / 255)
+    AMBER = (0x4C / 255, 0x9B / 255, 0xFF / 255)
+    INK = (0xEC / 255, 0xEF / 255, 0xF4 / 255)
+    GREY = (0x84 / 255, 0x8E / 255, 0x9C / 255)
+    DIM = (0x1A / 255, 0x21 / 255, 0x2B / 255)
+    RED = (0xFF / 255, 0x4A / 255, 0x4F / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Oswald")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
 
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
@@ -433,6 +447,50 @@ def backdrop_book(ctx, t):
     ctx.restore()
 
 
+def backdrop_curve(ctx, t):
+    """ep006 backdrop: the elliptic curve y^2 = x^3 + 7 drawn faintly on the right, a point walking along it,
+    and slow columns of hex digits drifting down on the left."""
+    import random as _r
+    ctx.save()
+    cx, cy, sx, sy = W - 520, H / 2, 95.0, 60.0
+    for sign in (1, -1):
+        ctx.new_path()
+        first = True
+        x = -1.913
+        while x < 4.2:
+            y = sign * math.sqrt(max(x ** 3 + 7, 0))
+            px, py = cx + x * sx, cy - y * sy
+            if first:
+                ctx.move_to(px, py)
+                first = False
+            else:
+                ctx.line_to(px, py)
+            x += 0.01
+        ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.08)
+        ctx.set_line_width(2)
+        ctx.stroke()
+    u = (t / 14.0) % 2.0
+    xx = -1.9 + 6.0 * (u if u < 1 else 2 - u)
+    yy = math.sqrt(max(xx ** 3 + 7, 0)) * (1 if int(t / 28.0) % 2 == 0 else -1)
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.22)
+    ctx.arc(cx + xx * sx, cy - yy * sy, 5, 0, 2 * math.pi)
+    ctx.fill()
+    rnd = _r.Random(6)
+    ctx.select_font_face("monospace", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
+    ctx.set_font_size(18)
+    for col in range(9):
+        x = 40 + col * 46
+        speed = rnd.uniform(14, 30)
+        off = (t * speed + rnd.uniform(0, 400)) % 1300
+        chars = [rnd.choice("0123456789abcdef") for _ in range(30)]
+        for k, ch in enumerate(chars):
+            y = (off + k * 44) % 1300 - 100
+            ctx.set_source_rgba(0.6, 0.7, 0.85, 0.035)
+            ctx.move_to(x, y)
+            ctx.show_text(ch)
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -453,6 +511,8 @@ def _render_frame(i):
         backdrop_signal(ctx, t)
     elif THEME == "ep005":
         backdrop_book(ctx, t)
+    elif THEME == "ep006":
+        backdrop_curve(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()

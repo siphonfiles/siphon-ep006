@@ -1,0 +1,286 @@
+"""Episode 006 (the AI-cryptography scare and Bitcoin under $42,000, 2-5 Dec 2026) visuals, cut to the sound
+timeline from sound/ep006/ep006_mix.py. No Thomas on screen (owner, 5 Dec 2026): code graphics + captured X posts.
+
+Usage:
+  python3 ep006.py <timeline.json> <audio|none> <out.mp4> [--still T out.png ...] [--from S --to E]
+No card design is used twice (owner rule, 24 Nov 2026): see check_unique().
+"""
+import json
+import sys
+import os
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import engine  # noqa: E402
+import scenes as S  # noqa: E402
+import scenes_ep005 as E  # noqa: E402
+import scenes_ep006 as X  # noqa: E402
+
+
+def blank(ctx, t, d, **p):
+    """Nothing but the theme backdrop."""
+
+
+def nxt_after(lst, after):
+    return min(x for x in lst if x >= after - 1e-6)
+
+
+def build(tl):
+    ev = tl["events"]
+    v = {e["id"]: (e["t"], e["t"] + e["dur"]) for e in ev if e["kind"] == "voice"}
+    hits = [e["t"] for e in ev if e["kind"] == "hit"]
+    cards = [e["t"] for e in ev if e["kind"] == "card"]
+    total = tl["total"]
+    T = []
+
+    def add(a, b, fn, **p):
+        if b - a > 0.02:
+            T.append((a, b, fn, p))
+
+    s = lambda k: v[k][0]
+    e = lambda k: v[k][1]
+    frac = lambda k, f: v[k][0] + f * (v[k][1] - v[k][0])
+    rel = lambda k, base: s(k) - base
+    card = lambda after: nxt_after(cards, after)
+
+    def post(a, b, img, **p):
+        add(a, b, X.x_post, img=img, **p)
+
+    # ---------------- TEASER ----------------
+    add(0.0, s("t2"), S.kinetic, line="Friday night. Bitcoin falls 13% in about 35 minutes.", highlight=("13%",),
+        cut=False, source="[S1]")
+    c = card(e("t2"))
+    add(s("t2"), c, E.statement_v, v=0, line="Its lowest price in almost three years.")
+    add(c, s("t3"), E.big_number_v, v=0, value=41666, prefix="$", suffix="", caption="4 DECEMBER 2026 · THE LOW",
+        count_for=0.9, source="[S1]")
+    add(s("t3"), s("t4"), S.statement, line="Nobody hacked it. No key was stolen. No coin was taken.")
+    add(s("t4"), s("t5"), E.statement_v, v=1, line="Some of the people who built it had already sold.")
+    add(s("t5"), s("t6"), E.statement_v, v=2, line="AI had found something. Nobody would say what.")
+    add(s("t6"), s("t7"), S.statement, line="Every time before, it came back.", color=S.GREY)
+    add(s("t7"), s("t8"), S.statement, line="So this week, people asked a different question.")
+    h = nxt_after(hits, e("t8"))
+    add(s("t8"), h, E.statement_v, v=3, line="Is this time the same?")
+    c = card(h)
+    add(h, c, S.black)
+    add(c, s("i1"), S.title_card, title="THE ONE-WAY DOOR")
+
+    # ---------------- INTRO ----------------
+    add(s("i1"), s("i2"), S.statement, line="Every claim has a source. They're all in the description.", color=S.GREY)
+    add(s("i2"), s("i3"), E.explainer_v, v=0, name="A NOTE BEFORE WE START",
+        lines=[(0.3, "Anthropic is one of the companies in this story."),
+               (frac("i2", 0.45) - s("i2"), "Anthropic's AI helps write this channel.")])
+    c = card(e("i3"))
+    add(s("i3"), c, S.statement, line="As of 5 December 2026.", color=S.GREY)
+
+    # ---------------- ACT 1: EVERY TIME ----------------
+    add(c, s("a1"), E.chapter_v, v=0, title="Every time", kicker="CHAPTER 1 · THIRTEEN YEARS OF CRASHES")
+    b0 = s("a1")
+    steps = [
+        (0.3, 0, "DECEMBER 2013 · ABOUT $1,150", "5 DEC · CHINA'S CENTRAL BANK STEPS IN", False),
+        (rel("a2", b0) + 1.5, 1, "ABOUT HALF, IN WEEKS", "DECEMBER 2013", True),
+        (rel("a3", b0), 2, "FEBRUARY 2014 · MT. GOX", "WITHDRAWALS STOP · THEN COLLAPSE", False),
+        (rel("a4", b0), 3, "JANUARY 2015 · UNDER $200", "ABOUT −85%", True),
+        (rel("a5", b0), 4, "2017 · A NEW HIGH", "", False),
+        (rel("a6", b0), 6, "SEPTEMBER 2017 · CHINA", "TOKEN SALES BANNED · ABOUT −40%", True),
+        (rel("a7", b0), 7, "DECEMBER 2017 · NEARLY $20,000", "", False),
+        (rel("a8", b0), 8, "DECEMBER 2018 · −84%", "", True),
+        (rel("a9", b0), 10, "MARCH 2020 · A PANDEMIC", "ABOUT HALF IN A DAY", True),
+        (rel("a10", b0), 11, "END OF 2020 · ABOVE $20,000", "", False),
+        (rel("a11", b0), 13, "MAY 2021 · CHINA BANS MINING", "BITCOIN HALVES", True),
+        (rel("a12", b0), 15, "NOVEMBER 2022 · FTX", "ABOUT $15,500 · −77%", True),
+        (rel("a13", b0), 16, "MARCH 2024 · A NEW RECORD", "16 MONTHS LATER", False),
+    ]
+    add(b0, s("a14"), X.btc_history, steps=steps, source="[S1–S5]")
+    add(s("a14"), s("a15"), X.death_counter, source="[S6]")
+    add(s("a15"), s("a16"), E.statement_v, v=2, line="The most frequent name on the list: Peter Schiff.", color=S.GREY)
+    post(s("a16"), s("a17"), "07_schiff_hodlers_denial_2128980441336025160.png", kicker="PETER SCHIFF · ON X · THIS WEEK",
+         source="[S7]")
+    add(s("a17"), s("a18"), S.statement, line="So what is different this time? Not the size of the fall.")
+    add(s("a18"), s("a19"), X.drawdowns, title="PEAK TO BOTTOM · APPROXIMATE", source="[S1]",
+        rows=[("2014–15", 85, "MT. GOX", False), ("2018", 84, "", False), ("2022", 77, "FTX", False),
+              ("NOW", 67, "FROM ≈ $126K", True)])
+    add(s("a19"), s("a20"), E.statement_v, v=0, line="What is different is the target.", color=S.AMBER)
+    c = card(e("a20"))
+    add(s("a20"), c, E.explainer_v, v=3, name="WHAT EACH CRASH HIT",
+        lines=[(0.3, "An exchange"), (0.9, "A government"), (1.5, "A fraud"),
+               (frac("a20", 0.62) - s("a20"), "This time: the maths that guards every coin")])
+
+    # ---------------- ACT 2: THE ONE-WAY DOOR ----------------
+    add(c, s("b1"), E.chapter_v, v=1, title="The one-way door", kicker="CHAPTER 2 · THE MATHS")
+    add(s("b1"), s("b3"), X.one_way_door, back_at=rel("b2", s("b1")) + 2.4)
+    add(s("b3"), s("b4"), E.explainer_v, v=1, name="THE OLD THREAT",
+        lines=[(0.3, "Quantum computers"), (frac("b3", 0.55) - s("b3"), "Not yet built at the size needed")])
+    h = nxt_after(hits, e("b4"))
+    add(s("b4"), s("b5"), E.statement_v, v=1, line="Autumn 2026. A second name: AI.", color=S.AMBER)
+    add(s("b5"), s("b6"), E.explainer_v, v=4, name="NOVEMBER 2026", source="[S8]",
+        lines=[(0.3, "Anthropic · OpenAI"), (1.2, "Each: a claimed proof"), (2.2, "A problem open since the 1970s")])
+    add(s("b6"), s("b7"), E.quote_v, v=1, quote="…virtually certain… sitting on bombshells.",
+        who="SCOTT AARONSON · BLOG · 25 NOVEMBER 2026", source="[S8]")
+    add(s("b7"), s("b8"), E.quote_v, v=2, quote="Will Bitcoin inevitably go to zero?",
+        who="CHAMATH PALIHAPITIYA · ESSAY · 27 NOVEMBER 2026 · THE QUESTION, IN SUBSTANCE", source="[S9]")
+    c = card(e("b8"))
+    add(s("b8"), c, S.statement, line="Adam Back. Cited in the Bitcoin white paper.", color=S.GREY)
+    post(c, s("b9"), "12_adamback_sky_not_falling_2127006507699195963.png", kicker="ADAM BACK · ON X",
+         source="[S10]", mark=(0.3, 0.62))
+    add(s("b9"), s("b10"), E.explainer_v, v=5, name="ANTHROPIC · 30 NOVEMBER", source="[S11]",
+        lines=[(0.3, "Four papers"), (1.4, "A theoretical attack"),
+               (frac("b9", 0.5) - s("b9"), "On the maths behind the new post-quantum standards")])
+    add(s("b10"), s("b11"), E.quote_v, v=3,
+        quote="…do not have practical, real-world consequences for today's security systems.",
+        who="ANTHROPIC · 30 NOVEMBER 2026", source="[S11]")
+    add(s("b11"), s("c1"), S.statement, line="Almost nobody quoted that sentence.")
+
+    # fix: chapter 3 card sits between b11 and c1 (move the statement end to the card)
+    T.pop()
+    c = card(e("b11"))
+    add(s("b11"), c, S.statement, line="Almost nobody quoted that sentence.")
+
+    # ---------------- ACT 3: THE WARNING ----------------
+    add(c, s("c1"), E.chapter_v, v=2, title="The warning", kicker="CHAPTER 3 · 2 DECEMBER 2026")
+    add(s("c1"), s("c2"), E.explainer_v, v=2, name="JOINT STATEMENT", source="[S12]",
+        lines=[(0.3, "NSA"), (0.8, "CISA"), (1.3, "White House cyber office")])
+    add(s("c2"), s("c3"), E.quote_v, v=4,
+        quote="…discoveries that impact the security of some cryptography currently in use.",
+        who="NSA · CISA · ONCD · 2 DECEMBER 2026", source="[S12]")
+    c = card(e("c3"))
+    add(s("c3"), c, S.statement, line="It names no algorithm.")
+    add(c, s("c4"), E.quote_v, v=5, quote="…do not present an immediate and widespread threat.",
+        who="NSA · CISA · ONCD · 2 DECEMBER 2026", source="[S12]")
+    add(s("c4"), s("c5"), E.countdown_v, v=0, label="NOW", sub="NSA · NATIONAL SECURITY SYSTEMS · MOVE TO POST-QUANTUM")
+    post(s("c5"), s("c6"), "14_cloudflare_joint_statement_2128331729010115041.png", kicker="CLOUDFLARE · ON X",
+         source="[S13]")
+    add(s("c6"), s("c7"), E.clock_card, time_s="2 DEC", label="CALIFORNIA · THAT EVENING",
+        sub="MATTHEW PRINCE · CLOUDFLARE CEO · ON X", source="[S14]")
+    post(s("c7"), s("c8"), "03_zarv_deleted_tweet_2128395243078979921.png", side="left",
+         caption="“There are things worse than that.” Later deleted.", source="[S14]")
+    post(s("c8"), s("c9"), "01_prince_briefed_2128329678633287903.png", kicker="MATTHEW PRINCE · ON X", source="[S14]")
+    post(s("c9"), s("c10"), "02_prince_assume_rsa_ecc_2128333858798186982.png", side="right",
+         caption="RSA. Or elliptic curves.", source="[S14]")
+    h = nxt_after(hits, e("c10"))
+    c = card(h)
+    add(s("c10"), c, S.statement, line="Bitcoin's signatures use elliptic curves.", color=S.RED)
+
+    # ---------------- ACT 4: THE SELL-OFF ----------------
+    add(c, s("d1"), E.chapter_v, v=3, title="The sell-off", kicker="CHAPTER 4 · 3 DECEMBER 2026")
+    add(s("d1"), s("d2"), E.big_number_v, v=1, value=14, prefix="−", suffix="%", caption="THURSDAY · TO ABOUT $50,800",
+        count_for=1.0, source="[S1]")
+    post(s("d2"), s("d3"), "08_bitpaine_sold_half_2128356400552374419.png", kicker="BIT PAINE · ON X", source="[S15]")
+    add(s("d3"), s("d5"), S.code_names, title="WHO IS REPLYING", source="[S22]",
+        rows=[("HUNTER BEAST", "CO-AUTHOR OF BIP-360"), ("BIP-360", "WRITTEN TO PROTECT BITCOIN FROM QUANTUM ATTACKS")])
+    post(s("d5"), s("d6"), "09_hunterbeast_sold_2128358312773357768.png", kicker="HUNTER BEAST · ON X", source="[S15]")
+    post(s("d6"), s("d7"), "10_hunterbeast_why_sold_2129029246412861460.png", kicker="TWO DAYS LATER", source="[S15]")
+    add(s("d7"), s("d8"), S.statement, line="Coins from Bitcoin's earliest days start to move.", color=S.GREY)
+    post(s("d8"), s("d9"), "11_hunterbeast_p2pk_moving_2128698925788070169.png", side="left",
+         caption="“Why now?”", source="[S15]")
+    post(s("d9"), s("d10"), "04_musk_safe_for_now_2128373091260633307.png", kicker="ELON MUSK · ON X", source="[S16]")
+    post(s("d10"), s("d11"), "05_saylor_no_practical_attack_2128496979781058717.png", kicker="MICHAEL SAYLOR · ON X",
+         source="[S16]")
+    post(s("d11"), s("d12"), "06_schiff_digital_gold_2128470566286033167.png", kicker="PETER SCHIFF · ON X",
+         source="[S7]")
+    add(s("d12"), s("d13"), S.dossier, stamp="DID NOT BREAK\nRSA-2048", source="[S17]",
+        lines=[(0.3, "FINANCIAL TIMES · 3 DEC"), (1.2, "Source: OpenAI, Anthropic"),
+               (frac("d12", 0.6) - s("d12"), "Two people familiar")])
+    c = card(e("d13"))
+    add(s("d13"), c, S.checklist, title="NINE BITCOIN DEVELOPERS · 3 DECEMBER", source="[S18]",
+        items=[(0.3, "A joint statement"), (frac("d13", 0.45) - s("d13"), "Post-quantum signatures: top priority")])
+
+    # ---------------- ACT 5: FRIDAY ----------------
+    add(c, s("e1"), E.chapter_scan, v=0, title="Friday", kicker="CHAPTER 5 · 4 DECEMBER 2026")
+    add(s("e1"), s("e2"), E.countdown_v, v=1, label="$50,000", sub="FRIDAY · BROKEN")
+    c = card(e("e2"))
+    add(s("e2"), c, X.price_drop, start=47900, low=41666, minutes=35, source="[S1]")
+    add(c, s("e3"), E.big_number_v, v=2, value=41666, prefix="$", suffix="", caption="−13% · ABOUT 35 MINUTES",
+        count_for=0.8, source="[S1]")
+    add(s("e3"), s("e4"), S.big_number, value=4, prefix="≈ $", suffix=" BILLION",
+        caption="leveraged bets liquidated in a day", count_for=1.0, source="[S19]")
+    add(s("e4"), s("e5"), E.address_card, addr="50 BTC", label="ARKHAM LABEL · “SATOSHI NAKAMOTO”",
+        note="SATURDAY 5 DECEMBER · MOVED", source="[S20]")
+    post(s("e5"), s("e6"), "13_cointelegraph_arkham_fake_labels_2129169247372812734.png", kicker="COINTELEGRAPH · ON X",
+         source="[S20]")
+    c = card(e("e6")) if any(x > e("e6") for x in cards) else e("e6") + 1.2
+    add(s("e6"), c, S.statement, line="Willy Woo: sold 80% of his bitcoin.", color=S.GREY)
+
+    # ---------------- ACT 6: THE FIX ----------------
+    add(c, s("f1"), E.chapter_scan, v=1, title="The fix", kicker="CHAPTER 6 · WHAT BITCOIN IS DOING")
+    add(s("f1"), s("f2"), S.question, q="So what is Bitcoin doing about it?")
+    add(s("f2"), s("f3"), E.status_board, title="BIP-360 · AS OF 5 DECEMBER 2026", source="[S22]",
+        rows=[("WHAT", "A new output type"), ("PUBLIC KEY", "Hidden until spent"), ("ADDED", "February 2026"),
+              ("STATUS", "Draft")])
+    add(s("f3"), s("f4"), S.timeline, title="NINE DEVELOPERS · DRAFTS BY END OF JANUARY 2027", source="[S18]",
+        points=[("1", "A post-quantum signature"), ("2", "A way to use it in scripts"), ("3", "A new output type")])
+    add(s("f4"), s("f5"), S.explainer, name="Hash-based", source="[S18]",
+        lines=[(0.4, "signatures"), (frac("f4", 0.5) - s("f4"), "the same family of maths as Bitcoin mining")])
+    add(s("f5"), s("f6"), X.sig_bytes, source="[S24]")
+    h = nxt_after(hits, e("f6"))
+    add(s("f6"), s("f7"), S.statement, line="No upgrade can move a coin. Its owner has to.")
+    add(s("f7"), s("f8"), X.exposed_coins, sat_at=frac("f7", 0.7) - s("f7"), source="[S23]")
+    add(s("f8"), s("f9"), E.statement_v, v=1, line="Nobody knows how many will ever be moved.", color=S.GREY)
+    c = card(e("f9"))
+    add(s("f9"), c, E.post_card, v=0, when="3 DEC 2026", who="NINE BITCOIN DEVELOPERS · DELVING BITCOIN",
+        lines=[(0.3, "Adoption “will depend on Bitcoin's users"), (1.4, "like any other proposal.”")], source="[S18]")
+
+    # ---------------- FINALE ----------------
+    add(c, s("g1"), E.chapter_v, v=4, title="Is this time the same?", kicker="AS OF 5 DECEMBER 2026")
+    add(s("g1"), s("g2"), S.statement, line="So, is this time the same?", color=S.GREY)
+    add(s("g2"), s("g6"), X.record_board, title="ON THE RECORD · AS OF 5 DECEMBER 2026", source="[S12][S18][S22]",
+        rows=[(rel("g3", s("g2")), "A BITCOIN KEY RECOVERED · AI OR QUANTUM", "Not shown", S.INK),
+              (rel("g4", s("g2")), "THE US GOVERNMENT · THE THREAT", "Not immediate", S.INK),
+              (frac("g4", 0.6) - s("g2"), "THE US GOVERNMENT · WHAT WAS FOUND", "Not said", S.RED),
+              (rel("g5", s("g2")), "BITCOIN · THE FIX", "On paper, not on the network", S.AMBER)])
+    add(s("g6"), s("g7"), S.dominoes, labels=["EXCHANGES", "GOVERNMENTS", "FOUNDERS"])
+    add(s("g7"), s("g8"), E.statement_v, v=0, line="This one is about trust in mathematics.", color=S.AMBER)
+    add(s("g8"), s("g9"), S.statement, line="Under $42,000. And no lock had been opened.")
+    add(s("g9"), s("g10"), S.statement, line="If that changes, we'll update the description below.")
+    add(s("g10"), e("g10") + .6, S.statement, line="This was Siphon Files.", color=S.GREY)
+    add(e("g10") + .6, total, S.end_card)
+
+    T.sort(key=lambda x: x[0])
+    check_unique(T)
+    check_no_flash(T)
+    return T, total
+
+
+def check_unique(T):
+    designs = [(fn.__name__, p.get("v")) for a, b, fn, p in T
+               if fn not in (S.statement, S.black, E.statement_v, X.x_post, blank)]
+    dd = sorted({d for d in designs if designs.count(d) > 1}, key=str)
+    imgs = [p["img"] for a, b, fn, p in T if fn is X.x_post]
+    di = sorted({i for i in imgs if imgs.count(i) > 1})
+    if dd or di:
+        raise SystemExit(f"REPEAT: designs {dd} posts {di}")
+
+
+def check_no_flash(T):
+    bad = [(round(a, 2), round(b, 2), fn.__name__) for a, b, fn, p in T
+           if b - a < 1.0 and fn is not S.black and fn is not blank]
+    if bad:
+        raise SystemExit(f"FLASH: scenes shorter than 1 s at {bad} - fix the cut before rendering")
+    T2 = sorted(T, key=lambda x: x[0])
+    for (a1, b1, f1, _), (a2, b2, f2, _) in zip(T2, T2[1:]):
+        if a2 < b1 - 0.05:
+            raise SystemExit(f"OVERLAP: {f1.__name__} {a1:.2f}-{b1:.2f} and {f2.__name__} {a2:.2f}")
+
+
+def main():
+    args = sys.argv[1:]
+    tl = json.load(open(args[0]))
+    T, total = build(tl)
+    if "--still" in args:
+        i = args.index("--still")
+        for k in range(i + 1, len(args), 2):
+            if args[k].startswith("--"):
+                break
+            engine.still(T, float(args[k]), args[k + 1])
+            print("still", args[k], args[k + 1])
+        return
+    frames = None
+    if "--from" in args:
+        a = float(args[args.index("--from") + 1])
+        b = float(args[args.index("--to") + 1])
+        frames = range(int(a * engine.FPS), int(min(b, total) * engine.FPS))
+    audio = None if args[1] == "none" else args[1]
+    engine.render(T, total, args[2], audio=audio, frames=frames)
+    print("wrote", args[2])
+
+
+if __name__ == "__main__":
+    main()
