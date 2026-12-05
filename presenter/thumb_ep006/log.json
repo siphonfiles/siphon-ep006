@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "thomas",
+    "name": "skeptic",
+    "seconds": 45.5,
+    "file": "presenter/thumb_ep006/thomas_skeptic.png"
+  },
+  {
+    "kind": "thomas",
+    "name": "stunned",
+    "seconds": 40.0,
+    "file": "presenter/thumb_ep006/thomas_stunned.png"
+  },
+  {
+    "kind": "bg",
+    "name": "coin_shatter",
+    "seconds": 17.6,
+    "file": "presenter/thumb_ep006/bg_coin_shatter.png"
+  },
+  {
+    "kind": "bg",
+    "name": "red_candle",
+    "seconds": 14.3,
+    "file": "presenter/thumb_ep006/bg_red_candle.png"
+  }
+]
