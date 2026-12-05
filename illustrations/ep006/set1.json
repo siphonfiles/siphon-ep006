@@ -1,0 +1,155 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep blue-black and charcoal shadows, a single cold electric-blue key light as the only strong accent, falling on the main subject only, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, calm restrained mood, fine film grain. No text, no letters, no numbers, no logos, no brand marks, no flags, no faces.",
+ "images": [
+  {
+   "id": "t1_falling_monitor",
+   "seed": 6100,
+   "prompt": "A dark empty trading room at night, one large curved monitor in the middle showing a single bright red line plunging steeply downward across a black chart grid, blue rim light on the empty chair in front of it."
+  },
+  {
+   "id": "t3_vault_intact",
+   "seed": 6101,
+   "prompt": "A massive round steel vault door, closed and locked, untouched and clean, in a dark concrete room, blue light raking across the bolts."
+  },
+  {
+   "id": "t4_coat_hook_empty",
+   "seed": 6102,
+   "prompt": "An empty coat hook and a half-open office door at night, a desk with a closed laptop left behind, blue light from the corridor."
+  },
+  {
+   "id": "t5_sealed_envelope",
+   "seed": 6103,
+   "prompt": "A thick sealed brown envelope with a wax seal lying on a dark wooden government desk under a single desk lamp, nothing written on it."
+  },
+  {
+   "id": "a1_bank_grille",
+   "seed": 6104,
+   "prompt": "A heavy iron security grille being pulled down over the entrance of an old bank lobby at night, marble floor, blue light from the street."
+  },
+  {
+   "id": "a3_abandoned_office_tokyo",
+   "seed": 6105,
+   "prompt": "An abandoned small tech office at night in a high-rise, cardboard boxes, unplugged servers, city lights of a dense Asian city through the window."
+  },
+  {
+   "id": "a9_empty_subway",
+   "seed": 6106,
+   "prompt": "An empty subway platform at night, no people at all, long fluorescent lights, one bench, blue haze."
+  },
+  {
+   "id": "a12_island_penthouse",
+   "seed": 6107,
+   "prompt": "An empty luxury penthouse office at dusk on a tropical island, glass walls, palm trees outside, papers scattered on the floor, chairs pushed back."
+  },
+  {
+   "id": "a14_blank_headstones",
+   "seed": 6108,
+   "prompt": "A row of small blank stone headstones in a foggy field at night, nothing engraved, a faint blue moonlight."
+  },
+  {
+   "id": "b1_key_and_padlock",
+   "seed": 6109,
+   "prompt": "An old brass key lying next to a closed steel padlock on a dark slate surface, close-up, blue light on the key."
+  },
+  {
+   "id": "b2_turnstile",
+   "seed": 6110,
+   "prompt": "A single full-height steel turnstile in a dark corridor that only turns one way, blue light glowing behind it."
+  },
+  {
+   "id": "b3_quantum_chandelier",
+   "seed": 6111,
+   "prompt": "A quantum computer cryostat, a golden chandelier of stacked plates and coiled cables hanging in a dark lab, blue light below it."
+  },
+  {
+   "id": "b4_server_aisle",
+   "seed": 6112,
+   "prompt": "A long aisle between tall server racks in a dark data hall, tiny blue status lights in rows, haze, vanishing point."
+  },
+  {
+   "id": "b6_chalk_board",
+   "seed": 6113,
+   "prompt": "A large dark chalkboard covered in dense abstract chalk diagrams, arcs and lines only, a single piece of chalk on the ledge, blue light."
+  },
+  {
+   "id": "c1_government_building",
+   "seed": 6114,
+   "prompt": "A large neoclassical government building with columns at night in light fog, seen from across an empty plaza, cold blue light."
+  },
+  {
+   "id": "c6_balcony_phone",
+   "seed": 6115,
+   "prompt": "A man seen from behind standing on a dark balcony at night looking down at a glowing phone, a bay with distant city lights beyond."
+  },
+  {
+   "id": "d1_red_wall",
+   "seed": 6116,
+   "prompt": "A wall of many trading screens in a dark room, all showing red falling chart lines, a single empty chair in front."
+  },
+  {
+   "id": "d7_old_miner_pc",
+   "seed": 6117,
+   "prompt": "An old beige desktop computer tower from 2009 under a desk, dusty, a single green status light on, cables, blue light from a window."
+  },
+  {
+   "id": "d12_printing_press",
+   "seed": 6118,
+   "prompt": "Giant newspaper printing press rollers in motion in a dark print hall at night, blank paper running through, blue light."
+  },
+  {
+   "id": "d13_round_table",
+   "seed": 6119,
+   "prompt": "Nine empty chairs around a round wooden table with nine open laptops, screens glowing soft blue, in a dark room."
+  },
+  {
+   "id": "e1_rain_street",
+   "seed": 6120,
+   "prompt": "A wet empty city street at night in heavy rain, reflections on the asphalt, no signs, blue streetlights."
+  },
+  {
+   "id": "e4_tagged_box",
+   "seed": 6121,
+   "prompt": "An old metal strongbox with a blank paper luggage tag tied to its handle, on a dark shelf, blue light on the tag."
+  },
+  {
+   "id": "e6_walking_away",
+   "seed": 6122,
+   "prompt": "A man seen from behind walking away down a long dark corridor toward a lit doorway, carrying a small bag."
+  },
+  {
+   "id": "f1_locksmith_bench",
+   "seed": 6123,
+   "prompt": "A locksmith's workbench at night with precision tools laid out in a neat row and a disassembled lock cylinder, blue lamp light."
+  },
+  {
+   "id": "f2_new_lock",
+   "seed": 6124,
+   "prompt": "Hands in work gloves fitting a new modern steel lock mechanism into the door of an old heavy safe, close-up, blue light."
+  },
+  {
+   "id": "f5_paper_stack",
+   "seed": 6125,
+   "prompt": "A single small index card next to an enormous tall stack of paper sheets on a dark table, dramatic scale difference, blue side light."
+  },
+  {
+   "id": "f7_glass_cases",
+   "seed": 6126,
+   "prompt": "A long dark museum hall with rows of glass display cases, about a third of them with their glass lids open, the rest closed, blue light."
+  },
+  {
+   "id": "g1_dawn_city",
+   "seed": 6127,
+   "prompt": "A city skyline at dawn seen from a high rooftop, first pale light on the horizon, low clouds, the rest still dark blue."
+  },
+  {
+   "id": "g8_padlock_rain",
+   "seed": 6128,
+   "prompt": "A heavy closed padlock on a thick chain on an iron gate at night in the rain, water drops, intact, blue light."
+  },
+  {
+   "id": "g6_empty_podium",
+   "seed": 6129,
+   "prompt": "An empty speaker's podium on a dark stage with a single blue spotlight, rows of empty seats."
+  }
+ ]
+}
