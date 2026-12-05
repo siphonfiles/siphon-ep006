@@ -165,7 +165,7 @@ def build(tl):
         count_for=1.0, source="[S1]")
     post(s("d2"), s("d3"), "08_bitpaine_sold_half_2128356400552374419.png", kicker="BIT PAINE · ON X", source="[S15]")
     add(s("d3"), s("d5"), S.code_names, title="WHO IS REPLYING", source="[S22]",
-        rows=[("HUNTER BEAST", "CO-AUTHOR OF BIP-360"), ("BIP-360", "WRITTEN TO PROTECT BITCOIN FROM QUANTUM ATTACKS")])
+        rows=[("BIP-360", "CO-AUTHOR: HUNTER BEAST"), ("ITS JOB", "PROTECT BITCOIN FROM QUANTUM ATTACKS")])
     post(s("d5"), s("d6"), "09_hunterbeast_sold_2128358312773357768.png", kicker="HUNTER BEAST · ON X", source="[S15]")
     post(s("d6"), s("d7"), "10_hunterbeast_why_sold_2129029246412861460.png", kicker="TWO DAYS LATER", source="[S15]")
     add(s("d7"), s("d8"), S.statement, line="Coins from Bitcoin's earliest days start to move.", color=S.GREY)
