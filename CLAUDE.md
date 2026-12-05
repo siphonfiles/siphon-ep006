@@ -1,6 +1,6 @@
 # CLAUDE.md — Siphon Files · episodul 006 (spaima AI-criptografie, dec 2026)
 
-> **Repo-ul ăsta:** `siphonfiles/siphon-ep005`, episodul 005, publicare **luni 21 dec 2026, 18:00** (ora României). Procesul complet: **`PIPELINE-episod-nou.md`**. Regulile generale sunt mai jos (copia din `siphon-core` de pe 28 nov 2026); deciziile episodului sunt în secțiunea **0**. Se lucrează în paralel cu ep. 004 (`siphon-ep004`).
+> **Repo-ul ăsta:** `siphonfiles/siphon-ep006`, episodul 006, publicare **sâmbătă 5 dec 2026** (ora României). Procesul complet: **`PIPELINE-episod-nou.md`**. Regulile generale sunt mai jos (copia din `siphon-core` de pe 28 nov 2026); deciziile episodului sunt în secțiunea **0**. Se lucrează în paralel cu ep. 004 (`siphon-ep004`).
 
 ## 0. Ep. 006 — stadiu și decizii
 
