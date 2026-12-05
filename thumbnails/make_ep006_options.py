@@ -1,5 +1,5 @@
 """Ep. 006 thumbnail options, drawn entirely in code (no illustration today, no logos, no faces).
-A: the Friday crash line falling into $41,666 + IS THIS TIME DIFFERENT?
+A: the crash line falling + UNDER $41K + IS THIS TIME DIFFERENT?
 B: an open padlock over the elliptic curve + AI vs BITCOIN / THE LOCK
 C: 486 TIMES DECLARED DEAD + IS THIS #487?
 Usage: ANTON=/path/Anton-Regular.ttf python3 thumbnails/make_ep006_options.py
@@ -66,7 +66,7 @@ def option_a():
     d.line(pts, fill=RED, width=10, joint="curve")
     d.ellipse((pts[-1][0] - 14, pts[-1][1] - 14, pts[-1][0] + 14, pts[-1][1] + 14), fill=RED)
     glow_text(im, (60, 70), "BITCOIN", font(96), INK)
-    glow_text(im, (60, 170), "$41,666", font(190), RED, glow=RED)
+    glow_text(im, (60, 170), "UNDER $41K", font(170), RED, glow=RED)
     glow_text(im, (60, 450), "IS THIS TIME", font(104), INK)
     glow_text(im, (60, 570), "DIFFERENT?", font(120), BLUE, glow=BLUE)
     return im
