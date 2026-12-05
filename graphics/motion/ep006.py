@@ -19,7 +19,7 @@ import scenes_ep006 as X  # noqa: E402
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 _IMG = os.path.join(ROOT, "illustrations", "ep006", "img")
 S.ILL_DIR = _IMG
-S.END_NOTE = "Sources in the description · Narrated by an AI voice"
+S.END_NOTE = "Sources in the description"
 OUTSIDE = {"a14_blank_headstones", "c1_government_building", "c6_balcony_phone", "e1_rain_street", "g1_dawn_city",
            "g8_padlock_rain", "a12_island_penthouse"}
 # light sources per image (x, y in the 1920x1080 frame of the still, radius, mode): every light flickers (owner rule)
@@ -150,7 +150,7 @@ def build(tl):
     # ---------------- INTRO (no self-introduction, no on-screen note: owner, 5 Dec 2026) ----------------
     c = card(e("i3"))
     add(s("i3"), c, E.explainer_v, v=0, name="AS OF 5 DECEMBER 2026",
-        lines=[(0.4, "Narrated by an AI voice."), (1.2, "Every claim is sourced. Sources in the description.")])
+        lines=[(0.4, "Every claim is sourced."), (1.2, "Sources in the description.")])
 
     # ---------------- ACT 1: EVERY TIME ----------------
     add(c, s("a1"), E.chapter_v, v=0, title="Every time", kicker="CHAPTER 1 · THIRTEEN YEARS OF CRASHES")
