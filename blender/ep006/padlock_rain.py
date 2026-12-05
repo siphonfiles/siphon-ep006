@@ -89,7 +89,7 @@ st.instance_object = drop
 st.particle_size = 1.0
 st.use_rotations = False
 st.effector_weights.gravity = 0
-st.use_render_emitter = False
+em.show_instancer_for_render = False
 sc.render.use_motion_blur = False
 
 # light: cold blue rim from behind, a soft key from the front left

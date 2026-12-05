@@ -76,7 +76,7 @@ jobs:
           T0=$(date +%s)
           ~/blender/blender -b -P "${{ inputs.scene }}" -t 0 -f "$LIST" 2>&1 | grep -E "Saved|Error|Traceback|rror" | tail -40
           echo "seconds: $(( $(date +%s) - T0 )) for frames $LIST"
-          ls /tmp/sb | head
+          ls /tmp/sb | head; ls /tmp/sb/*.png > /dev/null || { echo "no frames rendered"; exit 1; }
       - uses: actions/upload-artifact@v4
         with:
           name: frames-${{ matrix.slot }}
