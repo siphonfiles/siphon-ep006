@@ -60,7 +60,7 @@ def option_a():
     rnd = random.Random(4)
     pts, y = [], 150.0
     for i in range(36):
-        x = 620 + i * 18
+        x = 880 + i * 11
         y += rnd.uniform(-6, 22) if i < 30 else 40
         pts.append((x, y))
     d.line(pts, fill=RED, width=10, joint="curve")

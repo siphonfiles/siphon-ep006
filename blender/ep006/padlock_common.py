@@ -7,7 +7,7 @@ import lib
 
 
 def build_lock(sc, chain=True):
-    steel = lib.metal("steel", (0.62, 0.65, 0.70), 0.22)
+    steel = lib.metal("steel", (0.78, 0.80, 0.84), 0.18)
 
     # body
     bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 0))
