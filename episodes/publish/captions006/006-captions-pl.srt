@@ -139,449 +139,449 @@ W 2018 i 2022 spadł jeszcze niżej.
 Inny jest cel.
 
 36
-00:02:37,031 --> 00:02:42,133
+00:02:37,031 --> 00:02:42,026
 Każdy poprzedni krach uderzał w coś wokół Bitcoina. Giełdę. Rząd.
 
 37
-00:02:42,173 --> 00:02:46,580
+00:02:42,066 --> 00:02:46,381
 Oszustwo. Tym razem strach dotyczył matematyki, która chroni każdą monetę.
 
 38
-00:02:50,580 --> 00:02:53,221
+00:02:50,382 --> 00:02:53,023
 Żeby wydać bitcoina, podpisujesz kluczem prywatnym.
 
 39
-00:02:53,261 --> 00:02:56,389
+00:02:53,063 --> 00:02:56,191
 Każdy może sprawdzić ten podpis za pomocą twojego klucza publicznego.
 
 40
-00:02:56,989 --> 00:02:59,922
+00:02:56,791 --> 00:02:59,724
 Przejście od klucza prywatnego do publicznego jest łatwe.
 
 41
-00:02:59,962 --> 00:03:02,166
+00:02:59,764 --> 00:03:01,968
 Droga z powrotem uchodzi za niemożliwą.
 
 42
-00:03:02,206 --> 00:03:04,786
+00:03:02,008 --> 00:03:04,588
 Bezpieczeństwo Bitcoina opiera się na tych jednokierunkowych drzwiach.
 
 43
-00:03:05,487 --> 00:03:09,130
+00:03:05,288 --> 00:03:08,931
 Przez lata zagrożenie dla tych drzwi miało jedną nazwę. Komputery kwantowe.
 
 44
-00:03:09,170 --> 00:03:11,863
+00:03:08,971 --> 00:03:11,664
 Maszyny, które jeszcze nie istnieją w potrzebnej skali.
 
 45
-00:03:12,463 --> 00:03:16,550
+00:03:12,265 --> 00:03:16,352
 Jesienią 2026 pojawiła się druga nazwa. AI.
 
 46
-00:03:17,350 --> 00:03:21,602
+00:03:17,151 --> 00:03:21,403
 W listopadzie Anthropic i OpenAI opublikowały każde rzekomy dowód
 
 47
-00:03:21,642 --> 00:03:24,938
+00:03:21,443 --> 00:03:24,739
 problemu, nad którym matematycy pracowali od lat 70.
 
 48
-00:03:25,638 --> 00:03:29,948
+00:03:25,440 --> 00:03:29,750
 25 listopada informatyk Scott Aaronson napisał, że jest
 
 49
-00:03:29,988 --> 00:03:34,522
+00:03:29,790 --> 00:03:34,324
 praktycznie pewien, iż laboratoria AI siedzą na bombach. W kryptografii.
 
 50
-00:03:35,222 --> 00:03:37,864
+00:03:35,024 --> 00:03:37,666
 Dwa dni później inwestor Chamath Palihapitiya,
 
 51
-00:03:37,904 --> 00:03:40,224
+00:03:37,706 --> 00:03:40,026
 który kiedyś przewidywał Bitcoina za milion dolarów,
 
 52
-00:03:40,264 --> 00:03:43,322
+00:03:40,066 --> 00:03:43,124
 zapytał w eseju, czy nieuchronnie spadnie do zera.
 
 53
-00:03:44,022 --> 00:03:48,938
+00:03:43,824 --> 00:03:48,740
 Adam Back, którego praca jest cytowana w białej księdze Bitcoina, odpowiedział w 6 słowach.
 
 54
-00:03:51,639 --> 00:03:54,312
+00:03:51,440 --> 00:03:54,113
 30 listopada Anthropic opublikował 4 prace.
 
 55
-00:03:54,352 --> 00:03:58,692
+00:03:54,153 --> 00:03:58,493
 Teoretyczny atak na matematykę stojącą za nowymi standardami postkwantowymi.
 
 56
-00:03:59,392 --> 00:04:02,268
+00:03:59,194 --> 00:04:02,070
 Według jego własnych słów wyniki nie mają praktycznych
 
 57
-00:04:02,308 --> 00:04:05,280
+00:04:02,110 --> 00:04:05,082
 skutków w realnym świecie dla dzisiejszych systemów bezpieczeństwa.
 
 58
-00:04:06,180 --> 00:04:08,260
+00:04:05,982 --> 00:04:08,062
 Prawie nikt nie zacytował tego zdania.
 
 59
-00:04:12,460 --> 00:04:13,177
+00:04:12,262 --> 00:04:16,981
 2 grudnia.
 
 60
-00:04:13,217 --> 00:04:18,377
+00:04:17,021 --> 00:04:19,564
 NSA, CISA i biuro cybernetyczne Białego Domu publikują wspólne oświadczenie.
 
 61
-00:04:18,978 --> 00:04:23,622
+00:04:20,164 --> 00:04:24,808
 Amerykańskie firmy AI, czytamy, ujawniły odkrycia, które wpływają na
 
 62
-00:04:23,662 --> 00:04:27,074
+00:04:24,848 --> 00:04:28,260
 bezpieczeństwo części obecnie używanej kryptografii.
 
 63
-00:04:27,773 --> 00:04:28,947
+00:04:28,959 --> 00:04:30,133
 Nie wymienia żadnego algorytmu.
 
 64
-00:04:28,987 --> 00:04:33,512
+00:04:30,173 --> 00:04:34,698
 I dodaje, że te postępy nie stanowią natychmiastowego i powszechnego zagrożenia.
 
 65
-00:04:36,013 --> 00:04:39,136
+00:04:37,199 --> 00:04:40,322
 NSA każe właścicielom systemów bezpieczeństwa narodowego
 
 66
-00:04:39,176 --> 00:04:41,830
+00:04:40,362 --> 00:04:43,016
 przejść na kryptografię postkwantową. Natychmiast.
 
 67
-00:04:42,530 --> 00:04:46,430
+00:04:43,716 --> 00:04:47,616
 8 największych firm technologicznych popiera te zalecenia we wspólnym oświadczeniu.
 
 68
-00:04:47,130 --> 00:04:50,494
+00:04:48,316 --> 00:04:51,680
 Tego wieczoru, czasu kalifornijskiego, szef Cloudflare
 
 69
-00:04:50,534 --> 00:04:53,258
+00:04:51,720 --> 00:04:54,444
 Matthew Prince zaczyna odpowiadać na pytania na X.
 
 70
-00:04:53,958 --> 00:04:57,871
+00:04:55,144 --> 00:04:59,057
 Zapytany, czy AI złamała RSA, szyfrowanie stojące za kłódką w twojej
 
 71
-00:04:57,911 --> 00:05:01,969
+00:04:59,097 --> 00:05:03,155
 przeglądarce, odpowiada: „Są rzeczy gorsze niż to”. Później to usunął.
 
 72
-00:05:02,770 --> 00:05:04,747
+00:05:03,955 --> 00:05:05,932
 Potem pisze: „Nie ignorujcie tego.
 
 73
-00:05:04,787 --> 00:05:07,980
+00:05:05,972 --> 00:05:09,165
 Tak, poinformowano nas o czymś. Tak, to poważna sprawa”.
 
 74
-00:05:08,779 --> 00:05:11,272
+00:05:09,965 --> 00:05:12,458
 Zapytany, których systemów to dotyczy, napisał:
 
 75
-00:05:11,312 --> 00:05:14,938
+00:05:12,498 --> 00:05:16,124
 „Zakładajcie, że wszystko, co używa RSA lub kryptografii krzywych eliptycznych”.
 
 76
-00:05:15,838 --> 00:05:18,719
+00:05:17,024 --> 00:05:19,905
 Bitcoin podpisuje każdą transakcję krzywymi eliptycznymi.
 
 77
-00:05:22,319 --> 00:05:28,668
+00:05:23,505 --> 00:05:29,854
 Czwartek, 3 grudnia. Bitcoin spada nawet o 14%, do około 50 800 $.
 
 78
-00:05:29,368 --> 00:05:31,663
+00:05:30,554 --> 00:05:32,849
 BitPaine, znany zwolennik Bitcoina,
 
 79
-00:05:31,703 --> 00:05:34,699
+00:05:32,889 --> 00:05:35,885
 pisze, że sprzedał mniej więcej połowę swoich bitcoinów.
 
 80
-00:05:34,739 --> 00:05:38,066
+00:05:35,925 --> 00:05:39,252
 Mówi, że czuje się moralnie zobowiązany powiedzieć o tym obserwującym.
 
 81
-00:05:38,866 --> 00:05:41,048
+00:05:40,052 --> 00:05:42,234
 Kilka minut później odpowiada Hunter Beast.
 
 82
-00:05:41,548 --> 00:05:43,276
+00:05:42,734 --> 00:05:44,462
 Jest współautorem BIP-360.
 
 83
-00:05:43,316 --> 00:05:47,768
+00:05:44,502 --> 00:05:48,954
 Propozycji napisanej, by chronić Bitcoina właśnie przed takim atakiem.
 
 84
-00:05:48,468 --> 00:05:51,246
+00:05:49,654 --> 00:05:52,432
 „Powiem szczerze”, pisze. „Ja też właśnie sprzedałem.
 
 85
-00:05:51,286 --> 00:05:54,404
+00:05:52,472 --> 00:05:55,590
 Żyję z bitcoina i nie mogę ryzykować zmienności”.
 
 86
-00:05:55,304 --> 00:05:58,580
+00:05:56,490 --> 00:05:59,766
 Dwa dni później dodał, że nie miał żadnych tajnych informacji.
 
 87
-00:05:58,620 --> 00:06:02,555
+00:05:59,806 --> 00:06:03,741
 Rynki są irracjonalne, napisał, a jego rachunki są w dolarach.
 
 88
-00:06:03,355 --> 00:06:06,299
+00:06:04,541 --> 00:06:07,485
 Na blockchainie zaczyna się ruszać coś jeszcze.
 
 89
-00:06:06,339 --> 00:06:10,541
+00:06:07,525 --> 00:06:11,727
 Monety wykopane w najwcześniejszych dniach Bitcoina. Nieruszane przez około 17 lat.
 
 90
-00:06:11,141 --> 00:06:15,251
+00:06:12,327 --> 00:06:16,437
 Właściciele przenoszą je na adresy, które ukrywają klucz publiczny.
 
 91
-00:06:15,291 --> 00:06:19,681
+00:06:16,477 --> 00:06:20,867
 Prawie 3000 monet w jeden dzień, według wyliczeń Huntera Beasta. „Dlaczego teraz?”, pyta.
 
 92
-00:06:20,481 --> 00:06:25,179
+00:06:21,667 --> 00:06:26,365
 Elon Musk pisze, że twój bitcoin jest bezpieczny. Na razie. Ze śmiejącym się emoji.
 
 93
-00:06:25,879 --> 00:06:29,450
+00:06:27,065 --> 00:06:30,636
 Michael Saylor pisze, że żaden praktyczny atak AI ani kwantowy na
 
 94
-00:06:29,490 --> 00:06:32,586
+00:06:30,676 --> 00:06:33,772
 kryptografię Bitcoina nie został publicznie pokazany.
 
 95
-00:06:33,285 --> 00:06:36,603
+00:06:34,471 --> 00:06:37,789
 Peter Schiff pyta, jak tam idzie to cyfrowe złoto.
 
 96
-00:06:37,503 --> 00:06:40,484
+00:06:38,689 --> 00:06:41,670
 Tego dnia Financial Times podaje, że
 
 97
-00:06:40,524 --> 00:06:43,308
+00:06:41,710 --> 00:06:44,494
 odkrycia pochodziły od OpenAI i Anthropic.
 
 98
-00:06:43,348 --> 00:06:48,734
+00:06:44,534 --> 00:06:49,920
 I że według dwóch osób zaznajomionych z nimi nie złamały RSA-2048.
 
 99
-00:06:49,534 --> 00:06:52,993
+00:06:50,720 --> 00:06:54,179
 Tego wieczoru 9 deweloperów Bitcoina publikuje wspólne oświadczenie.
 
 100
-00:06:53,033 --> 00:06:55,958
+00:06:54,219 --> 00:06:57,144
 Podpisy postkwantowe są teraz ich najwyższym priorytetem.
 
 101
-00:07:00,158 --> 00:07:03,437
+00:07:01,344 --> 00:07:04,623
 Piątek. Bitcoin spada poniżej 50 000 $.
 
 102
-00:07:04,137 --> 00:07:09,750
+00:07:05,323 --> 00:07:10,936
 Wieczorem, czasu nowojorskiego, spada o około 13% w mniej więcej 35 minut.
 
 103
-00:07:09,790 --> 00:07:10,889
+00:07:10,976 --> 00:07:12,075
 Poniżej 42 000 $.
 
 104
-00:07:13,189 --> 00:07:17,213
+00:07:14,375 --> 00:07:18,399
 Prawie 4 miliardy $ lewarowanych zakładów zostaje zlikwidowanych w jeden dzień.
 
 105
-00:07:18,012 --> 00:07:20,058
+00:07:19,198 --> 00:07:21,244
 Sobota rano, kolejny alarm.
 
 106
-00:07:20,098 --> 00:07:25,179
+00:07:21,284 --> 00:07:26,365
 Portfel oznaczony jako Satoshi Nakamoto przez firmę analityczną Arkham przenosi 50 bitcoinów.
 
 107
-00:07:25,219 --> 00:07:26,610
+00:07:26,405 --> 00:07:27,796
 Cena znów spada.
 
 108
-00:07:27,210 --> 00:07:30,857
+00:07:28,396 --> 00:07:32,043
 W sobotę po południu Bitcoin jest poniżej 41 000 $.
 
 109
-00:07:30,897 --> 00:07:33,662
+00:07:32,083 --> 00:07:34,848
 Najniższa cena od stycznia 2024.
 
 110
-00:07:34,461 --> 00:07:37,989
+00:07:35,647 --> 00:07:39,175
 To nie był Satoshi. Deweloper prześledził monety do wczesnego górnika.
 
 111
-00:07:38,029 --> 00:07:41,125
+00:07:39,215 --> 00:07:42,311
 A Cointelegraph podał, że Arkham twierdzi, iż jego system został
 
 112
-00:07:41,165 --> 00:07:43,328
+00:07:42,351 --> 00:07:44,514
 zhakowany, by dodać fałszywe etykiety Satoshiego.
 
 113
-00:07:44,229 --> 00:07:47,590
+00:07:45,414 --> 00:07:48,775
 Tego samego dnia analityk Willy Woo powiedział subskrybentom,
 
 114
-00:07:47,630 --> 00:07:49,512
+00:07:48,815 --> 00:07:50,697
 że sprzedał 80% swoich bitcoinów.
 
 115
-00:07:53,512 --> 00:07:55,737
+00:07:54,698 --> 00:07:56,923
 Więc co Bitcoin właściwie z tym robi?
 
 116
-00:07:56,437 --> 00:08:00,522
+00:07:57,623 --> 00:08:01,708
 BIP-360, propozycja Huntera Beasta, dodaje nowy typ wyjścia, który
 
 117
-00:08:00,562 --> 00:08:03,552
+00:08:01,748 --> 00:08:04,738
 nie ujawnia klucza publicznego, dopóki nie zostanie wydany.
 
 118
-00:08:03,592 --> 00:08:08,684
+00:08:04,778 --> 00:08:09,870
 Trafił do repozytorium propozycji Bitcoina w lutym. Wciąż jest szkicem.
 
 119
-00:08:09,484 --> 00:08:12,912
+00:08:10,670 --> 00:08:14,098
 9 deweloperów, w tym jedni z najbardziej znanych
 
 120
-00:08:12,952 --> 00:08:17,963
+00:08:14,138 --> 00:08:19,149
 twórców Bitcoina, obiecało szkice do końca stycznia 2027. Podpis postkwantowy.
 
 121
-00:08:18,003 --> 00:08:20,214
+00:08:19,189 --> 00:08:21,400
 Sposób użycia go w skryptach Bitcoina.
 
 122
-00:08:20,254 --> 00:08:22,445
+00:08:21,440 --> 00:08:23,631
 I co najmniej jeden nowy typ wyjścia.
 
 123
-00:08:23,245 --> 00:08:25,590
+00:08:24,431 --> 00:08:26,776
 Analizują podpisy oparte na funkcjach skrótu.
 
 124
-00:08:25,630 --> 00:08:29,095
+00:08:26,816 --> 00:08:30,281
 Tę samą rodzinę matematyki, która już zabezpiecza kopanie Bitcoina.
 
 125
-00:08:29,795 --> 00:08:32,761
+00:08:30,981 --> 00:08:33,947
 Haczyk to rozmiar. Dzisiejszy podpis ma 64 bajty.
 
 126
-00:08:32,801 --> 00:08:35,623
+00:08:33,987 --> 00:08:36,809
 Standardowe podpisy oparte na skrótach mają tysiące.
 
 127
-00:08:36,424 --> 00:08:40,227
+00:08:37,610 --> 00:08:41,413
 I żadna aktualizacja nie przeniesie monety sama. Musi to zrobić jej właściciel.
 
 128
-00:08:41,027 --> 00:08:44,256
+00:08:42,213 --> 00:08:45,442
 Według różnych szacunków od 6,5 do 7 milionów bitcoinów
 
 129
-00:08:44,296 --> 00:08:48,225
+00:08:45,482 --> 00:08:49,411
 ma już klucz publiczny na blockchainie. Około jednej trzeciej wszystkich monet.
 
 130
-00:08:48,265 --> 00:08:51,242
+00:08:49,451 --> 00:08:52,428
 Około miliona z nich przypisuje się Satoshiemu.
 
 131
-00:08:52,042 --> 00:08:54,961
+00:08:53,228 --> 00:08:56,147
 Nikt nie wie, ilu właścicieli kiedykolwiek je przeniesie.
 
 132
-00:08:55,861 --> 00:08:59,413
+00:08:57,046 --> 00:09:00,598
 Przyjęcie, napisali deweloperzy, będzie zależeć od użytkowników Bitcoina.
 
 133
-00:08:59,453 --> 00:09:00,821
+00:09:00,638 --> 00:09:02,006
 Jak w przypadku każdej innej propozycji.
 
 134
-00:09:04,420 --> 00:09:06,429
+00:09:05,606 --> 00:09:07,615
 Więc czy tym razem będzie tak samo?
 
 135
-00:09:07,329 --> 00:09:10,451
+00:09:08,515 --> 00:09:11,637
 Oto, co jest udokumentowane na dzień powstania tego filmu.
 
 136
-00:09:11,152 --> 00:09:15,623
+00:09:12,338 --> 00:09:16,809
 Nikt publicznie nie pokazał sposobu na odzyskanie prywatnego klucza Bitcoina. Ani za pomocą AI.
 
 137
-00:09:15,663 --> 00:09:17,282
+00:09:16,849 --> 00:09:18,468
 Ani komputerem kwantowym.
 
 138
-00:09:18,082 --> 00:09:22,271
+00:09:19,268 --> 00:09:23,457
 Rząd USA mówi, że odkrycia nie są natychmiastowym i powszechnym zagrożeniem.
 
 139
-00:09:22,311 --> 00:09:23,858
+00:09:23,497 --> 00:09:25,044
 Nie powiedział, czym one są.
 
 140
-00:09:24,657 --> 00:09:28,866
+00:09:25,843 --> 00:09:30,052
 Rozwiązanie istnieje na papierze. W sieci jeszcze go nie ma.
 
 141
-00:09:29,766 --> 00:09:33,009
+00:09:30,952 --> 00:09:34,195
 Każdy poprzedni krach dotyczył zaufania do ludzi.
 
 142
-00:09:33,049 --> 00:09:36,879
+00:09:34,235 --> 00:09:38,065
 Giełdy, rządy, założyciele. Bitcoin przetrwał ich wszystkich.
 
 143
-00:09:37,679 --> 00:09:39,554
+00:09:38,865 --> 00:09:40,740
 Ten dotyczy zaufania do matematyki.
 
 144
-00:09:39,594 --> 00:09:42,884
+00:09:40,780 --> 00:09:44,070
 A ci, którzy wiedzą najwięcej o nowej matematyce, milczą.
 
 145
-00:09:43,884 --> 00:09:49,573
+00:09:45,070 --> 00:09:50,759
 Do soboty Bitcoin spadł poniżej 41 000 $. I żadna kłódka nie została otwarta.
 
 146
-00:09:50,773 --> 00:09:53,492
+00:09:51,959 --> 00:09:54,678
 Jeśli to się zmieni, zaktualizujemy opis poniżej.
 
 147
-00:09:54,492 --> 00:09:55,759
+00:09:55,678 --> 00:09:56,945
 To jest Siphon Files.

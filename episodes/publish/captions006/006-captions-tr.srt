@@ -139,449 +139,449 @@ Ekim 2025'teki yaklaşık 126.000 $'lık zirvesinden bu yana Bitcoin üçte iki 
 Farklı olan hedef.
 
 36
-00:02:37,031 --> 00:02:42,133
+00:02:37,031 --> 00:02:42,026
 Önceki her çöküş Bitcoin'in çevresindeki bir şeyi vurdu. Bir borsayı. Bir hükümeti.
 
 37
-00:02:42,173 --> 00:02:46,580
+00:02:42,066 --> 00:02:46,381
 Bir dolandırıcılığı. Bu sefer korku her coin'i koruyan matematikle ilgiliydi.
 
 38
-00:02:50,580 --> 00:02:53,221
+00:02:50,382 --> 00:02:53,023
 Bir bitcoin harcamak için özel anahtarla imzalarsınız.
 
 39
-00:02:53,261 --> 00:02:56,389
+00:02:53,063 --> 00:02:56,191
 Herkes bu imzayı açık anahtarınızla kontrol edebilir.
 
 40
-00:02:56,989 --> 00:02:59,922
+00:02:56,791 --> 00:02:59,724
 Özel anahtardan açık anahtara gitmek kolaydır.
 
 41
-00:02:59,962 --> 00:03:02,166
+00:02:59,764 --> 00:03:01,968
 Geri dönmenin imkânsız olduğuna inanılır.
 
 42
-00:03:02,206 --> 00:03:04,786
+00:03:02,008 --> 00:03:04,588
 Bitcoin'in güvenliği bu tek yönlü kapıya dayanır.
 
 43
-00:03:05,487 --> 00:03:09,130
+00:03:05,288 --> 00:03:08,931
 Yıllarca o kapıya yönelik tehdidin tek bir adı vardı. Kuantum bilgisayarlar.
 
 44
-00:03:09,170 --> 00:03:11,863
+00:03:08,971 --> 00:03:11,664
 Henüz gereken boyutta var olmayan makineler.
 
 45
-00:03:12,463 --> 00:03:16,550
+00:03:12,265 --> 00:03:16,352
 2026 sonbaharında ikinci bir isim ortaya çıktı. Yapay zekâ.
 
 46
-00:03:17,350 --> 00:03:21,602
+00:03:17,151 --> 00:03:21,403
 Kasım'da Anthropic ve OpenAI, matematikçilerin 1970'lerden beri üzerinde çalıştığı bir
 
 47
-00:03:21,642 --> 00:03:24,938
+00:03:21,443 --> 00:03:24,739
 problem için her biri bir kanıt yayımladığını öne sürdü.
 
 48
-00:03:25,638 --> 00:03:29,948
+00:03:25,440 --> 00:03:29,750
 25 Kasım'da bilgisayar bilimci Scott Aaronson, yapay zekâ
 
 49
-00:03:29,988 --> 00:03:34,522
+00:03:29,790 --> 00:03:34,324
 laboratuvarlarının bombalar üzerinde oturduğundan neredeyse emin olduğunu yazdı. Kriptografide.
 
 50
-00:03:35,222 --> 00:03:37,864
+00:03:35,024 --> 00:03:37,666
 İki gün sonra yatırımcı Chamath Palihapitiya,
 
 51
-00:03:37,904 --> 00:03:40,224
+00:03:37,706 --> 00:03:40,026
 bir zamanlar bir milyon dolarlık Bitcoin öngören biri,
 
 52
-00:03:40,264 --> 00:03:43,322
+00:03:40,066 --> 00:03:43,124
 bir makalede kaçınılmaz olarak sıfıra gidip gitmeyeceğini sordu.
 
 53
-00:03:44,022 --> 00:03:48,938
+00:03:43,824 --> 00:03:48,740
 Çalışması Bitcoin teknik belgesinde alıntılanan Adam Back 6 kelimeyle yanıt verdi.
 
 54
-00:03:51,639 --> 00:03:54,312
+00:03:51,440 --> 00:03:54,113
 30 Kasım'da Anthropic 4 makale yayımladı.
 
 55
-00:03:54,352 --> 00:03:58,692
+00:03:54,153 --> 00:03:58,493
 Yeni kuantum sonrası standartların matematiğine yönelik teorik bir saldırı.
 
 56
-00:03:59,392 --> 00:04:02,268
+00:03:59,194 --> 00:04:02,070
 Kendi ifadesiyle sonuçların, bugünün güvenlik sistemleri için
 
 57
-00:04:02,308 --> 00:04:05,280
+00:04:02,110 --> 00:04:05,082
 gerçek dünyada pratik sonuçları yok.
 
 58
-00:04:06,180 --> 00:04:08,260
+00:04:05,982 --> 00:04:08,062
 Neredeyse kimse bu cümleyi alıntılamadı.
 
 59
-00:04:12,460 --> 00:04:13,177
+00:04:12,262 --> 00:04:16,981
 2 Aralık.
 
 60
-00:04:13,217 --> 00:04:18,377
+00:04:17,021 --> 00:04:19,564
 NSA, CISA ve Beyaz Saray'ın siber ofisi ortak bir açıklama yayımlıyor.
 
 61
-00:04:18,978 --> 00:04:23,622
+00:04:20,164 --> 00:04:24,808
 Açıklamaya göre ABD'li yapay zekâ şirketleri, bugün kullanılan bazı kriptografinin
 
 62
-00:04:23,662 --> 00:04:27,074
+00:04:24,848 --> 00:04:28,260
 güvenliğini etkileyen keşifleri bildirdi.
 
 63
-00:04:27,773 --> 00:04:28,947
+00:04:28,959 --> 00:04:30,133
 Hiçbir algoritmanın adını vermiyor.
 
 64
-00:04:28,987 --> 00:04:33,512
+00:04:30,173 --> 00:04:34,698
 Ve bu ilerlemelerin acil ve yaygın bir tehdit oluşturmadığını ekliyor.
 
 65
-00:04:36,013 --> 00:04:39,136
+00:04:37,199 --> 00:04:40,322
 NSA, ulusal güvenlik sistemlerinin sahiplerine
 
 66
-00:04:39,176 --> 00:04:41,830
+00:04:40,362 --> 00:04:43,016
 kuantum sonrası kriptografiye geçmelerini söylüyor. Hemen.
 
 67
-00:04:42,530 --> 00:04:46,430
+00:04:43,716 --> 00:04:47,616
 En büyük 8 teknoloji şirketi ortak bir açıklamayla bu yönlendirmeyi destekliyor.
 
 68
-00:04:47,130 --> 00:04:50,494
+00:04:48,316 --> 00:04:51,680
 O akşam, Kaliforniya saatiyle, Cloudflare'in CEO'su
 
 69
-00:04:50,534 --> 00:04:53,258
+00:04:51,720 --> 00:04:54,444
 Matthew Prince X'te soruları yanıtlamaya başlıyor.
 
 70
-00:04:53,958 --> 00:04:57,871
+00:04:55,144 --> 00:04:59,057
 Yapay zekânın RSA'yı, tarayıcınızdaki kilit simgesinin ardındaki şifrelemeyi kırıp kırmadığı
 
 71
-00:04:57,911 --> 00:05:01,969
+00:04:59,097 --> 00:05:03,155
 sorulunca: "Bundan daha kötü şeyler var" diye yanıtlıyor. Sonra bunu sildi.
 
 72
-00:05:02,770 --> 00:05:04,747
+00:05:03,955 --> 00:05:05,932
 Ardından şunu yazıyor: "Bunu görmezden gelmeyin.
 
 73
-00:05:04,787 --> 00:05:07,980
+00:05:05,972 --> 00:05:09,165
 Evet, bir konuda bilgilendirildik. Evet, bu büyük bir mesele."
 
 74
-00:05:08,779 --> 00:05:11,272
+00:05:09,965 --> 00:05:12,458
 Hangi sistemlerin etkilendiği sorulunca şunu yazdı:
 
 75
-00:05:11,312 --> 00:05:14,938
+00:05:12,498 --> 00:05:16,124
 "RSA ya da eliptik eğri kriptografisi kullanan her şeyi varsayın."
 
 76
-00:05:15,838 --> 00:05:18,719
+00:05:17,024 --> 00:05:19,905
 Bitcoin her işlemi eliptik eğrilerle imzalar.
 
 77
-00:05:22,319 --> 00:05:28,668
+00:05:23,505 --> 00:05:29,854
 Perşembe, 3 Aralık. Bitcoin %14'e kadar düşerek yaklaşık 50.800 $'a iniyor.
 
 78
-00:05:29,368 --> 00:05:31,663
+00:05:30,554 --> 00:05:32,849
 Tanınmış bir Bitcoin savunucusu olan BitPaine,
 
 79
-00:05:31,703 --> 00:05:34,699
+00:05:32,889 --> 00:05:35,885
 bitcoin'lerinin kabaca yarısını sattığını yazıyor.
 
 80
-00:05:34,739 --> 00:05:38,066
+00:05:35,925 --> 00:05:39,252
 Takipçilerine söylemeyi ahlaki bir yükümlülük olarak gördüğünü söylüyor.
 
 81
-00:05:38,866 --> 00:05:41,048
+00:05:40,052 --> 00:05:42,234
 Dakikalar sonra Hunter Beast yanıt veriyor.
 
 82
-00:05:41,548 --> 00:05:43,276
+00:05:42,734 --> 00:05:44,462
 BIP-360'ın ortak yazarı.
 
 83
-00:05:43,316 --> 00:05:47,768
+00:05:44,502 --> 00:05:48,954
 Bitcoin'i tam da bu tür saldırılardan korumak için yazılmış öneri.
 
 84
-00:05:48,468 --> 00:05:51,246
+00:05:49,654 --> 00:05:52,432
 "Dürüst olacağım" diye yazıyor. "Ben de az önce sattım.
 
 85
-00:05:51,286 --> 00:05:54,404
+00:05:52,472 --> 00:05:55,590
 Bitcoin'le geçiniyorum ve bu oynaklığı göze alamam."
 
 86
-00:05:55,304 --> 00:05:58,580
+00:05:56,490 --> 00:05:59,766
 İki gün sonra hiçbir gizli bilgisi olmadığını ekledi.
 
 87
-00:05:58,620 --> 00:06:02,555
+00:05:59,806 --> 00:06:03,741
 Piyasalar irrasyoneldir, diye yazdı, faturaları da dolar cinsinden.
 
 88
-00:06:03,355 --> 00:06:06,299
+00:06:04,541 --> 00:06:07,485
 Blockchain'de başka bir şey kıpırdamaya başlıyor.
 
 89
-00:06:06,339 --> 00:06:10,541
+00:06:07,525 --> 00:06:11,727
 Bitcoin'in ilk günlerinde kazılmış coin'ler. Yaklaşık 17 yıldır dokunulmamış.
 
 90
-00:06:11,141 --> 00:06:15,251
+00:06:12,327 --> 00:06:16,437
 Sahipleri onları açık anahtarı gizli tutan adreslere taşıyor.
 
 91
-00:06:15,291 --> 00:06:19,681
+00:06:16,477 --> 00:06:20,867
 Hunter Beast'in hesabına göre bir günde yaklaşık 3.000 coin. "Neden şimdi?" diye soruyor.
 
 92
-00:06:20,481 --> 00:06:25,179
+00:06:21,667 --> 00:06:26,365
 Elon Musk, bitcoin'inizin güvende olduğunu paylaşıyor. Şimdilik. Gülen bir emojiyle.
 
 93
-00:06:25,879 --> 00:06:29,450
+00:06:27,065 --> 00:06:30,636
 Michael Saylor, Bitcoin kriptografisine yönelik pratik bir yapay zekâ ya da
 
 94
-00:06:29,490 --> 00:06:32,586
+00:06:30,676 --> 00:06:33,772
 kuantum saldırısının kamuya açık şekilde gösterilmediğini yazıyor.
 
 95
-00:06:33,285 --> 00:06:36,603
+00:06:34,471 --> 00:06:37,789
 Peter Schiff o dijital altının nasıl gittiğini soruyor.
 
 96
-00:06:37,503 --> 00:06:40,484
+00:06:38,689 --> 00:06:41,670
 O gün Financial Times,
 
 97
-00:06:40,524 --> 00:06:43,308
+00:06:41,710 --> 00:06:44,494
 keşiflerin OpenAI ve Anthropic'ten geldiğini bildiriyor.
 
 98
-00:06:43,348 --> 00:06:48,734
+00:06:44,534 --> 00:06:49,920
 Ve konuyu bilen iki kişiye göre RSA-2048'i kırmadıklarını.
 
 99
-00:06:49,534 --> 00:06:52,993
+00:06:50,720 --> 00:06:54,179
 O akşam 9 Bitcoin geliştiricisi ortak bir açıklama yayımlıyor.
 
 100
-00:06:53,033 --> 00:06:55,958
+00:06:54,219 --> 00:06:57,144
 Kuantum sonrası imzalar artık en büyük öncelikleri.
 
 101
-00:07:00,158 --> 00:07:03,437
+00:07:01,344 --> 00:07:04,623
 Cuma. Bitcoin 50.000 $'ın altına iniyor.
 
 102
-00:07:04,137 --> 00:07:09,750
+00:07:05,323 --> 00:07:10,936
 Akşam, New York saatiyle, yaklaşık 35 dakikada %13 kadar düşüyor.
 
 103
-00:07:09,790 --> 00:07:10,889
+00:07:10,976 --> 00:07:12,075
 42.000 $'ın altına.
 
 104
-00:07:13,189 --> 00:07:17,213
+00:07:14,375 --> 00:07:18,399
 Bir günde 4 milyar $'a yakın kaldıraçlı pozisyon tasfiye ediliyor.
 
 105
-00:07:18,012 --> 00:07:20,058
+00:07:19,198 --> 00:07:21,244
 Cumartesi sabahı, bir uyarı daha.
 
 106
-00:07:20,098 --> 00:07:25,179
+00:07:21,284 --> 00:07:26,365
 Analiz şirketi Arkham'ın Satoshi Nakamoto olarak etiketlediği bir cüzdan 50 bitcoin taşıyor.
 
 107
-00:07:25,219 --> 00:07:26,610
+00:07:26,405 --> 00:07:27,796
 Fiyat yeniden düşüyor.
 
 108
-00:07:27,210 --> 00:07:30,857
+00:07:28,396 --> 00:07:32,043
 Cumartesi öğleden sonra Bitcoin 41.000 $'ın altında.
 
 109
-00:07:30,897 --> 00:07:33,662
+00:07:32,083 --> 00:07:34,848
 Ocak 2024'ten bu yana en düşük fiyatı.
 
 110
-00:07:34,461 --> 00:07:37,989
+00:07:35,647 --> 00:07:39,175
 Satoshi değildi. Bir geliştirici coin'lerin izini erken dönem bir madenciye kadar sürdü.
 
 111
-00:07:38,029 --> 00:07:41,125
+00:07:39,215 --> 00:07:42,311
 Cointelegraph da Arkham'ın, sahte Satoshi etiketleri eklemek için sisteminin
 
 112
-00:07:41,165 --> 00:07:43,328
+00:07:42,351 --> 00:07:44,514
 hacklendiğini söylediğini bildirdi.
 
 113
-00:07:44,229 --> 00:07:47,590
+00:07:45,414 --> 00:07:48,775
 Aynı gün analist Willy Woo abonelerine
 
 114
-00:07:47,630 --> 00:07:49,512
+00:07:48,815 --> 00:07:50,697
 bitcoin'lerinin %80'ini sattığını söyledi.
 
 115
-00:07:53,512 --> 00:07:55,737
+00:07:54,698 --> 00:07:56,923
 Peki Bitcoin bu konuda gerçekte ne yapıyor?
 
 116
-00:07:56,437 --> 00:08:00,522
+00:07:57,623 --> 00:08:01,708
 Hunter Beast'in önerisi BIP-360, harcanana kadar açık anahtarı
 
 117
-00:08:00,562 --> 00:08:03,552
+00:08:01,748 --> 00:08:04,738
 göstermeyen yeni bir çıktı türü ekliyor.
 
 118
-00:08:03,592 --> 00:08:08,684
+00:08:04,778 --> 00:08:09,870
 Şubat'ta Bitcoin'in öneri deposuna eklendi. Hâlâ bir taslak.
 
 119
-00:08:09,484 --> 00:08:12,912
+00:08:10,670 --> 00:08:14,098
 9 geliştirici, aralarında Bitcoin'in en tanınmış
 
 120
-00:08:12,952 --> 00:08:17,963
+00:08:14,138 --> 00:08:19,149
 katkıcılarından bazıları, Ocak 2027 sonuna kadar taslak sözü verdi. Kuantum sonrası bir imza.
 
 121
-00:08:18,003 --> 00:08:20,214
+00:08:19,189 --> 00:08:21,400
 Onu Bitcoin betiklerinde kullanmanın bir yolu.
 
 122
-00:08:20,254 --> 00:08:22,445
+00:08:21,440 --> 00:08:23,631
 Ve en az bir yeni çıktı türü.
 
 123
-00:08:23,245 --> 00:08:25,590
+00:08:24,431 --> 00:08:26,776
 Hash tabanlı imzalara bakıyorlar.
 
 124
-00:08:25,630 --> 00:08:29,095
+00:08:26,816 --> 00:08:30,281
 Bitcoin madenciliğini zaten koruyan matematik ailesi.
 
 125
-00:08:29,795 --> 00:08:32,761
+00:08:30,981 --> 00:08:33,947
 Sorun boyut. Bugünkü imza 64 bayt.
 
 126
-00:08:32,801 --> 00:08:35,623
+00:08:33,987 --> 00:08:36,809
 Standart hash tabanlı imzalar binlerce bayta ulaşıyor.
 
 127
-00:08:36,424 --> 00:08:40,227
+00:08:37,610 --> 00:08:41,413
 Ve hiçbir güncelleme bir coin'i kendi başına taşıyamaz. Sahibinin taşıması gerekir.
 
 128
-00:08:41,027 --> 00:08:44,256
+00:08:42,213 --> 00:08:45,442
 Farklı tahminlere göre 6,5 ila 7 milyon bitcoin'in
 
 129
-00:08:44,296 --> 00:08:48,225
+00:08:45,482 --> 00:08:49,411
 açık anahtarı zaten blockchain'de. Tüm coin'lerin yaklaşık üçte biri.
 
 130
-00:08:48,265 --> 00:08:51,242
+00:08:49,451 --> 00:08:52,428
 Bunlardan yaklaşık bir milyonu Satoshi'ye atfediliyor.
 
 131
-00:08:52,042 --> 00:08:54,961
+00:08:53,228 --> 00:08:56,147
 Sahiplerinden kaçının onları bir gün taşıyacağını kimse bilmiyor.
 
 132
-00:08:55,861 --> 00:08:59,413
+00:08:57,046 --> 00:09:00,598
 Benimsenme, diye yazdı geliştiriciler, Bitcoin kullanıcılarına bağlı olacak.
 
 133
-00:08:59,453 --> 00:09:00,821
+00:09:00,638 --> 00:09:02,006
 Diğer her öneri gibi.
 
 134
-00:09:04,420 --> 00:09:06,429
+00:09:05,606 --> 00:09:07,615
 Peki, bu sefer de aynı mı olacak?
 
 135
-00:09:07,329 --> 00:09:10,451
+00:09:08,515 --> 00:09:11,637
 Bu videonun yapıldığı tarih itibarıyla kayıtlarda olan şu.
 
 136
-00:09:11,152 --> 00:09:15,623
+00:09:12,338 --> 00:09:16,809
 Kimse bir Bitcoin özel anahtarını kurtarmanın yolunu açıkça göstermedi. Yapay zekâyla değil.
 
 137
-00:09:15,663 --> 00:09:17,282
+00:09:16,849 --> 00:09:18,468
 Bir kuantum bilgisayarla da değil.
 
 138
-00:09:18,082 --> 00:09:22,271
+00:09:19,268 --> 00:09:23,457
 ABD hükümeti keşiflerin acil ve yaygın bir tehdit olmadığını söylüyor.
 
 139
-00:09:22,311 --> 00:09:23,858
+00:09:23,497 --> 00:09:25,044
 Ne olduklarını söylemedi.
 
 140
-00:09:24,657 --> 00:09:28,866
+00:09:25,843 --> 00:09:30,052
 Çözüm kâğıt üzerinde var. Ağda henüz yok.
 
 141
-00:09:29,766 --> 00:09:33,009
+00:09:30,952 --> 00:09:34,195
 Önceki her çöküş insanlara duyulan güvenle ilgiliydi.
 
 142
-00:09:33,049 --> 00:09:36,879
+00:09:34,235 --> 00:09:38,065
 Borsalar, hükümetler, kurucular. Bitcoin hepsinden sağ çıktı.
 
 143
-00:09:37,679 --> 00:09:39,554
+00:09:38,865 --> 00:09:40,740
 Bu ise matematiğe duyulan güvenle ilgili.
 
 144
-00:09:39,594 --> 00:09:42,884
+00:09:40,780 --> 00:09:44,070
 Ve yeni matematiği en iyi bilenler konuşmuyor.
 
 145
-00:09:43,884 --> 00:09:49,573
+00:09:45,070 --> 00:09:50,759
 Cumartesiye kadar Bitcoin 41.000 $'ın altına düşmüştü. Ve hiçbir kilit açılmamıştı.
 
 146
-00:09:50,773 --> 00:09:53,492
+00:09:51,959 --> 00:09:54,678
 Bu değişirse aşağıdaki açıklamayı güncelleyeceğiz.
 
 147
-00:09:54,492 --> 00:09:55,759
+00:09:55,678 --> 00:09:56,945
 Burası Siphon Files.

@@ -15,10 +15,10 @@ CHAPTERS
 0:49 Every time
 2:47 The one-way door
 4:09 The warning
-5:19 The sell-off
-6:57 Friday
-7:50 The fix
-9:02 Is this time the same?
+5:21 The sell-off
+6:58 Friday
+7:51 The fix
+9:03 Is this time the same?
 
 SOURCES
 [S1] Bitcoin price history and the 3–4 December 2026 moves: CoinMarketCap / CoinGecko historical data (approximate key points)

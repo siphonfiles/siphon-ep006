@@ -152,7 +152,8 @@
  {
   "id": "a20",
   "text": "Every crash before this one hit something around Bitcoin. An exchange. A government. A fraud. This time, the fear was about the maths that guards every coin.",
-  "thomas": false
+  "thomas": false,
+  "seed": 3
  },
  {
   "id": "b1",
@@ -211,8 +212,9 @@
  },
  {
   "id": "c1",
-  "text": "December the second. The NSA, CISA and the White House's cyber office publish a joint statement.",
-  "thomas": false
+  "text": "December the second. The NSA, America's cyber defence agency and the White House's cyber office publish a joint statement.",
+  "thomas": false,
+  "seed": 5
  },
  {
   "id": "c2",
