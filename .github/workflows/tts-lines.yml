@@ -42,4 +42,5 @@ jobs:
           git fetch --depth 1 origin voice-tests || true
           if git rev-parse --verify -q origin/voice-tests; then git switch -c voice-tests origin/voice-tests; else git switch --orphan voice-tests; fi
           mkdir -p "lines/${{ inputs.name }}" && cp /tmp/pub/* "lines/${{ inputs.name }}/"
-          git add lines && git commit -m "tts-lines ${{ inputs.name }} (run ${GITHUB_RUN_NUMBER})" && git push origin voice-tests
+          git add lines && git commit -m "tts-lines ${{ inputs.name }} (run ${GITHUB_RUN_NUMBER})"
+          for i in 1 2 3 4 5 6; do git push origin voice-tests && break; sleep $((RANDOM%10+5)); git fetch --depth 20 origin voice-tests && git rebase origin/voice-tests || { git rebase --abort; git reset --soft origin/voice-tests; git commit -m "tts-lines ${{ inputs.name }} retry"; }; done
