@@ -41,7 +41,7 @@ SOURCES
 [S18] Joint statement by nine Bitcoin developers, Delving Bitcoin, 3 December 2026, 21:22 UTC
 [S19] CoinGlass liquidation data, 4–5 December 2026
 [S20] Arkham "Satoshi Nakamoto" label, 50 BTC moved 5 December 2026 (block 30178 coins, early miner); Cointelegraph on X: x.com/i/status/2129169247372812734
-[S21] BeInCrypto, Willy Woo sells 80% of his bitcoin, 5 December 2026
+[S21] BeInCrypto, Willy Woo reportedly sold 80% of his bitcoin (per a subscriber note shared on X; not confirmed by Woo), 5 December 2026
 [S22] BIP-360 (Hunter Beast, Ethan Heilman, Isabel Foxen Duke), github.com/bitcoin/bips, merged as Draft 11 February 2026
 [S23] Estimates of coins with exposed public keys: ARK Invest (~6.9M BTC), Presidio Bitcoin (~6.5M BTC)
 [S25] Reuters, "Bitcoin down 13.8% at $41,399", 5 December 2026, 13:05 GMT; PANews / OKX market data, BTC below $41,000, 5 December 2026

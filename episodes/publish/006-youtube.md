@@ -3,7 +3,8 @@
 Durata ~10:00. Fără Thomas pe ecran și fără mențiuni despre AI în video (doar în descriere). Publicare: duminică 6 dec 2026, 18:00. Fără ilustrații noi (cota HF a zilei consumată): grafică din cod + 14 capturi X (`evidence/ep006/x/`).
 
 ## Titluri (de ales de proprietar)
-1. **Bitcoin Fell Below $41K. Is This Time Different?** (ALES de proprietar 15:29; recomandat: confirmat în primele 30 s, cifra + întrebarea poveștii; nu promite un răspuns pe care nu-l avem)
+0. **The Bitcoin Crash to $41K: Is This Time Different?** (FINAL, proprietar 22:25; publicat 5 dec 22:35, `pm1Y1YxTjHs`; thumbnail test A/B E vs F)
+1. Bitcoin Fell Below $41K. Is This Time Different? (ales inițial de proprietar 15:29; recomandat: confirmat în primele 30 s, cifra + întrebarea poveștii; nu promite un răspuns pe care nu-l avem)
 2. Did AI Just Break Bitcoin? What's Actually on the Record
 3. AI vs. Bitcoin: Did the Lock Break?
 

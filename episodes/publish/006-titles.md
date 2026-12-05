@@ -1,6 +1,8 @@
 # Ep. 006 — titlul tradus (YouTube › Languages)
 
-EN: Bitcoin Fell Below $41K. Is This Time Different?
+EN: The Bitcoin Crash to $41K: Is This Time Different?
+
+(Titlurile de mai jos sunt cele inițiale; în Studio sunt acum variantele „crash”: ro „Prăbușirea Bitcoin la 41.000 $: va fi diferit de data asta?”, es „La caída de Bitcoin a 41.000 $…”, de „Der Bitcoin-Crash auf 41.000 $…” etc.)
 
 | Limba | Titlu |
 |---|---|
