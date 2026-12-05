@@ -302,7 +302,7 @@ def build(tl):
         caption="leveraged bets liquidated in a day", count_for=1.0, source="[S19]")
     add(s("e4"), s("e4b"), E.address_card, addr="50 BTC", label="ARKHAM LABEL · “SATOSHI NAKAMOTO”",
         note="SATURDAY 5 DECEMBER · MOVED", source="[S20]")
-    add(s("e4b"), s("e5"), E.countdown_v, v=1, label="< $41,000",
+    add(s("e4b"), s("e5"), X.price_floor, label="< $41,000",
         sub="SATURDAY 5 DECEMBER · LOWEST SINCE JANUARY 2024", source="[S25]")
     post(s("e5"), s("e6"), "13_cointelegraph_arkham_fake_labels_2129169247372812734.png", kicker="COINTELEGRAPH · ON X",
          source="[S20]")

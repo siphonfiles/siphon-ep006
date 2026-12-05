@@ -448,3 +448,27 @@ def clip3d(ctx, t, d, name, start=0.0, kicker=None, line=None, statement=None, s
                  face=SERIF, size=68, italic=True)
     if source:
         source_tag(ctx, source, a)
+
+
+def price_floor(ctx, t, d, label="< $41,000", sub="", source=None):
+    """A floor line that gives way: the price sinks below a marked level."""
+    a = fade_io(t, d)
+    lvl_y = 470
+    q = ease_in_out(prog(t, 0.3, 1.2))
+    # the floor line, breaking in the middle
+    gap = 220 * q
+    rgba(ctx, GREY, 0.6 * a)
+    ctx.set_line_width(3)
+    ctx.move_to(220, lvl_y); ctx.line_to(W / 2 - gap / 2, lvl_y)
+    ctx.move_to(W / 2 + gap / 2, lvl_y); ctx.line_to(W - 220, lvl_y)
+    ctx.stroke()
+    _label(ctx, "$41,000", 220, lvl_y - 18, a, GREY, 24)
+    # the marker dropping through the gap
+    y = lvl_y - 90 + 260 * q
+    rgba(ctx, RED, a)
+    ctx.new_path(); ctx.arc(W / 2, y, 14, 0, 2 * math.pi); ctx.fill()
+    text(ctx, label, W / 2, 360 - 40 * (1 - q), RED, a, align="center", face=MONO, size=120)
+    if sub:
+        _label(ctx, sub, W / 2, 860, a * prog(t, 0.8, 0.4), GREY, 26, "center")
+    if source:
+        source_tag(ctx, source, a)
