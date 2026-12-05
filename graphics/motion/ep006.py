@@ -23,8 +23,17 @@ S.END_NOTE = "Sources in the description"
 OUTSIDE = {"a14_blank_headstones", "c1_government_building", "c6_balcony_phone", "e1_rain_street", "g1_dawn_city",
            "g8_padlock_rain", "a12_island_penthouse"}
 # light sources per image (x, y in the 1920x1080 frame of the still, radius, mode): every light flickers (owner rule)
-LIGHTS = {}
-RIPPLE = {}
+LIGHTS = {
+    "a3_abandoned_office_tokyo": (1040, 90, 260, "flicker"), "a9_empty_subway": (900, 60, 400, "flicker"),
+    "b2_turnstile": (1082, 338, 300, "slow"), "b3_quantum_chandelier": (920, 400, 320, "slow"),
+    "b4_server_aisle": (741, 108, 260, "flicker"), "d1_red_wall": (960, 30, 300, "flicker"),
+    "d7_old_miner_pc": (740, 690, 80, "slow"), "e1_rain_street": (400, 72, 220, "flicker"),
+    "e4_tagged_box": (720, 60, 300, "flicker"), "e6_walking_away": (640, 80, 200, "flicker"),
+    "f1_locksmith_bench": (880, 280, 260, "flicker"), "g6_empty_podium": (1120, 520, 220, "slow"),
+    "t4_coat_hook_empty": (600, 220, 200, "flicker"), "t5_sealed_envelope": (1140, 140, 260, "flicker"),
+    "f2_new_lock": (700, 420, 220, "slow"),
+}
+RIPPLE = {"t1_falling_monitor", "d1_red_wall"}
 
 
 REJECTED = {"a12_island_penthouse", "c6_balcony_phone", "d13_round_table"}   # see illustrations/ep006/README.md
