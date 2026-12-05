@@ -1,0 +1,147 @@
+Freitagnacht. Bitcoin fällt in etwa 35 Minuten um 13 %.
+Er erreicht seinen tiefsten Preis seit fast 3 Jahren. Unter 42.000 $.
+Niemand hat ihn gehackt. Kein Schlüssel wurde gestohlen. Keine Münze wurde genommen.
+Und trotzdem hatten einige der Menschen, die ihn gebaut haben, bereits verkauft.
+Drei Tage lang hatte man der Welt erzählt, KI habe etwas gefunden.
+Und niemand wollte sagen, was.
+Bitcoin ist schon oft so abgestürzt. Viele Male. Und jedes Mal kam er zurück.
+Also stellten die Menschen diese Woche eine andere Frage.
+Ist es diesmal genauso?
+Alles hier gilt mit Stand 5. Dezember 2026.
+Heute vor 13 Jahren, am 5. Dezember 2013,
+forderte Chinas Zentralbank ihre Banken auf, sich von Bitcoin fernzuhalten.
+Bitcoin hatte gerade die Marke von 1.000 $ überschritten.
+Innerhalb weniger Wochen verlor er etwa die Hälfte.
+Zwei Monate später stoppte Mt. Gox, die größte Börse ihrer Zeit, die Auszahlungen.
+Dann brach sie zusammen.
+Im Januar 2015 lag Bitcoin unter 200 $. Ein Minus von etwa 85 %.
+Er kam zurück. Zwei Jahre später erreichte er ein neues Hoch.
+September 2017. China verbietet Token-Verkäufe und ordnet die Schließung seiner Börsen an.
+Bitcoin fällt um etwa 40 %.
+Drei Monate später erreichte er fast 20.000 $.
+Dann fiel er um 84 %.
+März 2020. Eine Pandemie. Bitcoin verliert an einem Tag etwa die Hälfte seines Werts.
+Ende des Jahres lag er über 20.000 $.
+Mai 2021. China verbietet das Mining. Bitcoin halbiert sich.
+November 2022. FTX bricht zusammen. Bitcoin fällt auf etwa 15.000 $. Minus 77 %.
+16 Monate später stellte er einen neuen Rekord auf.
+Eine Website führt Buch. Bis zum 1. Dezember wurde Bitcoin 486 Mal für tot erklärt.
+Der häufigste Name auf dieser Liste ist Peter Schiff, der Goldinvestor.
+Diese Woche schrieb er, Bitcoin-Halter erwarteten, dass er zurückkommt, wie immer.
+Und dass sie diesmal verkaufen sollten.
+Was ist diesmal also anders? Nicht die Größe des Absturzes.
+Seit seinem Hoch im Oktober 2025, fast 126.000 $, hat Bitcoin etwa zwei Drittel verloren.
+2018 und 2022 fiel er noch tiefer.
+Anders ist das Ziel.
+Jeder frühere Absturz traf etwas rund um Bitcoin. Eine Börse. Eine Regierung.
+Einen Betrug. Diesmal galt die Angst der Mathematik, die jede Münze schützt.
+Um einen Bitcoin auszugeben, signiert man mit einem privaten Schlüssel.
+Jeder kann diese Signatur mit dem öffentlichen Schlüssel prüfen.
+Vom privaten zum öffentlichen Schlüssel zu kommen ist leicht.
+Der Weg zurück gilt als unmöglich.
+Die Sicherheit von Bitcoin beruht auf dieser Einbahntür.
+Jahrelang hatte die Bedrohung für diese Tür nur einen Namen. Quantencomputer.
+Maschinen, die es in der nötigen Größe noch nicht gibt.
+Im Herbst 2026 tauchte ein zweiter Name auf. KI.
+Im November veröffentlichten Anthropic und OpenAI jeweils einen angeblichen Beweis für ein
+Problem, an dem Mathematiker seit den 1970er-Jahren gearbeitet hatten.
+Am 25. November schrieb der Informatiker Scott Aaronson, er sei
+praktisch sicher, dass die KI-Labore auf Bomben säßen. In der Kryptografie.
+Zwei Tage später fragte der Investor Chamath Palihapitiya,
+der einst einen Bitcoin für eine Million Dollar vorhergesagt hatte,
+in einem Essay, ob er unvermeidlich auf null fallen werde.
+Adam Back, dessen Arbeit im Bitcoin-Whitepaper zitiert wird, antwortete mit 6 Wörtern.
+Am 30. November veröffentlichte Anthropic 4 Arbeiten.
+Einen theoretischen Angriff auf die Mathematik hinter den neuen Post-Quanten-Standards.
+In eigenen Worten haben die Ergebnisse keine praktischen
+Folgen in der realen Welt für heutige Sicherheitssysteme.
+Kaum jemand zitierte diesen Satz.
+2. Dezember.
+NSA, CISA und das Cyberbüro des Weißen Hauses veröffentlichen eine gemeinsame Erklärung.
+US-KI-Unternehmen, heißt es, hätten Entdeckungen offengelegt, die
+die Sicherheit eines Teils der heute verwendeten Kryptografie betreffen.
+Sie nennt keinen Algorithmus.
+Und fügt hinzu, dass diese Fortschritte keine unmittelbare und breite Bedrohung darstellen.
+Die NSA weist die Betreiber nationaler Sicherheitssysteme an,
+auf Post-Quanten-Kryptografie umzustellen. Sofort.
+8 der größten Technologieunternehmen unterstützen die Empfehlung in einer gemeinsamen Erklärung.
+Am Abend, kalifornischer Zeit, beginnt Cloudflare-Chef
+Matthew Prince, auf X Fragen zu beantworten.
+Gefragt, ob KI RSA geknackt habe, die Verschlüsselung hinter dem Schloss in Ihrem
+Browser, antwortet er: „Es gibt Schlimmeres als das.“ Später löschte er es.
+Dann schreibt er: „Ignoriert das nicht.
+Ja, wir wurden über etwas informiert. Ja, es ist eine große Sache.“
+Gefragt, welche Systeme betroffen seien, schrieb er:
+„Geht davon aus: alles, was RSA oder Elliptische-Kurven-Kryptografie nutzt.“
+Bitcoin signiert jede Transaktion mit elliptischen Kurven.
+Donnerstag, 3. Dezember. Bitcoin fällt um bis zu 14 %, auf etwa 50.800 $.
+BitPaine, ein bekannter Bitcoin-Befürworter,
+schreibt, er habe etwa die Hälfte seiner Bitcoin verkauft.
+Er fühle sich moralisch verpflichtet, es seinen Followern zu sagen.
+Minuten später antwortet Hunter Beast.
+Er ist Mitautor von BIP-360.
+Dem Vorschlag, der Bitcoin genau vor dieser Art von Angriff schützen soll.
+„Ich bin ehrlich“, schreibt er. „Ich habe auch gerade verkauft.
+Ich lebe von Bitcoin und kann mir die Volatilität nicht leisten.“
+Zwei Tage später fügte er hinzu, er habe keine geheimen Informationen.
+Märkte sind irrational, schrieb er, und seine Rechnungen lauten auf Dollar.
+Auf der Blockchain beginnt sich etwas anderes zu bewegen.
+Münzen aus Bitcoins frühesten Tagen. Rund 17 Jahre unberührt.
+Ihre Besitzer verschieben sie an Adressen, die den öffentlichen Schlüssel verbergen.
+Fast 3.000 Münzen an einem Tag, nach Hunter Beasts Zählung. „Warum jetzt?“, fragt er.
+Elon Musk postet, dein Bitcoin sei sicher. Vorerst. Mit einem lachenden Emoji.
+Michael Saylor schreibt, kein praktischer KI- oder Quantenangriff auf
+Bitcoins Kryptografie sei öffentlich nachgewiesen worden.
+Peter Schiff fragt, wie es mit diesem digitalen Gold so läuft.
+An diesem Tag berichtet die Financial Times, die
+Entdeckungen stammten von OpenAI und Anthropic.
+Und laut zwei damit vertrauten Personen hätten sie RSA-2048 nicht geknackt.
+Am Abend veröffentlichen 9 Bitcoin-Entwickler eine gemeinsame Erklärung.
+Post-Quanten-Signaturen haben jetzt für sie höchste Priorität.
+Freitag. Bitcoin fällt unter 50.000 $.
+Am Abend, New Yorker Zeit, fällt er in rund 35 Minuten um etwa 13 %.
+Unter 42.000 $.
+Gehebelte Wetten von fast 4 Milliarden $ werden an einem Tag liquidiert.
+Samstagmorgen, noch ein Alarm.
+Eine von der Analysefirma Arkham als Satoshi Nakamoto markierte Wallet bewegt 50 Bitcoin.
+Der Preis fällt erneut.
+Am Samstagnachmittag liegt Bitcoin unter 41.000 $.
+Sein tiefster Preis seit Januar 2024.
+Es war nicht Satoshi. Ein Entwickler verfolgte die Münzen zu einem frühen Miner zurück.
+Und Cointelegraph berichtete, Arkham habe erklärt, sein System sei
+gehackt worden, um falsche Satoshi-Labels hinzuzufügen.
+Am selben Tag sagte der Analyst Willy Woo seinen Abonnenten,
+er habe 80 % seiner Bitcoin verkauft.
+Was tut Bitcoin also tatsächlich dagegen?
+BIP-360, Hunter Beasts Vorschlag, fügt einen neuen Output-Typ hinzu, der
+den öffentlichen Schlüssel erst beim Ausgeben preisgibt.
+Er wurde im Februar ins Bitcoin-Vorschlagsverzeichnis aufgenommen. Er ist noch ein Entwurf.
+Die 9 Entwickler, darunter einige der bekanntesten
+Bitcoin-Mitwirkenden, versprachen Entwürfe bis Ende Januar 2027. Eine Post-Quanten-Signatur.
+Einen Weg, sie in Bitcoins Skripten zu nutzen.
+Und mindestens einen neuen Output-Typ.
+Sie prüfen hashbasierte Signaturen.
+Dieselbe Familie von Mathematik, die schon das Bitcoin-Mining absichert.
+Der Haken ist die Größe. Die heutige Signatur hat 64 Bytes.
+Die standardmäßigen hashbasierten erreichen Tausende.
+Und kein Upgrade kann eine Münze von selbst bewegen. Ihr Besitzer muss sie bewegen.
+Verschiedenen Schätzungen zufolge haben 6,5 bis 7 Millionen Bitcoin
+ihren öffentlichen Schlüssel bereits auf der Blockchain. Etwa ein Drittel aller Münzen.
+Rund eine Million davon werden Satoshi zugeschrieben.
+Niemand weiß, wie viele ihrer Besitzer sie je bewegen werden.
+Die Einführung, schrieben die Entwickler, hängt von den Bitcoin-Nutzern ab.
+Wie bei jedem anderen Vorschlag.
+Also: Ist es diesmal genauso?
+Das ist der Stand der Dinge, zum Zeitpunkt der Erstellung dieses Videos.
+Niemand hat öffentlich gezeigt, wie man einen privaten Bitcoin-Schlüssel wiederherstellt. Nicht mit KI.
+Nicht mit einem Quantencomputer.
+Die US-Regierung sagt, die Entdeckungen seien keine unmittelbare und breite Bedrohung.
+Sie hat nicht gesagt, was sie sind.
+Die Lösung existiert auf dem Papier. Im Netzwerk existiert sie noch nicht.
+Jeder frühere Absturz drehte sich um Vertrauen in Menschen.
+Börsen, Regierungen, Gründer. Bitcoin hat sie alle überlebt.
+Bei diesem geht es um Vertrauen in die Mathematik.
+Und die, die am meisten über die neue Mathematik wissen, schweigen.
+Bis Samstag war Bitcoin unter 41.000 $ gefallen. Und kein Schloss war geöffnet worden.
+Wenn sich das ändert, aktualisieren wir die Beschreibung unten.
+Das ist Siphon Files.

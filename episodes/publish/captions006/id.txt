@@ -1,0 +1,147 @@
+Jumat malam. Bitcoin anjlok 13% dalam sekitar 35 menit.
+Ia menyentuh harga terendah dalam hampir 3 tahun. Di bawah $42.000.
+Tidak ada yang meretasnya. Tidak ada kunci yang dicuri. Tidak ada koin yang diambil.
+Namun, beberapa orang yang membangunnya sudah menjual.
+Selama tiga hari, dunia diberi tahu bahwa AI telah menemukan sesuatu.
+Dan tidak ada yang mau mengatakan apa.
+Bitcoin pernah jatuh seperti ini. Berkali-kali. Dan setiap kali, ia kembali.
+Jadi minggu ini, orang-orang mengajukan pertanyaan lain.
+Apakah kali ini akan sama?
+Semua yang ada di sini berlaku per 5 Desember 2026.
+Tepat 13 tahun lalu, pada 5 Desember 2013,
+bank sentral China meminta bank-banknya menjauhi Bitcoin.
+Bitcoin baru saja melewati $1.000.
+Dalam beberapa minggu, nilainya hilang sekitar separuh.
+Dua bulan kemudian, Mt. Gox, bursa terbesar saat itu, menghentikan penarikan.
+Lalu bursa itu runtuh.
+Pada Januari 2015, Bitcoin di bawah $200. Turun sekitar 85%.
+Ia kembali. Dua tahun kemudian, ia mencetak rekor tertinggi baru.
+September 2017. China melarang penjualan token dan memerintahkan bursanya ditutup.
+Bitcoin turun sekitar 40%.
+Tiga bulan kemudian, harganya hampir $20.000.
+Lalu jatuh 84%.
+Maret 2020. Pandemi. Bitcoin kehilangan sekitar separuh nilainya dalam sehari.
+Pada akhir tahun itu, harganya di atas $20.000.
+Mei 2021. China melarang penambangan. Bitcoin turun separuh.
+November 2022. FTX runtuh. Bitcoin jatuh ke sekitar $15.000. Turun 77%.
+16 bulan kemudian, ia mencetak rekor baru.
+Satu situs mencatatnya. Per 1 Desember, Bitcoin telah dinyatakan mati 486 kali.
+Nama yang paling sering ada di daftar itu adalah Peter Schiff, investor emas.
+Minggu ini ia menulis bahwa pemegang Bitcoin berharap harganya kembali, seperti biasa.
+Dan bahwa kali ini, mereka sebaiknya menjual.
+Lalu apa yang berbeda kali ini? Bukan besarnya kejatuhan.
+Dari puncaknya pada Oktober 2025, dekat $126.000, Bitcoin turun sekitar dua pertiga.
+Pada 2018 dan 2022, ia jatuh lebih dalam.
+Yang berbeda adalah sasarannya.
+Setiap kejatuhan sebelumnya menghantam sesuatu di sekitar Bitcoin. Sebuah bursa. Sebuah pemerintah.
+Sebuah penipuan. Kali ini, ketakutannya soal matematika yang menjaga setiap koin.
+Untuk membelanjakan bitcoin, Anda menandatangani dengan kunci privat.
+Siapa pun bisa memeriksa tanda tangan itu dengan kunci publik Anda.
+Dari kunci privat ke kunci publik itu mudah.
+Kembali ke belakang diyakini mustahil.
+Keamanan Bitcoin bertumpu pada pintu satu arah itu.
+Selama bertahun-tahun, ancaman bagi pintu itu hanya punya satu nama. Komputer kuantum.
+Mesin yang belum ada dalam ukuran yang dibutuhkan.
+Pada musim gugur 2026, muncul nama kedua. AI.
+Pada November, Anthropic dan OpenAI masing-masing menerbitkan klaim bukti atas sebuah
+masalah yang dikerjakan para matematikawan sejak 1970-an.
+Pada 25 November, ilmuwan komputer Scott Aaronson menulis bahwa ia
+hampir yakin laboratorium AI sedang memegang bom. Dalam kriptografi.
+Dua hari kemudian, investor Chamath Palihapitiya,
+yang pernah memprediksi Bitcoin seharga satu juta dolar,
+bertanya dalam esai apakah ia pasti akan jatuh ke nol.
+Adam Back, yang karyanya dikutip dalam white paper Bitcoin, menjawab dalam 6 kata.
+Pada 30 November, Anthropic menerbitkan 4 makalah.
+Sebuah serangan teoretis pada matematika di balik standar pascakuantum yang baru.
+Dalam kata-katanya sendiri, hasilnya tidak memiliki konsekuensi praktis
+di dunia nyata bagi sistem keamanan saat ini.
+Hampir tidak ada yang mengutip kalimat itu.
+2 Desember.
+NSA, CISA, dan kantor siber Gedung Putih menerbitkan pernyataan bersama.
+Perusahaan AI Amerika, katanya, telah mengungkap temuan yang memengaruhi
+keamanan sebagian kriptografi yang digunakan saat ini.
+Pernyataan itu tidak menyebut algoritma apa pun.
+Dan menambahkan bahwa kemajuan ini bukan ancaman yang langsung dan meluas.
+NSA meminta pemilik sistem keamanan nasional untuk
+beralih ke kriptografi pascakuantum. Segera.
+8 perusahaan teknologi terbesar mendukung panduan itu dalam pernyataan bersama.
+Malam itu, waktu California, CEO Cloudflare,
+Matthew Prince, mulai menjawab pertanyaan di X.
+Ditanya apakah AI telah membobol RSA, enkripsi di balik ikon gembok di
+browser Anda, ia menjawab: "Ada hal yang lebih buruk dari itu." Kemudian ia menghapusnya.
+Lalu ia menulis: "Jangan abaikan ini.
+Ya, kami diberi tahu tentang sesuatu. Ya, ini masalah besar."
+Ditanya sistem mana yang terdampak, ia menulis:
+"Anggap saja apa pun yang memakai RSA atau kriptografi kurva eliptik."
+Bitcoin menandatangani setiap transaksi dengan kurva eliptik.
+Kamis, 3 Desember. Bitcoin jatuh hingga 14%, ke sekitar $50.800.
+BitPaine, pendukung Bitcoin yang terkenal,
+menulis bahwa ia telah menjual kira-kira separuh bitcoinnya.
+Ia merasa wajib secara moral memberi tahu pengikutnya.
+Beberapa menit kemudian, Hunter Beast membalas.
+Ia salah satu penulis BIP-360.
+Usulan yang ditulis untuk melindungi Bitcoin dari serangan seperti ini.
+"Jujur saja," tulisnya. "Saya juga baru menjual.
+Saya hidup dari bitcoin, dan saya tidak bisa menanggung volatilitasnya."
+Dua hari kemudian, ia menambahkan bahwa ia tidak punya informasi rahasia.
+Pasar itu irasional, tulisnya, dan tagihannya dalam dolar.
+Di blockchain, sesuatu yang lain mulai bergerak.
+Koin yang ditambang pada hari-hari awal Bitcoin. Tak tersentuh sekitar 17 tahun.
+Pemiliknya memindahkannya ke alamat yang menyembunyikan kunci publik.
+Hampir 3.000 koin dalam sehari, menurut hitungan Hunter Beast. "Kenapa sekarang?" tanyanya.
+Elon Musk mengunggah bahwa bitcoin Anda aman. Untuk sekarang. Dengan emoji tertawa.
+Michael Saylor menulis bahwa belum ada serangan AI atau kuantum yang praktis terhadap
+kriptografi Bitcoin yang pernah ditunjukkan secara publik.
+Peter Schiff bertanya bagaimana kabar emas digital itu.
+Hari itu, Financial Times melaporkan bahwa
+temuan itu berasal dari OpenAI dan Anthropic.
+Dan bahwa, menurut dua orang yang mengetahuinya, temuan itu tidak membobol RSA-2048.
+Malam itu, 9 pengembang Bitcoin menerbitkan pernyataan bersama.
+Tanda tangan pascakuantum kini menjadi prioritas utama mereka.
+Jumat. Bitcoin turun di bawah $50.000.
+Pada malam hari, waktu New York, ia turun sekitar 13% dalam kira-kira 35 menit.
+Di bawah $42.000.
+Taruhan dengan leverage hampir $4 miliar dilikuidasi dalam sehari.
+Sabtu pagi, satu peringatan lagi.
+Dompet berlabel Satoshi Nakamoto oleh firma analitik Arkham memindahkan 50 bitcoin.
+Harga turun lagi.
+Pada Sabtu sore, Bitcoin di bawah $41.000.
+Harga terendahnya sejak Januari 2024.
+Itu bukan Satoshi. Seorang pengembang melacak koin itu ke penambang awal.
+Dan Cointelegraph melaporkan bahwa Arkham mengatakan sistemnya telah
+diretas untuk menambahkan label Satoshi palsu.
+Hari yang sama, analis Willy Woo memberi tahu pelanggannya
+bahwa ia telah menjual 80% bitcoinnya.
+Lalu, apa yang sebenarnya dilakukan Bitcoin soal ini?
+BIP-360, usulan Hunter Beast, menambahkan jenis output baru yang
+tidak mengungkap kunci publik sampai dibelanjakan.
+Usulan ini masuk ke repositori usulan Bitcoin pada Februari. Masih berupa draf.
+Ke-9 pengembang itu, di antaranya beberapa kontributor Bitcoin yang
+paling dikenal, menjanjikan draf hingga akhir Januari 2027. Tanda tangan pascakuantum.
+Cara memakainya dalam skrip Bitcoin.
+Dan setidaknya satu jenis output baru.
+Mereka mengkaji tanda tangan berbasis hash.
+Keluarga matematika yang sama yang sudah mengamankan penambangan Bitcoin.
+Masalahnya adalah ukuran. Tanda tangan saat ini 64 byte.
+Yang standar berbasis hash mencapai ribuan.
+Dan tidak ada pembaruan yang bisa memindahkan koin dengan sendirinya. Pemiliknya harus memindahkannya.
+Menurut berbagai perkiraan, 6,5 hingga 7 juta bitcoin
+kunci publiknya sudah ada di blockchain. Sekitar sepertiga dari semua koin.
+Sekitar satu juta di antaranya dikaitkan dengan Satoshi.
+Tak ada yang tahu berapa banyak pemiliknya yang akan memindahkannya.
+Adopsi, tulis para pengembang, akan bergantung pada pengguna Bitcoin.
+Seperti usulan lainnya.
+Jadi, apakah kali ini akan sama?
+Inilah yang tercatat, per tanggal video ini dibuat.
+Belum ada yang menunjukkan secara publik cara memulihkan kunci privat Bitcoin. Tidak dengan AI.
+Tidak dengan komputer kuantum.
+Pemerintah AS mengatakan temuan itu bukan ancaman yang langsung dan meluas.
+Pemerintah belum mengatakan apa temuan itu.
+Solusinya ada di atas kertas. Belum ada di jaringan.
+Setiap kejatuhan sebelumnya adalah soal kepercayaan pada manusia.
+Bursa, pemerintah, pendiri. Bitcoin bertahan melewati semuanya.
+Yang ini soal kepercayaan pada matematika.
+Dan orang-orang yang paling paham matematika baru itu tidak bicara.
+Hingga Sabtu, Bitcoin telah jatuh di bawah $41.000. Dan tidak ada gembok yang terbuka.
+Jika itu berubah, kami akan memperbarui deskripsi di bawah.
+Ini Siphon Files.

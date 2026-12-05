@@ -1,0 +1,147 @@
+Cuma gecesi. Bitcoin yaklaşık 35 dakikada %13 düşüyor.
+Neredeyse 3 yılın en düşük fiyatına iniyor. 42.000 $'ın altına.
+Kimse onu hacklemedi. Hiçbir anahtar çalınmadı. Hiçbir coin alınmadı.
+Yine de onu inşa edenlerin bazıları çoktan satmıştı.
+Üç gündür dünyaya yapay zekânın bir şey bulduğu söyleniyordu.
+Ve kimse ne olduğunu söylemiyordu.
+Bitcoin daha önce de böyle çöktü. Defalarca. Ve her seferinde geri döndü.
+Bu hafta insanlar başka bir soru sordu.
+Bu sefer de aynı mı olacak?
+Buradaki her şey 5 Aralık 2026 itibarıyladır.
+Tam 13 yıl önce bugün, 5 Aralık 2013'te,
+Çin merkez bankası bankalarına Bitcoin'den uzak durmalarını söyledi.
+Bitcoin 1.000 $'ı yeni geçmişti.
+Birkaç hafta içinde yaklaşık yarısını kaybetti.
+İki ay sonra, döneminin en büyük borsası Mt. Gox çekimleri durdurdu.
+Sonra çöktü.
+Ocak 2015'te Bitcoin 200 $'ın altındaydı. Yaklaşık %85 düşüş.
+Geri döndü. İki yıl sonra yeni bir zirve yaptı.
+Eylül 2017. Çin token satışlarını yasaklıyor ve borsalarının kapatılmasını emrediyor.
+Bitcoin yaklaşık %40 düşüyor.
+Üç ay sonra 20.000 $'a yaklaştı.
+Sonra %84 düştü.
+Mart 2020. Bir pandemi. Bitcoin bir günde değerinin yaklaşık yarısını kaybediyor.
+O yılın sonunda 20.000 $'ın üzerindeydi.
+Mayıs 2021. Çin madenciliği yasaklıyor. Bitcoin yarıya iniyor.
+Kasım 2022. FTX çöküyor. Bitcoin yaklaşık 15.000 $'a düşüyor. %77 düşüş.
+16 ay sonra yeni bir rekor kırdı.
+Bir site sayıyor. 1 Aralık itibarıyla Bitcoin 486 kez öldü ilan edilmişti.
+O listedeki en sık isim altın yatırımcısı Peter Schiff.
+Bu hafta, Bitcoin sahiplerinin her zamanki gibi geri dönmesini beklediğini yazdı.
+Ve bu sefer satmaları gerektiğini.
+Peki bu sefer ne farklı? Düşüşün büyüklüğü değil.
+Ekim 2025'teki yaklaşık 126.000 $'lık zirvesinden bu yana Bitcoin üçte iki kadar düştü.
+2018 ve 2022'de daha da fazla düşmüştü.
+Farklı olan hedef.
+Önceki her çöküş Bitcoin'in çevresindeki bir şeyi vurdu. Bir borsayı. Bir hükümeti.
+Bir dolandırıcılığı. Bu sefer korku her coin'i koruyan matematikle ilgiliydi.
+Bir bitcoin harcamak için özel anahtarla imzalarsınız.
+Herkes bu imzayı açık anahtarınızla kontrol edebilir.
+Özel anahtardan açık anahtara gitmek kolaydır.
+Geri dönmenin imkânsız olduğuna inanılır.
+Bitcoin'in güvenliği bu tek yönlü kapıya dayanır.
+Yıllarca o kapıya yönelik tehdidin tek bir adı vardı. Kuantum bilgisayarlar.
+Henüz gereken boyutta var olmayan makineler.
+2026 sonbaharında ikinci bir isim ortaya çıktı. Yapay zekâ.
+Kasım'da Anthropic ve OpenAI, matematikçilerin 1970'lerden beri üzerinde çalıştığı bir
+problem için her biri bir kanıt yayımladığını öne sürdü.
+25 Kasım'da bilgisayar bilimci Scott Aaronson, yapay zekâ
+laboratuvarlarının bombalar üzerinde oturduğundan neredeyse emin olduğunu yazdı. Kriptografide.
+İki gün sonra yatırımcı Chamath Palihapitiya,
+bir zamanlar bir milyon dolarlık Bitcoin öngören biri,
+bir makalede kaçınılmaz olarak sıfıra gidip gitmeyeceğini sordu.
+Çalışması Bitcoin teknik belgesinde alıntılanan Adam Back 6 kelimeyle yanıt verdi.
+30 Kasım'da Anthropic 4 makale yayımladı.
+Yeni kuantum sonrası standartların matematiğine yönelik teorik bir saldırı.
+Kendi ifadesiyle sonuçların, bugünün güvenlik sistemleri için
+gerçek dünyada pratik sonuçları yok.
+Neredeyse kimse bu cümleyi alıntılamadı.
+2 Aralık.
+NSA, CISA ve Beyaz Saray'ın siber ofisi ortak bir açıklama yayımlıyor.
+Açıklamaya göre ABD'li yapay zekâ şirketleri, bugün kullanılan bazı kriptografinin
+güvenliğini etkileyen keşifleri bildirdi.
+Hiçbir algoritmanın adını vermiyor.
+Ve bu ilerlemelerin acil ve yaygın bir tehdit oluşturmadığını ekliyor.
+NSA, ulusal güvenlik sistemlerinin sahiplerine
+kuantum sonrası kriptografiye geçmelerini söylüyor. Hemen.
+En büyük 8 teknoloji şirketi ortak bir açıklamayla bu yönlendirmeyi destekliyor.
+O akşam, Kaliforniya saatiyle, Cloudflare'in CEO'su
+Matthew Prince X'te soruları yanıtlamaya başlıyor.
+Yapay zekânın RSA'yı, tarayıcınızdaki kilit simgesinin ardındaki şifrelemeyi kırıp kırmadığı
+sorulunca: "Bundan daha kötü şeyler var" diye yanıtlıyor. Sonra bunu sildi.
+Ardından şunu yazıyor: "Bunu görmezden gelmeyin.
+Evet, bir konuda bilgilendirildik. Evet, bu büyük bir mesele."
+Hangi sistemlerin etkilendiği sorulunca şunu yazdı:
+"RSA ya da eliptik eğri kriptografisi kullanan her şeyi varsayın."
+Bitcoin her işlemi eliptik eğrilerle imzalar.
+Perşembe, 3 Aralık. Bitcoin %14'e kadar düşerek yaklaşık 50.800 $'a iniyor.
+Tanınmış bir Bitcoin savunucusu olan BitPaine,
+bitcoin'lerinin kabaca yarısını sattığını yazıyor.
+Takipçilerine söylemeyi ahlaki bir yükümlülük olarak gördüğünü söylüyor.
+Dakikalar sonra Hunter Beast yanıt veriyor.
+BIP-360'ın ortak yazarı.
+Bitcoin'i tam da bu tür saldırılardan korumak için yazılmış öneri.
+"Dürüst olacağım" diye yazıyor. "Ben de az önce sattım.
+Bitcoin'le geçiniyorum ve bu oynaklığı göze alamam."
+İki gün sonra hiçbir gizli bilgisi olmadığını ekledi.
+Piyasalar irrasyoneldir, diye yazdı, faturaları da dolar cinsinden.
+Blockchain'de başka bir şey kıpırdamaya başlıyor.
+Bitcoin'in ilk günlerinde kazılmış coin'ler. Yaklaşık 17 yıldır dokunulmamış.
+Sahipleri onları açık anahtarı gizli tutan adreslere taşıyor.
+Hunter Beast'in hesabına göre bir günde yaklaşık 3.000 coin. "Neden şimdi?" diye soruyor.
+Elon Musk, bitcoin'inizin güvende olduğunu paylaşıyor. Şimdilik. Gülen bir emojiyle.
+Michael Saylor, Bitcoin kriptografisine yönelik pratik bir yapay zekâ ya da
+kuantum saldırısının kamuya açık şekilde gösterilmediğini yazıyor.
+Peter Schiff o dijital altının nasıl gittiğini soruyor.
+O gün Financial Times,
+keşiflerin OpenAI ve Anthropic'ten geldiğini bildiriyor.
+Ve konuyu bilen iki kişiye göre RSA-2048'i kırmadıklarını.
+O akşam 9 Bitcoin geliştiricisi ortak bir açıklama yayımlıyor.
+Kuantum sonrası imzalar artık en büyük öncelikleri.
+Cuma. Bitcoin 50.000 $'ın altına iniyor.
+Akşam, New York saatiyle, yaklaşık 35 dakikada %13 kadar düşüyor.
+42.000 $'ın altına.
+Bir günde 4 milyar $'a yakın kaldıraçlı pozisyon tasfiye ediliyor.
+Cumartesi sabahı, bir uyarı daha.
+Analiz şirketi Arkham'ın Satoshi Nakamoto olarak etiketlediği bir cüzdan 50 bitcoin taşıyor.
+Fiyat yeniden düşüyor.
+Cumartesi öğleden sonra Bitcoin 41.000 $'ın altında.
+Ocak 2024'ten bu yana en düşük fiyatı.
+Satoshi değildi. Bir geliştirici coin'lerin izini erken dönem bir madenciye kadar sürdü.
+Cointelegraph da Arkham'ın, sahte Satoshi etiketleri eklemek için sisteminin
+hacklendiğini söylediğini bildirdi.
+Aynı gün analist Willy Woo abonelerine
+bitcoin'lerinin %80'ini sattığını söyledi.
+Peki Bitcoin bu konuda gerçekte ne yapıyor?
+Hunter Beast'in önerisi BIP-360, harcanana kadar açık anahtarı
+göstermeyen yeni bir çıktı türü ekliyor.
+Şubat'ta Bitcoin'in öneri deposuna eklendi. Hâlâ bir taslak.
+9 geliştirici, aralarında Bitcoin'in en tanınmış
+katkıcılarından bazıları, Ocak 2027 sonuna kadar taslak sözü verdi. Kuantum sonrası bir imza.
+Onu Bitcoin betiklerinde kullanmanın bir yolu.
+Ve en az bir yeni çıktı türü.
+Hash tabanlı imzalara bakıyorlar.
+Bitcoin madenciliğini zaten koruyan matematik ailesi.
+Sorun boyut. Bugünkü imza 64 bayt.
+Standart hash tabanlı imzalar binlerce bayta ulaşıyor.
+Ve hiçbir güncelleme bir coin'i kendi başına taşıyamaz. Sahibinin taşıması gerekir.
+Farklı tahminlere göre 6,5 ila 7 milyon bitcoin'in
+açık anahtarı zaten blockchain'de. Tüm coin'lerin yaklaşık üçte biri.
+Bunlardan yaklaşık bir milyonu Satoshi'ye atfediliyor.
+Sahiplerinden kaçının onları bir gün taşıyacağını kimse bilmiyor.
+Benimsenme, diye yazdı geliştiriciler, Bitcoin kullanıcılarına bağlı olacak.
+Diğer her öneri gibi.
+Peki, bu sefer de aynı mı olacak?
+Bu videonun yapıldığı tarih itibarıyla kayıtlarda olan şu.
+Kimse bir Bitcoin özel anahtarını kurtarmanın yolunu açıkça göstermedi. Yapay zekâyla değil.
+Bir kuantum bilgisayarla da değil.
+ABD hükümeti keşiflerin acil ve yaygın bir tehdit olmadığını söylüyor.
+Ne olduklarını söylemedi.
+Çözüm kâğıt üzerinde var. Ağda henüz yok.
+Önceki her çöküş insanlara duyulan güvenle ilgiliydi.
+Borsalar, hükümetler, kurucular. Bitcoin hepsinden sağ çıktı.
+Bu ise matematiğe duyulan güvenle ilgili.
+Ve yeni matematiği en iyi bilenler konuşmuyor.
+Cumartesiye kadar Bitcoin 41.000 $'ın altına düşmüştü. Ve hiçbir kilit açılmamıştı.
+Bu değişirse aşağıdaki açıklamayı güncelleyeceğiz.
+Burası Siphon Files.

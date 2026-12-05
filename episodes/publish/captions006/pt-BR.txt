@@ -1,0 +1,147 @@
+Sexta à noite. O Bitcoin cai 13% em cerca de 35 minutos.
+Atinge seu menor preço em quase 3 anos. Abaixo de US$ 42.000.
+Ninguém o hackeou. Nenhuma chave foi roubada. Nenhuma moeda foi levada.
+E mesmo assim, algumas das pessoas que o construíram já tinham vendido.
+Por três dias, o mundo ouviu que a IA tinha encontrado algo.
+E ninguém dizia o quê.
+O Bitcoin já despencou assim antes. Muitas vezes. E toda vez, ele voltou.
+Então, nesta semana, as pessoas fizeram outra pergunta.
+Desta vez vai ser igual?
+Tudo aqui é válido em 5 de dezembro de 2026.
+Há exatamente 13 anos, em 5 de dezembro de 2013,
+o banco central da China mandou seus bancos ficarem longe do Bitcoin.
+O Bitcoin tinha acabado de passar de US$ 1.000.
+Em poucas semanas, perdeu cerca de metade.
+Dois meses depois, a Mt. Gox, a maior corretora da época, suspendeu os saques.
+Depois, quebrou.
+Em janeiro de 2015, o Bitcoin estava abaixo de US$ 200. Queda de cerca de 85%.
+Ele voltou. Dois anos depois, bateu uma nova máxima.
+Setembro de 2017. A China proíbe vendas de tokens e manda fechar suas corretoras.
+O Bitcoin cai cerca de 40%.
+Três meses depois, chegou perto de US$ 20.000.
+Depois, caiu 84%.
+Março de 2020. Uma pandemia. O Bitcoin perde cerca de metade do valor em um dia.
+No fim daquele ano, estava acima de US$ 20.000.
+Maio de 2021. A China proíbe a mineração. O Bitcoin cai pela metade.
+Novembro de 2022. A FTX quebra. O Bitcoin cai para cerca de US$ 15.000. Queda de 77%.
+16 meses depois, bateu um novo recorde.
+Um site faz a contagem. Até 1º de dezembro, o Bitcoin tinha sido declarado morto 486 vezes.
+O nome mais frequente nessa lista é Peter Schiff, o investidor em ouro.
+Nesta semana, ele escreveu que os holders esperam que o Bitcoin volte, como sempre voltou.
+E que, desta vez, deveriam vender.
+Então, o que é diferente desta vez? Não o tamanho da queda.
+Desde o pico de outubro de 2025, perto de US$ 126.000, o Bitcoin caiu cerca de dois terços.
+Em 2018 e 2022, caiu ainda mais.
+O que é diferente é o alvo.
+Cada queda anterior atingiu algo em volta do Bitcoin. Uma corretora. Um governo.
+Uma fraude. Desta vez, o medo era sobre a matemática que protege cada moeda.
+Para gastar um bitcoin, você assina com uma chave privada.
+Qualquer um pode conferir essa assinatura com a sua chave pública.
+Ir da chave privada para a chave pública é fácil.
+Voltar é considerado impossível.
+A segurança do Bitcoin depende dessa porta de mão única.
+Por anos, a ameaça a essa porta teve um nome só. Computadores quânticos.
+Máquinas que ainda não existem no tamanho necessário.
+No outono de 2026, apareceu um segundo nome. A IA.
+Em novembro, a Anthropic e a OpenAI publicaram cada uma uma suposta prova de um
+problema em que matemáticos trabalhavam desde os anos 1970.
+Em 25 de novembro, o cientista da computação Scott Aaronson escreveu que estava
+praticamente certo de que os laboratórios de IA estavam sentados em bombas. Em criptografia.
+Dois dias depois, o investidor Chamath Palihapitiya,
+que certa vez previu um Bitcoin de um milhão de dólares,
+perguntou num ensaio se ele iria inevitavelmente a zero.
+Adam Back, cujo trabalho é citado no white paper do Bitcoin, respondeu em 6 palavras.
+Em 30 de novembro, a Anthropic publicou 4 artigos.
+Um ataque teórico à matemática por trás dos novos padrões pós-quânticos.
+Nas palavras dela, os resultados não têm consequências práticas
+no mundo real para os sistemas de segurança atuais.
+Quase ninguém citou essa frase.
+2 de dezembro.
+A NSA, a CISA e o escritório cibernético da Casa Branca publicam uma declaração conjunta.
+Empresas americanas de IA, diz o texto, revelaram descobertas que afetam
+a segurança de parte da criptografia usada hoje.
+Não cita nenhum algoritmo.
+E acrescenta que esses avanços não representam uma ameaça imediata e generalizada.
+A NSA manda os responsáveis por sistemas de segurança nacional
+migrarem para a criptografia pós-quântica. Imediatamente.
+8 das maiores empresas de tecnologia apoiam a orientação numa declaração conjunta.
+Naquela noite, no horário da Califórnia, o CEO da Cloudflare,
+Matthew Prince, começa a responder perguntas no X.
+Perguntado se a IA tinha quebrado o RSA, a criptografia por trás do cadeado do seu
+navegador, ele responde: "Há coisas piores que isso." Depois, apagou.
+Então ele escreve: "Não ignorem isso.
+Sim, fomos informados de algo. Sim, é algo grande."
+Perguntado quais sistemas foram afetados, escreveu:
+"Considerem qualquer coisa que use RSA ou criptografia de curva elíptica."
+O Bitcoin assina cada transação com curvas elípticas.
+Quinta-feira, 3 de dezembro. O Bitcoin cai até 14%, para cerca de US$ 50.800.
+BitPaine, um conhecido defensor do Bitcoin,
+escreve que vendeu cerca de metade dos seus bitcoins.
+Diz que se sente moralmente obrigado a contar aos seguidores.
+Minutos depois, Hunter Beast responde.
+Ele é coautor do BIP-360.
+A proposta escrita para proteger o Bitcoin exatamente desse tipo de ataque.
+"Vou ser sincero", escreve. "Eu também acabei de vender.
+Vivo de bitcoin e não posso arriscar a volatilidade."
+Dois dias depois, ele acrescentou que não tinha nenhuma informação secreta.
+Os mercados são irracionais, escreveu, e as contas dele são em dólares.
+Na blockchain, outra coisa começa a se mexer.
+Moedas mineradas nos primeiros dias do Bitcoin. Intocadas por cerca de 17 anos.
+Os donos as transferem para endereços que mantêm a chave pública escondida.
+Quase 3.000 moedas em um dia, pela conta de Hunter Beast. "Por que agora?", ele pergunta.
+Elon Musk posta que o seu bitcoin está seguro. Por enquanto. Com um emoji rindo.
+Michael Saylor escreve que nenhum ataque prático de IA ou quântico à
+criptografia do Bitcoin foi demonstrado publicamente.
+Peter Schiff pergunta como está indo aquele ouro digital.
+Naquele dia, o Financial Times informa que as
+descobertas vieram da OpenAI e da Anthropic.
+E que, segundo duas pessoas que as conhecem, elas não quebraram o RSA-2048.
+Naquela noite, 9 desenvolvedores do Bitcoin publicam uma declaração conjunta.
+Assinaturas pós-quânticas agora são a prioridade máxima deles.
+Sexta-feira. O Bitcoin cai abaixo de US$ 50.000.
+À noite, no horário de Nova York, cai cerca de 13% em uns 35 minutos.
+Abaixo de US$ 42.000.
+Quase US$ 4 bilhões em apostas alavancadas são liquidados em um dia.
+Sábado de manhã, mais um alerta.
+Uma carteira rotulada como Satoshi Nakamoto pela empresa de análise Arkham move 50 bitcoins.
+O preço cai de novo.
+No sábado à tarde, o Bitcoin está abaixo de US$ 41.000.
+Seu menor preço desde janeiro de 2024.
+Não era o Satoshi. Um desenvolvedor rastreou as moedas até um minerador antigo.
+E o Cointelegraph informou que a Arkham disse que seu sistema tinha
+sido hackeado para adicionar rótulos falsos de Satoshi.
+No mesmo dia, o analista Willy Woo disse aos assinantes
+que tinha vendido 80% dos seus bitcoins.
+Então, o que o Bitcoin está fazendo a respeito?
+O BIP-360, a proposta de Hunter Beast, adiciona um novo tipo de output que
+não revela a chave pública até ser gasto.
+Foi adicionado ao repositório de propostas do Bitcoin em fevereiro. Ainda é um rascunho.
+Os 9 desenvolvedores, entre eles alguns dos colaboradores mais
+conhecidos do Bitcoin, prometeram rascunhos até o fim de janeiro de 2027. Uma assinatura pós-quântica.
+Uma forma de usá-la nos scripts do Bitcoin.
+E pelo menos um novo tipo de output.
+Eles estão estudando assinaturas baseadas em hash.
+A mesma família de matemática que já protege a mineração do Bitcoin.
+O problema é o tamanho. A assinatura de hoje tem 64 bytes.
+As padrão baseadas em hash chegam a milhares.
+E nenhuma atualização move uma moeda sozinha. O dono precisa movê-la.
+Segundo diferentes estimativas, de 6,5 a 7 milhões de bitcoins
+já têm a chave pública na blockchain. Cerca de um terço de todas as moedas.
+Por volta de um milhão delas é atribuído a Satoshi.
+Ninguém sabe quantos dos donos vão movê-las algum dia.
+A adoção, escreveram os desenvolvedores, vai depender dos usuários do Bitcoin.
+Como qualquer outra proposta.
+Então, desta vez vai ser igual?
+Eis o que está registrado, na data em que este vídeo foi feito.
+Ninguém mostrou publicamente uma forma de recuperar uma chave privada do Bitcoin. Nem com IA.
+Nem com um computador quântico.
+O governo dos EUA diz que as descobertas não são uma ameaça imediata e generalizada.
+Não disse o que elas são.
+A solução existe no papel. Ainda não existe na rede.
+Cada queda anterior foi sobre confiança em pessoas.
+Corretoras, governos, fundadores. O Bitcoin sobreviveu a todos eles.
+Esta é sobre confiança na matemática.
+E quem mais entende da nova matemática não está falando.
+No sábado, o Bitcoin tinha caído abaixo de US$ 41.000. E nenhum cadeado tinha sido aberto.
+Se isso mudar, vamos atualizar a descrição abaixo.
+Este é o Siphon Files.

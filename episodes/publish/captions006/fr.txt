@@ -1,0 +1,147 @@
+Vendredi soir. Le bitcoin chute de 13 % en environ 35 minutes.
+Il touche son prix le plus bas depuis près de 3 ans. Sous les 42 000 $.
+Personne ne l'a piraté. Aucune clé n'a été volée. Aucune pièce n'a été prise.
+Et pourtant, certains de ceux qui l'ont construit avaient déjà vendu.
+Pendant trois jours, on avait dit au monde que l'IA avait trouvé quelque chose.
+Et personne ne voulait dire quoi.
+Le bitcoin s'est déjà effondré ainsi. Souvent. Et à chaque fois, il est revenu.
+Alors cette semaine, les gens se sont posé une autre question.
+Cette fois, sera-ce pareil ?
+Tout ce qui suit est valable au 5 décembre 2026.
+Il y a 13 ans jour pour jour, le 5 décembre 2013,
+la banque centrale chinoise a demandé à ses banques de se tenir loin du bitcoin.
+Le bitcoin venait de dépasser 1 000 $.
+En quelques semaines, il a perdu environ la moitié.
+Deux mois plus tard, Mt. Gox, la plus grande plateforme de l'époque, a bloqué les retraits.
+Puis elle s'est effondrée.
+En janvier 2015, le bitcoin était sous les 200 $. En baisse d'environ 85 %.
+Il est revenu. Deux ans plus tard, il a atteint un nouveau sommet.
+Septembre 2017. La Chine interdit les ventes de tokens et ordonne la fermeture de ses plateformes.
+Le bitcoin chute d'environ 40 %.
+Trois mois plus tard, il atteignait presque 20 000 $.
+Puis il a chuté de 84 %.
+Mars 2020. Une pandémie. Le bitcoin perd environ la moitié de sa valeur en une journée.
+À la fin de cette année-là, il était au-dessus de 20 000 $.
+Mai 2021. La Chine interdit le minage. Le bitcoin est divisé par deux.
+Novembre 2022. FTX s'effondre. Le bitcoin tombe à environ 15 000 $. En baisse de 77 %.
+16 mois plus tard, il a établi un nouveau record.
+Un site tient le compte. Au 1er décembre, le bitcoin avait été déclaré mort 486 fois.
+Le nom le plus fréquent sur cette liste est Peter Schiff, l'investisseur dans l'or.
+Cette semaine, il a écrit que les détenteurs s'attendent à ce qu'il revienne, comme toujours.
+Et que cette fois, ils devraient vendre.
+Alors, qu'est-ce qui est différent cette fois ? Pas l'ampleur de la chute.
+Depuis son pic d'octobre 2025, près de 126 000 $, le bitcoin a perdu environ deux tiers.
+En 2018 et 2022, il était tombé plus bas.
+Ce qui est différent, c'est la cible.
+Chaque krach précédent a touché quelque chose autour du bitcoin. Une plateforme. Un gouvernement.
+Une fraude. Cette fois, la peur portait sur les maths qui protègent chaque pièce.
+Pour dépenser un bitcoin, on signe avec une clé privée.
+N'importe qui peut vérifier cette signature avec votre clé publique.
+Passer de la clé privée à la clé publique est facile.
+Le chemin inverse est réputé impossible.
+La sécurité du bitcoin repose sur cette porte à sens unique.
+Pendant des années, la menace contre cette porte n'avait qu'un nom. Les ordinateurs quantiques.
+Des machines qui n'existent pas encore à la taille nécessaire.
+À l'automne 2026, un deuxième nom est apparu. L'IA.
+En novembre, Anthropic et OpenAI ont chacune publié une démonstration revendiquée d'un
+problème sur lequel les mathématiciens travaillaient depuis les années 1970.
+Le 25 novembre, l'informaticien Scott Aaronson a écrit qu'il était
+quasiment certain que les laboratoires d'IA étaient assis sur des bombes. En cryptographie.
+Deux jours plus tard, l'investisseur Chamath Palihapitiya,
+qui avait un jour prédit un bitcoin à un million de dollars,
+s'est demandé dans un essai s'il irait inévitablement à zéro.
+Adam Back, dont les travaux sont cités dans le livre blanc du bitcoin, a répondu en 6 mots.
+Le 30 novembre, Anthropic a publié 4 articles.
+Une attaque théorique contre les maths des nouvelles normes post-quantiques.
+Selon ses propres mots, les résultats n'ont pas de conséquences pratiques
+dans le monde réel pour les systèmes de sécurité actuels.
+Presque personne n'a cité cette phrase.
+2 décembre.
+La NSA, la CISA et le bureau cyber de la Maison-Blanche publient une déclaration commune.
+Des entreprises américaines d'IA, dit-elle, ont révélé des découvertes qui touchent
+la sécurité d'une partie de la cryptographie utilisée aujourd'hui.
+Elle ne nomme aucun algorithme.
+Et ajoute que ces avancées ne représentent pas une menace immédiate et généralisée.
+La NSA demande aux propriétaires des systèmes de sécurité nationale de
+passer à la cryptographie post-quantique. Immédiatement.
+8 des plus grandes entreprises technologiques soutiennent la recommandation dans une déclaration commune.
+Ce soir-là, heure de Californie, le patron de Cloudflare,
+Matthew Prince, commence à répondre à des questions sur X.
+À la question de savoir si l'IA a cassé RSA, le chiffrement derrière le cadenas de votre
+navigateur, il répond : « Il y a pire que ça. » Il l'a supprimé plus tard.
+Puis il écrit : « N'ignorez pas ceci.
+Oui, on nous a briefés sur quelque chose. Oui, c'est important. »
+À la question de savoir quels systèmes sont touchés, il a écrit :
+« Partez du principe que tout ce qui utilise RSA ou la cryptographie sur courbes elliptiques. »
+Le bitcoin signe chaque transaction avec des courbes elliptiques.
+Jeudi 3 décembre. Le bitcoin chute jusqu'à 14 %, à environ 50 800 $.
+BitPaine, un défenseur bien connu du bitcoin,
+écrit qu'il a vendu environ la moitié de ses bitcoins.
+Il dit se sentir moralement obligé de le dire à ses abonnés.
+Quelques minutes plus tard, Hunter Beast répond.
+Il est coauteur du BIP-360.
+La proposition écrite pour protéger le bitcoin exactement contre ce type d'attaque.
+« Je vais être honnête », écrit-il. « Moi aussi, je viens de vendre.
+Je vis du bitcoin et je ne peux pas risquer la volatilité. »
+Deux jours plus tard, il a ajouté qu'il n'avait aucune information secrète.
+Les marchés sont irrationnels, a-t-il écrit, et ses factures sont en dollars.
+Sur la blockchain, autre chose commence à bouger.
+Des pièces minées aux tout débuts du bitcoin. Intactes depuis environ 17 ans.
+Leurs propriétaires les déplacent vers des adresses qui cachent la clé publique.
+Près de 3 000 pièces en une journée, selon le décompte de Hunter Beast. « Pourquoi maintenant ? », demande-t-il.
+Elon Musk publie que votre bitcoin est en sécurité. Pour l'instant. Avec un emoji qui rit.
+Michael Saylor écrit qu'aucune attaque pratique, par IA ou quantique, contre
+la cryptographie du bitcoin n'a été démontrée publiquement.
+Peter Schiff demande comment se porte cet or numérique.
+Ce jour-là, le Financial Times rapporte que les
+découvertes venaient d'OpenAI et d'Anthropic.
+Et que, selon deux personnes au fait du dossier, elles n'avaient pas cassé RSA-2048.
+Ce soir-là, 9 développeurs bitcoin publient une déclaration commune.
+Les signatures post-quantiques sont désormais leur priorité absolue.
+Vendredi. Le bitcoin passe sous les 50 000 $.
+Le soir, heure de New York, il chute d'environ 13 % en quelque 35 minutes.
+Sous les 42 000 $.
+Près de 4 milliards de $ de paris à effet de levier sont liquidés en une journée.
+Samedi matin, une nouvelle alerte.
+Un portefeuille étiqueté Satoshi Nakamoto par la société d'analyse Arkham déplace 50 bitcoins.
+Le prix rechute.
+Samedi après-midi, le bitcoin est sous les 41 000 $.
+Son prix le plus bas depuis janvier 2024.
+Ce n'était pas Satoshi. Un développeur a remonté les pièces jusqu'à un mineur des débuts.
+Et Cointelegraph a rapporté qu'Arkham avait déclaré que son système avait été
+piraté pour ajouter de fausses étiquettes Satoshi.
+Le même jour, l'analyste Willy Woo a dit à ses abonnés
+qu'il avait vendu 80 % de ses bitcoins.
+Alors, que fait réellement le bitcoin face à cela ?
+Le BIP-360, la proposition de Hunter Beast, ajoute un nouveau type de sortie qui
+ne révèle la clé publique qu'au moment de la dépense.
+Il a été ajouté au dépôt des propositions bitcoin en février. C'est toujours un brouillon.
+Les 9 développeurs, dont certains des contributeurs les plus
+connus du bitcoin, ont promis des brouillons d'ici fin janvier 2027. Une signature post-quantique.
+Une façon de l'utiliser dans les scripts du bitcoin.
+Et au moins un nouveau type de sortie.
+Ils étudient des signatures à base de hachage.
+La même famille de maths qui sécurise déjà le minage du bitcoin.
+Le hic, c'est la taille. La signature actuelle fait 64 octets.
+Les signatures standard à base de hachage en font des milliers.
+Et aucune mise à jour ne peut déplacer une pièce toute seule. Son propriétaire doit le faire.
+Selon diverses estimations, 6,5 à 7 millions de bitcoins
+ont déjà leur clé publique sur la blockchain. Environ un tiers de toutes les pièces.
+Environ un million d'entre eux sont attribués à Satoshi.
+Personne ne sait combien de leurs propriétaires les déplaceront un jour.
+L'adoption, ont écrit les développeurs, dépendra des utilisateurs du bitcoin.
+Comme pour toute autre proposition.
+Alors, cette fois, sera-ce pareil ?
+Voici ce qui est établi, à la date de réalisation de cette vidéo.
+Personne n'a montré publiquement de moyen de retrouver une clé privée bitcoin. Ni avec l'IA.
+Ni avec un ordinateur quantique.
+Le gouvernement américain dit que les découvertes ne sont pas une menace immédiate et généralisée.
+Il n'a pas dit ce qu'elles sont.
+La solution existe sur le papier. Elle n'existe pas encore sur le réseau.
+Chaque krach précédent portait sur la confiance envers des personnes.
+Plateformes, gouvernements, fondateurs. Le bitcoin leur a tous survécu.
+Celui-ci porte sur la confiance envers les mathématiques.
+Et ceux qui en savent le plus sur les nouvelles maths ne disent rien.
+Samedi, le bitcoin était passé sous les 41 000 $. Et aucun cadenas n'avait été ouvert.
+Si cela change, nous mettrons à jour la description ci-dessous.
+Ici Siphon Files.

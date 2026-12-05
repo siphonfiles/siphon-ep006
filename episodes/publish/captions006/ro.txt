@@ -1,0 +1,147 @@
+Vineri noaptea. Bitcoin scade cu 13% în aproximativ 35 de minute.
+Atinge cel mai mic preț din ultimii aproape 3 ani. Sub 42.000 $.
+Nimeni nu l-a spart. Nicio cheie nu a fost furată. Nicio monedă nu a fost luată.
+Și totuși, unii dintre cei care l-au construit vânduseră deja.
+De trei zile, lumii i se spunea că AI-ul găsise ceva.
+Și nimeni nu voia să spună ce.
+Bitcoin s-a mai prăbușit așa. De multe ori. Și de fiecare dată și-a revenit.
+Așa că săptămâna asta oamenii au pus o altă întrebare.
+E și de data asta la fel?
+Totul aici este valabil la 5 decembrie 2026.
+Acum 13 ani, chiar azi, pe 5 decembrie 2013,
+banca centrală a Chinei le-a cerut băncilor să stea departe de Bitcoin.
+Bitcoin tocmai trecuse de 1.000 $.
+În câteva săptămâni, a pierdut cam jumătate.
+Două luni mai târziu, Mt. Gox, cea mai mare bursă a vremii, a oprit retragerile.
+Apoi s-a prăbușit.
+În ianuarie 2015, Bitcoin era sub 200 $. Cu aproximativ 85% mai jos.
+Și-a revenit. Doi ani mai târziu, a atins un nou maxim.
+Septembrie 2017. China interzice vânzările de tokenuri și ordonă închiderea burselor.
+Bitcoin scade cu aproximativ 40%.
+Trei luni mai târziu, ajungea aproape de 20.000 $.
+Apoi a scăzut cu 84%.
+Martie 2020. O pandemie. Bitcoin pierde cam jumătate din valoare într-o zi.
+Până la sfârșitul acelui an, era peste 20.000 $.
+Mai 2021. China interzice mineritul. Bitcoin se înjumătățește.
+Noiembrie 2022. FTX se prăbușește. Bitcoin coboară la aproximativ 15.000 $. Minus 77%.
+16 luni mai târziu, a stabilit un nou record.
+Un site ține socoteala. La 1 decembrie, Bitcoin fusese declarat mort de 486 de ori.
+Cel mai frecvent nume de pe acea listă este Peter Schiff, investitorul în aur.
+Săptămâna asta, el a scris că deținătorii se așteaptă ca Bitcoin să revină, cum a făcut mereu.
+Și că de data asta ar trebui să vândă.
+Deci ce e diferit de data asta? Nu mărimea căderii.
+De la vârful din octombrie 2025, aproape de 126.000 $, Bitcoin a pierdut cam două treimi.
+În 2018 și 2022 a căzut și mai mult.
+Ce e diferit este ținta.
+Fiecare prăbușire de până acum a lovit ceva din jurul Bitcoin. O bursă. Un guvern.
+O fraudă. De data asta, frica a privit matematica ce păzește fiecare monedă.
+Ca să cheltui un bitcoin, semnezi cu o cheie privată.
+Oricine poate verifica semnătura cu cheia ta publică.
+Drumul de la cheia privată la cheia publică e ușor.
+Drumul înapoi este considerat imposibil.
+Securitatea Bitcoin se sprijină pe această ușă cu sens unic.
+Ani la rând, amenințarea la adresa acestei uși a avut un singur nume. Calculatoarele cuantice.
+Mașini care încă nu există la dimensiunea necesară.
+În toamna lui 2026 a apărut un al doilea nume. AI-ul.
+În noiembrie, Anthropic și OpenAI au publicat fiecare o demonstrație revendicată a unei
+probleme la care matematicienii lucrau din anii 1970.
+Pe 25 noiembrie, informaticianul Scott Aaronson a scris că era
+aproape sigur că laboratoarele de AI stau pe niște bombe. În criptografie.
+Două zile mai târziu, investitorul Chamath Palihapitiya,
+care a prezis cândva un Bitcoin de un milion de dolari,
+s-a întrebat într-un eseu dacă va ajunge inevitabil la zero.
+Adam Back, a cărui lucrare e citată în documentul fondator Bitcoin, a răspuns în 6 cuvinte.
+Pe 30 noiembrie, Anthropic a publicat 4 lucrări.
+Un atac teoretic asupra matematicii din noile standarde post-cuantice.
+În propriile cuvinte, rezultatele nu au consecințe practice,
+în lumea reală, pentru sistemele de securitate de astăzi.
+Aproape nimeni n-a citat această frază.
+2 decembrie.
+NSA, CISA și biroul cibernetic al Casei Albe publică o declarație comună.
+Companiile americane de AI, se spune, au dezvăluit descoperiri care afectează
+securitatea unei părți din criptografia folosită în prezent.
+Nu numește niciun algoritm.
+Și adaugă că aceste progrese nu reprezintă o amenințare imediată și generalizată.
+NSA le cere proprietarilor sistemelor de securitate națională să
+treacă la criptografia post-cuantică. Imediat.
+8 dintre cele mai mari companii de tehnologie susțin recomandarea într-o declarație comună.
+În aceeași seară, ora Californiei, directorul general al Cloudflare,
+Matthew Prince, începe să răspundă la întrebări pe X.
+Întrebat dacă AI-ul a spart RSA, criptarea din spatele lacătului din
+browser, răspunde: „Sunt lucruri mai rele decât atât.” Mai târziu a șters mesajul.
+Apoi scrie: „Nu ignorați asta.
+Da, am fost informați despre ceva. Da, e un lucru important.”
+Întrebat ce sisteme sunt afectate, a scris:
+„Presupuneți că orice folosește RSA sau criptografie pe curbe eliptice.”
+Bitcoin semnează fiecare tranzacție cu curbe eliptice.
+Joi, 3 decembrie. Bitcoin scade cu până la 14%, la aproximativ 50.800 $.
+BitPaine, un susținător cunoscut al Bitcoin,
+scrie că și-a vândut aproximativ jumătate din bitcoin.
+Spune că se simte obligat moral să le spună urmăritorilor săi.
+Câteva minute mai târziu, Hunter Beast îi răspunde.
+Este coautor al BIP-360.
+Propunerea scrisă tocmai pentru a proteja Bitcoin de acest tip de atac.
+„Să fiu sincer”, scrie el. „Am vândut și eu.
+Trăiesc din bitcoin și nu-mi pot permite volatilitatea.”
+Două zile mai târziu, a adăugat că nu avea nicio informație secretă.
+Piețele sunt iraționale, a scris, iar facturile lui sunt în dolari.
+Pe blockchain, altceva începe să se miște.
+Monede minate în primele zile ale Bitcoin. Neatinse de aproximativ 17 ani.
+Proprietarii le mută la adrese care țin cheia publică ascunsă.
+Aproape 3.000 de monede într-o zi, după socoteala lui Hunter Beast. „De ce acum?”, întreabă el.
+Elon Musk postează că bitcoinul tău e în siguranță. Deocamdată. Cu un emoji care râde.
+Michael Saylor scrie că niciun atac practic, cu AI sau cuantic, asupra
+criptografiei Bitcoin nu a fost demonstrat public.
+Peter Schiff întreabă cum merge acel aur digital.
+În aceeași zi, Financial Times relatează că
+descoperirile au venit de la OpenAI și Anthropic.
+Și că, potrivit a două persoane familiarizate cu ele, nu au spart RSA-2048.
+În aceeași seară, 9 dezvoltatori Bitcoin publică o declarație comună.
+Semnăturile post-cuantice sunt acum prioritatea lor numărul unu.
+Vineri. Bitcoin coboară sub 50.000 $.
+Seara, ora New York-ului, scade cu aproximativ 13% în circa 35 de minute.
+Sub 42.000 $.
+Pariuri cu efect de levier de aproape 4 miliarde $ sunt lichidate într-o zi.
+Sâmbătă dimineață, încă o alertă.
+Un portofel etichetat Satoshi Nakamoto de firma de analiză Arkham mută 50 de bitcoin.
+Prețul scade din nou.
+Sâmbătă după-amiază, Bitcoin e sub 41.000 $.
+Cel mai mic preț din ianuarie 2024.
+Nu era Satoshi. Un dezvoltator a urmărit monedele până la un miner timpuriu.
+Iar Cointelegraph a relatat că Arkham a spus că sistemul său fusese
+spart, ca să adauge etichete false cu Satoshi.
+În aceeași zi, analistul Willy Woo le-a spus abonaților
+că și-a vândut 80% din bitcoin.
+Deci ce face, de fapt, Bitcoin în privința asta?
+BIP-360, propunerea lui Hunter Beast, adaugă un nou tip de output care
+nu dezvăluie cheia publică până când nu e cheltuit.
+A fost adăugată în depozitul de propuneri Bitcoin în februarie. E încă o ciornă.
+Cei 9 dezvoltatori, printre ei unii dintre cei mai cunoscuți
+contributori Bitcoin, au promis ciorne până la sfârșitul lui ianuarie 2027. O semnătură post-cuantică.
+Un mod de a o folosi în scripturile Bitcoin.
+Și cel puțin un nou tip de output.
+Se uită la semnături bazate pe funcții hash.
+Aceeași familie de matematică ce securizează deja mineritul Bitcoin.
+Problema e mărimea. Semnătura de azi are 64 de bytes.
+Cele standard bazate pe hash ajung la mii.
+Și niciun upgrade nu poate muta singur o monedă. Proprietarul ei trebuie s-o mute.
+După diferite estimări, între 6,5 și 7 milioane de bitcoin
+au deja cheia publică pe blockchain. Cam o treime din toate monedele.
+Aproximativ un milion dintre ele sunt atribuite lui Satoshi.
+Nimeni nu știe câți dintre proprietari le vor muta vreodată.
+Adoptarea, au scris dezvoltatorii, va depinde de utilizatorii Bitcoin.
+Ca la orice altă propunere.
+Deci, e și de data asta la fel?
+Iată ce e consemnat, la data la care a fost făcut acest video.
+Nimeni nu a arătat public o metodă de a recupera o cheie privată Bitcoin. Nici cu AI.
+Nici cu un calculator cuantic.
+Guvernul SUA spune că descoperirile nu sunt o amenințare imediată și generalizată.
+Nu a spus ce sunt.
+Soluția există pe hârtie. Încă nu există în rețea.
+Fiecare prăbușire de până acum a fost despre încrederea în oameni.
+Burse, guverne, fondatori. Bitcoin le-a supraviețuit tuturor.
+Aceasta e despre încrederea în matematică.
+Iar cei care știu cel mai mult despre noua matematică nu spun nimic.
+Până sâmbătă, Bitcoin coborâse sub 41.000 $. Și niciun lacăt nu fusese deschis.
+Dacă asta se schimbă, vom actualiza descrierea de mai jos.
+Acesta este Siphon Files.
