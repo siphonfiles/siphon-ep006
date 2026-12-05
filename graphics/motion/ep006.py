@@ -16,6 +16,75 @@ import scenes_ep005 as E  # noqa: E402
 import scenes_ep006 as X  # noqa: E402
 
 
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+_IMG = os.path.join(ROOT, "illustrations", "ep006", "img")
+S.ILL_DIR = _IMG
+OUTSIDE = {"a14_blank_headstones", "c1_government_building", "c6_balcony_phone", "e1_rain_street", "g1_dawn_city",
+           "g8_padlock_rain", "a12_island_penthouse"}
+# light sources per image (x, y in the 1920x1080 frame of the still, radius, mode): every light flickers (owner rule)
+LIGHTS = {}
+RIPPLE = {}
+
+
+def _have(name):
+    return all(os.path.exists(os.path.join(_IMG, f)) for f in (f"{name}.jpg", f"{name}_depth.png"))
+
+
+def il_params(name, move="in", **p):
+    q = dict(name=name, move=move, warm=False)
+    if name in OUTSIDE:
+        q["motes"] = False
+    if name in LIGHTS:
+        x, y, r, mode = LIGHTS[name]
+        q["flick"] = dict(lights=[dict(x=x, y=y, r=r, thr=0.55, amb=0.5)], mode=mode,
+                          depth=0.3 if mode == "flicker" else 0.45, seed=sum(map(ord, name)) % 97)
+    if name in RIPPLE:
+        q["ripple"] = dict(thr=70, guard=16, amp=4.0, wl=520.0, speed=1.0, drift=0.0)
+    q.update(p)
+    return q
+
+
+def _off(fn, off):
+    def g(ctx, t, d, **p):
+        return fn(ctx, t + off, d + off, **p)
+    g.base = getattr(fn, "base", fn)
+    g.__name__ = getattr(fn, "__name__", "scene")
+    return g
+
+
+def punch(T, inserts):
+    """Lay illustration inserts over the timeline: the scene underneath pauses visually and resumes where it
+    would have been (its own clock keeps running); slivers under 1 s become the illustration's tail/head."""
+    out = []
+    for a, b, fn, p in T:
+        pieces = [(a, b)]
+        for ia, ib, *_ in inserts:
+            nxt = []
+            for pa, pb in pieces:
+                if ib <= pa or ia >= pb:
+                    nxt.append((pa, pb))
+                    continue
+                if pa < ia:
+                    nxt.append((pa, ia))
+                if ib < pb:
+                    nxt.append((ib, pb))
+            pieces = nxt
+        for pa, pb in pieces:
+            if pb - pa < 1.0 and (pa, pb) != (a, b):
+                continue
+            out.append((pa, pb, fn if pa == a else _off(fn, pa - a), p))
+    for ia, ib, name, p in inserts:
+        out.append((ia, ib, S.illus, p))
+    out.sort(key=lambda x: x[0])
+    # close any gap a dropped sliver left by stretching the neighbour before it
+    fixed = []
+    for i, (a, b, fn, p) in enumerate(out):
+        if i + 1 < len(out) and out[i + 1][0] - b > 0.02 and out[i + 1][0] - b < 1.0:
+            b = out[i + 1][0]
+        fixed.append((a, b, fn, p))
+    return fixed
+
+
 def blank(ctx, t, d, **p):
     """Nothing but the theme backdrop."""
 
@@ -45,16 +114,30 @@ def build(tl):
     def post(a, b, img, **p):
         add(a, b, X.x_post, img=img, **p)
 
+    INS = []
+
+    def IL(a, b, name, move="in", fallback=None, **p):
+        """A full illustration scene (replaces a card)."""
+        if _have(name):
+            T.append((a, b, S.illus, il_params(name, move, **p)))
+        else:
+            add(a, b, S.statement, line=fallback or p.get("statement") or p.get("line") or " ", color=S.GREY)
+
+    def ins(a, b, name, move="in", **p):
+        """An illustration laid over part of a longer scene."""
+        if _have(name) and b - a >= 1.5:
+            INS.append((a, b, name, il_params(name, move, **p)))
+
     # ---------------- TEASER ----------------
-    add(0.0, s("t2"), S.kinetic, line="Friday night. Bitcoin falls 13% in about 35 minutes.", highlight=("13%",),
-        cut=False, source="[S1]")
+    IL(0.0, s("t2"), "t1_falling_monitor", "in", fi=0.6, kicker="FRIDAY 4 DECEMBER 2026",
+       line="Bitcoin falls 13% in about 35 minutes.", source="[S1]")
     c = card(e("t2"))
     add(s("t2"), c, E.statement_v, v=0, line="Its lowest price in almost three years.")
     add(c, s("t3"), E.big_number_v, v=0, value=41666, prefix="$", suffix="", caption="4 DECEMBER 2026 · THE LOW",
         count_for=0.9, source="[S1]")
-    add(s("t3"), s("t4"), S.statement, line="Nobody hacked it. No key was stolen. No coin was taken.")
-    add(s("t4"), s("t5"), E.statement_v, v=1, line="Some of the people who built it had already sold.")
-    add(s("t5"), s("t6"), E.statement_v, v=2, line="AI had found something. Nobody would say what.")
+    IL(s("t3"), s("t4"), "t3_vault_intact", "in", statement="Nobody hacked it. No key was stolen.")
+    IL(s("t4"), s("t5"), "t4_coat_hook_empty", "left", statement="Some of the people who built it had already sold.")
+    IL(s("t5"), s("t6"), "t5_sealed_envelope", "in", statement="AI had found something. Nobody would say what.")
     add(s("t6"), s("t7"), S.statement, line="Every time before, it came back.", color=S.GREY)
     add(s("t7"), s("t8"), S.statement, line="So this week, people asked a different question.")
     h = nxt_after(hits, e("t8"))
@@ -91,7 +174,8 @@ def build(tl):
     ]
     add(b0, s("a14"), X.btc_history, steps=steps, source="[S1–S5]")
     add(s("a14"), s("a15"), X.death_counter, source="[S6]")
-    add(s("a15"), s("a16"), E.statement_v, v=2, line="The most frequent name on the list: Peter Schiff.", color=S.GREY)
+    IL(s("a15"), s("a16"), "a14_blank_headstones", "in", kicker="THE MOST FREQUENT NAME ON THE LIST",
+       line="Peter Schiff, the gold investor.", source="[S6]")
     post(s("a16"), s("a17"), "07_schiff_hodlers_denial_2128980441336025160.png", kicker="PETER SCHIFF · ON X · THIS WEEK",
          source="[S7]")
     add(s("a17"), s("a18"), S.statement, line="So what is different this time? Not the size of the fall.")
@@ -110,7 +194,7 @@ def build(tl):
     add(s("b3"), s("b4"), E.explainer_v, v=1, name="THE OLD THREAT",
         lines=[(0.3, "Quantum computers"), (frac("b3", 0.55) - s("b3"), "Not yet built at the size needed")])
     h = nxt_after(hits, e("b4"))
-    add(s("b4"), s("b5"), E.statement_v, v=1, line="Autumn 2026. A second name: AI.", color=S.AMBER)
+    IL(s("b4"), s("b5"), "b4_server_aisle", "in", kicker="AUTUMN 2026", line="A second name: AI.")
     add(s("b5"), s("b6"), E.explainer_v, v=4, name="NOVEMBER 2026", source="[S8]",
         lines=[(0.3, "Anthropic · OpenAI"), (1.2, "Each: a claimed proof"), (2.2, "A problem open since the 1970s")])
     add(s("b6"), s("b7"), E.quote_v, v=1, quote="…virtually certain… sitting on bombshells.",
@@ -148,8 +232,8 @@ def build(tl):
     add(s("c4"), s("c5"), E.countdown_v, v=0, label="NOW", sub="NSA · NATIONAL SECURITY SYSTEMS · MOVE TO POST-QUANTUM")
     post(s("c5"), s("c6"), "14_cloudflare_joint_statement_2128331729010115041.png", kicker="CLOUDFLARE · ON X",
          source="[S13]")
-    add(s("c6"), s("c7"), E.clock_card, time_s="2 DEC", label="CALIFORNIA · THAT EVENING",
-        sub="MATTHEW PRINCE · CLOUDFLARE CEO · ON X", source="[S14]")
+    IL(s("c6"), s("c7"), "c6_balcony_phone", "in", kicker="2 DECEMBER · CALIFORNIA, THAT EVENING",
+       line="Cloudflare's CEO, Matthew Prince, starts answering questions on X.", source="[S14]")
     post(s("c7"), s("c8"), "03_zarv_deleted_tweet_2128395243078979921.png", side="left",
          caption="“There are things worse than that.” Later deleted.", source="[S14]")
     post(s("c8"), s("c9"), "01_prince_briefed_2128329678633287903.png", kicker="MATTHEW PRINCE · ON X", source="[S14]")
@@ -168,7 +252,8 @@ def build(tl):
         rows=[("BIP-360", "CO-AUTHOR: HUNTER BEAST"), ("ITS JOB", "PROTECT BITCOIN FROM QUANTUM ATTACKS")])
     post(s("d5"), s("d6"), "09_hunterbeast_sold_2128358312773357768.png", kicker="HUNTER BEAST · ON X", source="[S15]")
     post(s("d6"), s("d7"), "10_hunterbeast_why_sold_2129029246412861460.png", kicker="TWO DAYS LATER", source="[S15]")
-    add(s("d7"), s("d8"), S.statement, line="Coins from Bitcoin's earliest days start to move.", color=S.GREY)
+    IL(s("d7"), s("d8"), "d7_old_miner_pc", "in", kicker="ON THE BLOCKCHAIN",
+       line="Coins from Bitcoin's earliest days start to move.")
     post(s("d8"), s("d9"), "11_hunterbeast_p2pk_moving_2128698925788070169.png", side="left",
          caption="“Why now?”", source="[S15]")
     post(s("d9"), s("d10"), "04_musk_safe_for_now_2128373091260633307.png", kicker="ELON MUSK · ON X", source="[S16]")
@@ -185,7 +270,8 @@ def build(tl):
 
     # ---------------- ACT 5: FRIDAY ----------------
     add(c, s("e1"), E.chapter_scan, v=0, title="Friday", kicker="CHAPTER 5 · 4 DECEMBER 2026")
-    add(s("e1"), s("e2"), E.countdown_v, v=1, label="$50,000", sub="FRIDAY · BROKEN")
+    IL(s("e1"), s("e2"), "e1_rain_street", "in", kicker="FRIDAY 4 DECEMBER", line="Bitcoin breaks below $50,000.",
+       source="[S1]")
     c = card(e("e2"))
     add(s("e2"), c, X.price_drop, start=47900, low=41666, minutes=35, source="[S1]")
     add(c, s("e3"), E.big_number_v, v=2, value=41666, prefix="$", suffix="", caption="−13% · ABOUT 35 MINUTES",
@@ -197,7 +283,8 @@ def build(tl):
     post(s("e5"), s("e6"), "13_cointelegraph_arkham_fake_labels_2129169247372812734.png", kicker="COINTELEGRAPH · ON X",
          source="[S20]")
     c = card(e("e6")) if any(x > e("e6") for x in cards) else e("e6") + 1.2
-    add(s("e6"), c, S.statement, line="Willy Woo: sold 80% of his bitcoin.", color=S.GREY)
+    IL(s("e6"), c, "e6_walking_away", "in", kicker="SATURDAY · WILLY WOO, ANALYST",
+       line="Sold 80% of his bitcoin.", source="[S21]", fallback="Willy Woo: sold 80% of his bitcoin.")
 
     # ---------------- ACT 6: THE FIX ----------------
     add(c, s("f1"), E.chapter_scan, v=1, title="The fix", kicker="CHAPTER 6 · WHAT BITCOIN IS DOING")
@@ -213,14 +300,14 @@ def build(tl):
     h = nxt_after(hits, e("f6"))
     add(s("f6"), s("f7"), S.statement, line="No upgrade can move a coin. Its owner has to.")
     add(s("f7"), s("f8"), X.exposed_coins, sat_at=frac("f7", 0.7) - s("f7"), source="[S23]")
-    add(s("f8"), s("f9"), E.statement_v, v=1, line="Nobody knows how many will ever be moved.", color=S.GREY)
+    IL(s("f8"), s("f9"), "f7_glass_cases", "left", statement="Nobody knows how many will ever be moved.")
     c = card(e("f9"))
     add(s("f9"), c, E.post_card, v=0, when="3 DEC 2026", who="NINE BITCOIN DEVELOPERS · DELVING BITCOIN",
         lines=[(0.3, "Adoption “will depend on Bitcoin's users"), (1.4, "like any other proposal.”")], source="[S18]")
 
     # ---------------- FINALE ----------------
     add(c, s("g1"), E.chapter_v, v=4, title="Is this time the same?", kicker="AS OF 5 DECEMBER 2026")
-    add(s("g1"), s("g2"), S.statement, line="So, is this time the same?", color=S.GREY)
+    IL(s("g1"), s("g2"), "g1_dawn_city", "up", statement="So, is this time the same?")
     add(s("g2"), s("g6"), X.record_board, title="ON THE RECORD · AS OF 5 DECEMBER 2026", source="[S12][S18][S22]",
         rows=[(rel("g3", s("g2")), "A BITCOIN KEY RECOVERED · AI OR QUANTUM", "Not shown", S.INK),
               (rel("g4", s("g2")), "THE US GOVERNMENT · THE THREAT", "Not immediate", S.INK),
@@ -228,11 +315,35 @@ def build(tl):
               (rel("g5", s("g2")), "BITCOIN · THE FIX", "On paper, not on the network", S.AMBER)])
     add(s("g6"), s("g7"), S.dominoes, labels=["EXCHANGES", "GOVERNMENTS", "FOUNDERS"])
     add(s("g7"), s("g8"), E.statement_v, v=0, line="This one is about trust in mathematics.", color=S.AMBER)
-    add(s("g8"), s("g9"), S.statement, line="Under $42,000. And no lock had been opened.")
+    IL(s("g8"), s("g9"), "g8_padlock_rain", "in", statement="Under $42,000. And no lock had been opened.")
     add(s("g9"), s("g10"), S.statement, line="If that changes, we'll update the description below.")
     add(s("g10"), e("g10") + .6, S.statement, line="This was Siphon Files.", color=S.GREY)
     add(e("g10") + .6, total, S.end_card)
 
+    ins(s("a1"), frac("a1", 0.6), "a1_bank_grille", kicker="5 DECEMBER 2013 · CHINA'S CENTRAL BANK",
+        line="Banks told to stay away from Bitcoin.", source="[S2]")
+    ins(s("a3"), e("a3"), "a3_abandoned_office_tokyo", "left", kicker="FEBRUARY 2014 · MT. GOX",
+        line="Withdrawals stop. Then it collapses.", source="[S3]")
+    ins(s("a9"), frac("a9", 0.55), "a9_empty_subway", kicker="MARCH 2020", line="A pandemic.")
+    ins(s("a12"), frac("a12", 0.5), "a12_island_penthouse", kicker="NOVEMBER 2022 · FTX", line="It collapses.",
+        source="[S5]")
+    ins(s("b1"), frac("b1", 0.5), "b1_key_and_padlock", "in")
+    ins(frac("b2", 0.72), e("b2") + 0.3, "b2_turnstile", "in", statement="A one-way door.")
+    ins(s("b3"), frac("b3", 0.55), "b3_quantum_chandelier", "up", kicker="QUANTUM COMPUTERS",
+        line="Not yet built at the size needed.")
+    ins(s("b6"), frac("b6", 0.4), "b6_chalk_board", "in", kicker="25 NOVEMBER · SCOTT AARONSON", source="[S8]")
+    ins(s("c1"), frac("c1", 0.5), "c1_government_building", "up", kicker="2 DECEMBER 2026 · WASHINGTON", source="[S12]")
+    ins(frac("d1", 0.5), e("d1"), "d1_red_wall", "in", kicker="THURSDAY 3 DECEMBER", line="−14%. About $50,800.",
+        source="[S1]")
+    ins(s("d12"), frac("d12", 0.38), "d12_printing_press", "in", kicker="3 DECEMBER · FINANCIAL TIMES", source="[S17]")
+    ins(s("d13"), frac("d13", 0.5), "d13_round_table", "in", kicker="THAT EVENING · NINE BITCOIN DEVELOPERS",
+        source="[S18]")
+    ins(s("e4"), frac("e4", 0.45), "e4_tagged_box", "in", kicker="SATURDAY MORNING · ONE MORE ALERT", source="[S20]")
+    ins(s("f2"), frac("f2", 0.35), "f2_new_lock", "in", kicker="BIP-360 · HUNTER BEAST'S PROPOSAL", source="[S22]")
+    ins(s("f4"), frac("f4", 0.5), "f1_locksmith_bench", "left", kicker="HASH-BASED SIGNATURES", source="[S18]")
+    ins(frac("f5", 0.72), e("f5") + 0.3, "f5_paper_stack", "in", statement="Thousands of bytes.")
+    ins(s("g6"), frac("g6", 0.5), "g6_empty_podium", "in", statement="Every crash before this one was about trust in people.")
+    T[:] = punch(T, INS)
     T.sort(key=lambda x: x[0])
     check_unique(T)
     check_no_flash(T)
@@ -240,13 +351,20 @@ def build(tl):
 
 
 def check_unique(T):
-    designs = [(fn.__name__, p.get("v")) for a, b, fn, p in T
-               if fn not in (S.statement, S.black, E.statement_v, X.x_post, blank)]
+    seen, T0 = set(), []
+    for a, b, fn, p in T:
+        if id(p) not in seen:
+            seen.add(id(p))
+            T0.append((a, b, getattr(fn, "base", fn), p))
+    designs = [(fn.__name__, p.get("v")) for a, b, fn, p in T0 if True
+               and fn not in (S.statement, S.black, E.statement_v, X.x_post, blank, S.illus)]
+    names = [p["name"] for a, b, fn, p in T0 if fn is S.illus]
+    dn = sorted({n for n in names if names.count(n) > 1})
     dd = sorted({d for d in designs if designs.count(d) > 1}, key=str)
-    imgs = [p["img"] for a, b, fn, p in T if fn is X.x_post]
+    imgs = [p["img"] for a, b, fn, p in T0 if fn is X.x_post]
     di = sorted({i for i in imgs if imgs.count(i) > 1})
-    if dd or di:
-        raise SystemExit(f"REPEAT: designs {dd} posts {di}")
+    if dd or di or dn:
+        raise SystemExit(f"REPEAT: designs {dd} posts {di} illustrations {dn}")
 
 
 def check_no_flash(T):
