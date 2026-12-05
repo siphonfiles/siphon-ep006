@@ -35,9 +35,9 @@ so.rotation_euler = (math.radians(16), math.radians(8), 0)
 sc.collection.objects.link(so)
 lib.area_light((1.4, 2.6, 1.4), (math.radians(-70), 0, math.radians(150)), 2.0, 260, (0.35, 0.6, 1.0))
 
-cam, tgt = lib.camera((0.4, -5.0, 1.4), (0, 0, 0.45), lens=40)
+cam, tgt = lib.camera((0.4, -5.0, 1.4), (0, 0, 0.6), lens=40)
 lib.key(cam, "location", 1, (0.9, -5.6, 1.7))
-lib.key(cam, "location", F, (0.2, -3.9, 1.1))
+lib.key(cam, "location", F, (0.25, -4.7, 1.25))
 cam.data.dof.use_dof = True
 cam.data.dof.focus_object = body
 cam.data.dof.aperture_fstop = 2.0
