@@ -256,7 +256,7 @@
  },
  {
   "id": "c10",
-  "text": "Bitcoin's signatures use elliptic curves.",
+  "text": "Bitcoin signs every transaction with elliptic curves.",
   "thomas": false
  },
  {

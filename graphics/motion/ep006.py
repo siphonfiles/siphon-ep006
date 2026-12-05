@@ -263,7 +263,7 @@ def build(tl):
          caption="RSA. Or elliptic curves.", source="[S14]")
     h = nxt_after(hits, e("c10"))
     c = card(h)
-    add(s("c10"), c, S.statement, line="Bitcoin's signatures use elliptic curves.", color=S.RED)
+    add(s("c10"), c, S.statement, line="Bitcoin signs every transaction with elliptic curves.", color=S.RED)
 
     # ---------------- ACT 4: THE SELL-OFF ----------------
     add(c, s("d1"), E.chapter_v, v=3, title="The sell-off", kicker="CHAPTER 4 · 3 DECEMBER 2026")
