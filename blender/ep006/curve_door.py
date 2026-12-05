@@ -80,13 +80,13 @@ for i, p in enumerate(H):
             cyl.keyframe_insert("hide_render", frame=fr)
 
 # camera: slow push along the curve, then a pull back to show the whole thing
-cam, tgt = lib.camera((-1.0, -9.5, 0.6), (0.4, 0, 0.0), lens=35)
-lib.key(cam, "location", 1, (-2.0, -9.0, 1.2))
-lib.key(cam, "location", 160, (1.0, -8.6, 0.6))
-lib.key(cam, "location", F, (0.6, -12.5, 2.0))
-lib.key(tgt, "location", 1, (-0.6, 0, 0.0))
-lib.key(tgt, "location", 160, (1.2, 0, 0.0))
-lib.key(tgt, "location", F, (0.5, 0, 0.0))
+cam, tgt = lib.camera((-1.0, -10.5, 0.4), (0.4, 0, 0.4), lens=32)
+lib.key(cam, "location", 1, (-2.0, -10.0, 0.6))
+lib.key(cam, "location", 160, (1.0, -9.6, 0.3))
+lib.key(cam, "location", F, (0.6, -13.0, 1.4))
+lib.key(tgt, "location", 1, (-0.4, 0, 0.5))
+lib.key(tgt, "location", 160, (1.0, 0, 0.4))
+lib.key(tgt, "location", F, (0.6, 0, 0.3))
 cam.data.dof.use_dof = True
 cam.data.dof.focus_object = dot
 cam.data.dof.aperture_fstop = 2.8

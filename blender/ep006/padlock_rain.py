@@ -97,7 +97,7 @@ lib.area_light((1.6, 2.4, 1.6), (math.radians(-65), 0, math.radians(150)), 2.5, 
 lib.area_light((-2.2, -2.6, 1.2), (math.radians(70), 0, math.radians(-40)), 3, 90, (0.85, 0.9, 1.0))
 lib.area_light((0, 1.5, 4), (math.radians(-20), 0, 0), 2, 120, (0.5, 0.7, 1.0))
 
-cam, tgt = lib.camera((0.3, -6.0, 1.0), (0, 0, 0.9), lens=45)
+cam, tgt = lib.camera((0.3, -6.0, 1.0), (0, 0, 0.8), lens=38)
 lib.key(cam, "location", 1, (0.6, -6.6, 1.2))
 lib.key(cam, "location", F, (0.2, -5.4, 0.9))
 cam.data.dof.use_dof = True
