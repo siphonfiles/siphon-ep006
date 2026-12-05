@@ -41,6 +41,16 @@ jobs:
           fc-list | grep -qi "JetBrains Mono" || echo "SIPHON_MONO=Noto Sans Mono" >> $GITHUB_ENV
           fc-list | grep -qi "Noto Serif" || echo "SIPHON_SERIF=Lora" >> $GITHUB_ENV
           fc-list | grep -iE "Oswald|JetBrains|Noto Serif" | head -3 || true
+      - name: 3D clips (Blender renders from the renders branch)
+        run: |
+          git fetch -q --depth 1 origin renders
+          for n in padlock_turn curve_door coin_wall padlock_rain; do
+            if git cat-file -e FETCH_HEAD:blender/$n.mp4 2>/dev/null; then
+              mkdir -p blender/frames/$n && git show FETCH_HEAD:blender/$n.mp4 > /tmp/$n.mp4
+              ffmpeg -v error -i /tmp/$n.mp4 -vf scale=1920:1080 blender/frames/$n/f_%04d.png
+              echo "$n: $(ls blender/frames/$n | wc -l) frames"
+            fi
+          done
       - name: Stills
         run: |
           cd graphics/motion && mkdir -p ../../stills
@@ -86,6 +96,16 @@ jobs:
           fc-list | grep -qi "JetBrains Mono" || echo "SIPHON_MONO=Noto Sans Mono" >> $GITHUB_ENV
           fc-list | grep -qi "Noto Serif" || echo "SIPHON_SERIF=Lora" >> $GITHUB_ENV
           fc-list | grep -iE "Oswald|JetBrains|Noto Serif" | head -3 || true
+      - name: 3D clips (Blender renders from the renders branch)
+        run: |
+          git fetch -q --depth 1 origin renders
+          for n in padlock_turn curve_door coin_wall padlock_rain; do
+            if git cat-file -e FETCH_HEAD:blender/$n.mp4 2>/dev/null; then
+              mkdir -p blender/frames/$n && git show FETCH_HEAD:blender/$n.mp4 > /tmp/$n.mp4
+              ffmpeg -v error -i /tmp/$n.mp4 -vf scale=1920:1080 blender/frames/$n/f_%04d.png
+              echo "$n: $(ls blender/frames/$n | wc -l) frames"
+            fi
+          done
       - name: Render 2 parts of 20 s
         run: |
           cd graphics/motion

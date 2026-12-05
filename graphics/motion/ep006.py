@@ -27,7 +27,12 @@ LIGHTS = {}
 RIPPLE = {}
 
 
+REJECTED = {"a12_island_penthouse", "c6_balcony_phone", "d13_round_table"}   # see illustrations/ep006/README.md
+
+
 def _have(name):
+    if name in REJECTED:
+        return False
     return all(os.path.exists(os.path.join(_IMG, f)) for f in (f"{name}.jpg", f"{name}_depth.png"))
 
 
@@ -75,7 +80,10 @@ def punch(T, inserts):
                 continue
             out.append((pa, pb, fn if pa == a else _off(fn, pa - a), p))
     for ia, ib, name, p in inserts:
-        out.append((ia, ib, S.illus, p))
+        if p.pop("_clip", False):
+            out.append((ia, ib, X.clip3d, p))
+        else:
+            out.append((ia, ib, S.illus, p))
     out.sort(key=lambda x: x[0])
     # close any gap a dropped sliver left by stretching the neighbour before it
     fixed = []
@@ -124,6 +132,13 @@ def build(tl):
         else:
             add(a, b, S.statement, line=fallback or p.get("statement") or p.get("line") or " ", color=S.GREY)
 
+    def CL(a, b, name, fallback=None, **p):
+        """A Blender clip (blender/frames/<name>/)."""
+        if X.have_clip(name):
+            T.append((a, b, X.clip3d, dict(name=name, **p)))
+        else:
+            add(a, b, S.statement, line=fallback or p.get("statement") or p.get("line") or " ", color=S.GREY)
+
     def ins(a, b, name, move="in", **p):
         """An illustration laid over part of a longer scene."""
         if _have(name) and b - a >= 1.5:
@@ -136,7 +151,7 @@ def build(tl):
     add(s("t2"), c, E.statement_v, v=0, line="Its lowest price in almost three years.")
     add(c, s("t3"), E.big_number_v, v=0, value=41666, prefix="$", suffix="", caption="4 DECEMBER 2026 · THE LOW",
         count_for=0.9, source="[S1]")
-    IL(s("t3"), s("t4"), "t3_vault_intact", "in", statement="Nobody hacked it. No key was stolen.")
+    CL(s("t3"), s("t4"), "padlock_turn", statement="Nobody hacked it. No key was stolen.")
     IL(s("t4"), s("t5"), "t4_coat_hook_empty", "left", statement="Some of the people who built it had already sold.")
     IL(s("t5"), s("t6"), "t5_sealed_envelope", "in", statement="AI had found something. Nobody would say what.")
     add(s("t6"), s("t7"), S.statement, line="Every time before, it came back.", color=S.GREY)
@@ -297,7 +312,11 @@ def build(tl):
     add(s("f5"), s("f6"), X.sig_bytes, source="[S24]")
     h = nxt_after(hits, e("f6"))
     add(s("f6"), s("f7"), S.statement, line="No upgrade can move a coin. Its owner has to.")
-    add(s("f7"), s("f8"), X.exposed_coins, sat_at=frac("f7", 0.7) - s("f7"), source="[S23]")
+    if X.have_clip("coin_wall"):
+        CL(s("f7"), s("f8"), "coin_wall", kicker="ALL 21 MILLION BITCOIN · EACH CUBE = 100,000",
+           line="6.5–7 million with the public key already on-chain. Red: attributed to Satoshi.", source="[S23]")
+    else:
+        add(s("f7"), s("f8"), X.exposed_coins, sat_at=frac("f7", 0.7) - s("f7"), source="[S23]")
     IL(s("f8"), s("f9"), "f7_glass_cases", "left", statement="Nobody knows how many will ever be moved.")
     c = card(e("f9"))
     add(s("f9"), c, E.post_card, v=0, when="3 DEC 2026", who="NINE BITCOIN DEVELOPERS · DELVING BITCOIN",
@@ -313,8 +332,13 @@ def build(tl):
               (rel("g5", s("g2")), "BITCOIN · THE FIX", "On paper, not on the network", S.AMBER)])
     add(s("g6"), s("g7"), S.dominoes, labels=["EXCHANGES", "GOVERNMENTS", "FOUNDERS"])
     add(s("g7"), s("g8"), E.statement_v, v=0, line="This one is about trust in mathematics.", color=S.AMBER)
-    IL(s("g8"), s("g9"), "g8_padlock_rain", "in", statement="Under $42,000. And no lock had been opened.")
-    add(s("g9"), s("g10"), S.statement, line="If that changes, we'll update the description below.")
+    if X.have_clip("padlock_rain"):
+        CL(s("g8"), s("g9"), "padlock_rain", fo=0.0, statement="Under $42,000. And no lock had been opened.")
+        CL(s("g9"), s("g10"), "padlock_rain", start=s("g9") - s("g8"), fi=0.0,
+           statement="If that changes, we'll update the description below.")
+    else:
+        IL(s("g8"), s("g9"), "g8_padlock_rain", "in", statement="Under $42,000. And no lock had been opened.")
+        add(s("g9"), s("g10"), S.statement, line="If that changes, we'll update the description below.")
     add(s("g10"), e("g10") + .6, S.statement, line="This is Siphon Files.", color=S.GREY)
     add(e("g10") + .6, total, S.end_card)
 
@@ -326,7 +350,10 @@ def build(tl):
     ins(s("a12"), frac("a12", 0.5), "a12_island_penthouse", kicker="NOVEMBER 2022 · FTX", line="It collapses.",
         source="[S5]")
     ins(s("b1"), frac("b1", 0.5), "b1_key_and_padlock", "in")
-    ins(frac("b2", 0.72), e("b2") + 0.3, "b2_turnstile", "in", statement="A one-way door.")
+    if X.have_clip("curve_door"):
+        INS.append((frac("b2", 0.5), s("b3"), "curve_door", dict(_clip=True, name="curve_door", start=1.6,
+                                                                kicker="BITCOIN'S CURVE · y² = x³ + 7",
+                                                                line="Easy one way. No known way back.")))
     ins(s("b3"), frac("b3", 0.55), "b3_quantum_chandelier", "up", kicker="QUANTUM COMPUTERS",
         line="Not yet built at the size needed.")
     ins(s("b6"), frac("b6", 0.4), "b6_chalk_board", "in", kicker="25 NOVEMBER · SCOTT AARONSON", source="[S8]")
@@ -355,7 +382,7 @@ def check_unique(T):
             seen.add(id(p))
             T0.append((a, b, getattr(fn, "base", fn), p))
     designs = [(fn.__name__, p.get("v")) for a, b, fn, p in T0 if True
-               and fn not in (S.statement, S.black, E.statement_v, X.x_post, blank, S.illus)]
+               and fn not in (S.statement, S.black, E.statement_v, X.x_post, blank, S.illus, X.clip3d)]
     names = [p["name"] for a, b, fn, p in T0 if fn is S.illus]
     dn = sorted({n for n in names if names.count(n) > 1})
     dd = sorted({d for d in designs if designs.count(d) > 1}, key=str)

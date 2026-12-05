@@ -384,3 +384,67 @@ def record_board(ctx, t, d, rows, title="ON THE RECORD", source=None):
         ctx.fill()
     if source:
         source_tag(ctx, source, a)
+
+
+# ---------------------------------------------------------------------------------------------------------
+CLIP_DIR = os.path.join(ROOT, "blender", "frames")
+_FRAME = {}
+
+
+def _frame(name, i):
+    key = (name, i)
+    if _FRAME.get("key") != key:
+        d = os.path.join(CLIP_DIR, name)
+        n = len([f for f in os.listdir(d) if f.endswith(".png")])
+        i = max(1, min(n, i))
+        _FRAME.clear()
+        _FRAME.update(key=key, surf=cairo.ImageSurface.create_from_png(os.path.join(d, f"f_{i:04d}.png")))
+    return _FRAME["surf"]
+
+
+def have_clip(name):
+    d = os.path.join(CLIP_DIR, name)
+    return os.path.isdir(d) and any(f.endswith(".png") for f in os.listdir(d))
+
+
+def clip3d(ctx, t, d, name, start=0.0, kicker=None, line=None, statement=None, source=None, fi=0.35, fo=0.35):
+    """A rendered Blender clip (blender/frames/<name>/f_0001.png ... at 30 fps) with the same captions as illus."""
+    a = fade_io(t, d, fi, fo)
+    s = _frame(name, int((t + start) * 30) + 1)
+    ctx.save()
+    sc = W / s.get_width()
+    ctx.scale(sc, sc)
+    ctx.set_source_surface(s, 0, 0)
+    ctx.get_source().set_filter(cairo.FILTER_GOOD)
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+    if kicker or line:
+        g = cairo.LinearGradient(0, H * 0.42, 0, H)
+        g.add_color_stop_rgba(0, 0, 0, 0, 0)
+        g.add_color_stop_rgba(0.55, 0.02, 0.03, 0.05, 0.66 * a)
+        g.add_color_stop_rgba(1, 0.02, 0.03, 0.05, 0.92 * a)
+        ctx.set_source(g)
+        ctx.paint()
+        p = ease_out(prog(t, 0.3, 0.8))
+        y = H - 150
+        if line:
+            lines = wrap(ctx, line, 1300, HEAD, 64)
+            y = H - 130 - (len(lines) - 1) * 76
+            for i, ln in enumerate(lines):
+                text(ctx, ln, 140, y + i * 76 + (1 - p) * 16, INK, a * p, size=64)
+        if kicker:
+            text(ctx, kicker, 142, y - 78, AMBER, a * p, face=MONO, size=32, bold=False, tracking=7)
+    if statement:
+        g = cairo.LinearGradient(0, H * 0.35, 0, H)
+        g.add_color_stop_rgba(0, 0, 0, 0, 0)
+        g.add_color_stop_rgba(0.6, 0.02, 0.03, 0.05, 0.62 * a)
+        g.add_color_stop_rgba(1, 0.02, 0.03, 0.05, 0.92 * a)
+        ctx.set_source(g)
+        ctx.paint()
+        p = ease_out(prog(t, 0.4, 0.9))
+        lines = wrap(ctx, statement, W - 400, SERIF, 68, True)
+        for i, ln in enumerate(lines):
+            text(ctx, ln, W / 2, H - 150 - (len(lines) - 1 - i) * 86, INK, a * p, align="center",
+                 face=SERIF, size=68, italic=True)
+    if source:
+        source_tag(ctx, source, a)
