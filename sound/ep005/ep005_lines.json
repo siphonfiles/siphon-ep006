@@ -1,0 +1,457 @@
+[
+ {
+  "id": "t1",
+  "text": "A Thursday afternoon. Eighty million dollars lands in a trading account.",
+  "thomas": false
+ },
+ {
+  "id": "t2",
+  "text": "There's no name on it. Just an address.",
+  "thomas": false
+ },
+ {
+  "id": "t3",
+  "text": "The account starts betting that Bitcoin will fall.",
+  "thomas": false
+ },
+ {
+  "id": "t4",
+  "text": "Twenty-eight hours later, the President of the United States posts one message.",
+  "thomas": false
+ },
+ {
+  "id": "t5",
+  "text": "In a single day, nineteen billion dollars of other people's bets are wiped out.",
+  "thomas": false
+ },
+ {
+  "id": "t6",
+  "text": "And the account takes out one hundred and fifty million dollars.",
+  "thomas": false
+ },
+ {
+  "id": "t7",
+  "text": "A year later, Congress asked who it was.",
+  "thomas": false
+ },
+ {
+  "id": "i1",
+  "text": "I'm Thomas Archer, the AI narrator of Siphon Files.",
+  "thomas": true
+ },
+ {
+  "id": "i2",
+  "text": "Every claim in this video comes with a source.",
+  "thomas": true
+ },
+ {
+  "id": "i3",
+  "text": "We won't name the trader. Nobody has proved who it is.",
+  "thomas": true
+ },
+ {
+  "id": "a1",
+  "text": "The ninth of October, 2025. Twenty-one minutes to five in the afternoon, UTC.",
+  "thomas": false
+ },
+ {
+  "id": "a2",
+  "text": "Eighty million dollars in stablecoins arrives on Hyperliquid. One deposit. You can still see it on the public ledger today.",
+  "thomas": false
+ },
+ {
+  "id": "a3",
+  "text": "Hyperliquid is an exchange that runs on its own blockchain. Every order is public. The people behind the orders are not.",
+  "thomas": false
+ },
+ {
+  "id": "a4",
+  "text": "You don't open an account with a passport. You connect a wallet. Congress would later describe a platform with apparently no identity verification.",
+  "thomas": false
+ },
+ {
+  "id": "a5",
+  "text": "The account opens a short. A bet that pays if the price goes down. First on Bitcoin. Then on Ether.",
+  "thomas": false
+ },
+ {
+  "id": "a6",
+  "text": "And it uses leverage. Borrowed size, so every move counts many times over.",
+  "thomas": false
+ },
+ {
+  "id": "a7",
+  "text": "By the next afternoon, on-chain trackers put the position at about one point one billion dollars.",
+  "thomas": false
+ },
+ {
+  "id": "a8",
+  "text": "But a bet that size needs a very big fall.",
+  "thomas": false
+ },
+ {
+  "id": "a9",
+  "text": "So what was about to break?",
+  "thomas": true
+ },
+ {
+  "id": "a10",
+  "text": "Start with a notice posted three days earlier.",
+  "thomas": true
+ },
+ {
+  "id": "b1",
+  "text": "On the sixth of October, Binance, the world's largest crypto exchange, published a routine announcement.",
+  "thomas": false
+ },
+ {
+  "id": "b2",
+  "text": "It was about two tokens that traders post as collateral. Wrapped Beacon Ether. And Binance Staked Sol.",
+  "thomas": false
+ },
+ {
+  "id": "b2b",
+  "text": "Collateral is what you put down so the exchange lets you borrow. If its value drops far enough, the exchange sells you out.",
+  "thomas": false
+ },
+ {
+  "id": "b3",
+  "text": "Each one stands for a coin that is locked away, earning interest. So each should be worth about as much as that coin.",
+  "thomas": false
+ },
+ {
+  "id": "b4",
+  "text": "But Binance's margin system didn't price them only that way. Part of the price came from Binance's own order book. Twenty percent for one token. Thirty for the other.",
+  "thomas": false
+ },
+ {
+  "id": "b5",
+  "text": "So if those tokens were dumped on Binance alone, the collateral would shrink. Even with nothing wrong underneath.",
+  "thomas": false
+ },
+ {
+  "id": "b6",
+  "text": "Binance said it would remove its own order book from the formula. To minimise the risk of depegging.",
+  "thomas": false
+ },
+ {
+  "id": "b7",
+  "text": "The change was scheduled for the fourteenth of October.",
+  "thomas": false
+ },
+ {
+  "id": "b8",
+  "text": "The fix was announced. The date was public.",
+  "thomas": true
+ },
+ {
+  "id": "b9",
+  "text": "And the crash came four days before it.",
+  "thomas": true
+ },
+ {
+  "id": "b10",
+  "text": "A third token would break the same way. U S D e, a synthetic dollar made by Ethena. The notice didn't mention it.",
+  "thomas": false
+ },
+ {
+  "id": "c1",
+  "text": "Friday the tenth. Three minutes to three in the afternoon.",
+  "thomas": false
+ },
+ {
+  "id": "c2",
+  "text": "Donald Trump posts on Truth Social. China is becoming very hostile, he writes. A massive increase of tariffs is being calculated.",
+  "thomas": false
+ },
+ {
+  "id": "c3",
+  "text": "Markets dip. The short is already in profit. More than twenty-seven million dollars on paper, by one tracker's count.",
+  "thomas": false
+ },
+ {
+  "id": "c3b",
+  "text": "By then, the trackers say, it was short about six thousand two hundred Bitcoin, and ninety-one thousand Ether.",
+  "thomas": false
+ },
+ {
+  "id": "c4",
+  "text": "But the account doesn't close. It adds.",
+  "thomas": false
+ },
+ {
+  "id": "c5",
+  "text": "Eleven minutes to nine in the evening. Galaxy Research later wrote that the account finished building its Bitcoin short at this minute.",
+  "thomas": false
+ },
+ {
+  "id": "c6",
+  "text": "One minute later, the second post arrives.",
+  "thomas": false
+ },
+ {
+  "id": "c7",
+  "text": "From the first of November, the United States will impose a tariff of one hundred percent on China. Over and above any tariff already in place.",
+  "thomas": false
+ },
+ {
+  "id": "c8",
+  "text": "Here, keep two things apart. What is recorded. And what is counted.",
+  "thomas": false
+ },
+ {
+  "id": "c9",
+  "text": "The deposit is on-chain. The one-minute gap is one firm's count.",
+  "thomas": true
+ },
+ {
+  "id": "d1",
+  "text": "Bitcoin drops. Within thirty minutes, the worst of it has happened.",
+  "thomas": false
+ },
+ {
+  "id": "d2",
+  "text": "Everyone who had borrowed to bet on higher prices gets the same result. Liquidation. The exchange closes the position and keeps the collateral.",
+  "thomas": false
+ },
+ {
+  "id": "d3",
+  "text": "Then, at eighteen minutes past nine, something else fails. On Binance, the system that moves money between a user's own accounts slows down. For thirty-three minutes.",
+  "thomas": false
+ },
+ {
+  "id": "d4",
+  "text": "Some users open the app and see a balance of zero.",
+  "thomas": false
+ },
+ {
+  "id": "d5",
+  "text": "At nine thirty-six, the second failure. The one the notice was about.",
+  "thomas": false
+ },
+ {
+  "id": "d6",
+  "text": "On Binance, U S D e falls to about sixty-five cents. On other venues it stays close to one dollar.",
+  "thomas": false
+ },
+ {
+  "id": "d7",
+  "text": "Wrapped Beacon Ether, which should follow Ether, prints as low as four hundred and thirty dollars.",
+  "thomas": false
+ },
+ {
+  "id": "d8",
+  "text": "So accounts holding those tokens as collateral look, on paper, almost empty. And the machine sells them out.",
+  "thomas": false
+ },
+ {
+  "id": "d9",
+  "text": "One coin, Cosmos, briefly shows a price near zero.",
+  "thomas": false
+ },
+ {
+  "id": "d9b",
+  "text": "On Hyperliquid, nothing went offline. Its co-founder reported full uptime and zero bad debt. But for the first time in more than two years, the exchange had to close winning positions to cover the losers.",
+  "thomas": false
+ },
+ {
+  "id": "d10",
+  "text": "Nothing was hacked. No key was stolen.",
+  "thomas": true
+ },
+ {
+  "id": "d11",
+  "text": "The exchange believed its own order book.",
+  "thomas": true
+ },
+ {
+  "id": "d12",
+  "text": "In twenty-four hours, more than nineteen billion dollars of positions are closed by force. The largest such day on record, by CoinGlass data.",
+  "thomas": false
+ },
+ {
+  "id": "d13",
+  "text": "About one point six million accounts.",
+  "thomas": false
+ },
+ {
+  "id": "d14",
+  "text": "Hours earlier, one account had been standing on the other side.",
+  "thomas": false
+ },
+ {
+  "id": "e1",
+  "text": "And the account from Thursday?",
+  "thomas": false
+ },
+ {
+  "id": "e2",
+  "text": "At thirty-two minutes past ten that night, it starts to withdraw.",
+  "thomas": false
+ },
+ {
+  "id": "e3",
+  "text": "Nine million, nine hundred and ninety-nine thousand, nine hundred and ninety-nine dollars.",
+  "thomas": false
+ },
+ {
+  "id": "e4",
+  "text": "Then again. And again. Fifteen times in ninety-four seconds.",
+  "thomas": false
+ },
+ {
+  "id": "e5",
+  "text": "Just under one hundred and fifty million dollars. One hour and forty-two minutes after the post.",
+  "thomas": false
+ },
+ {
+  "id": "e6",
+  "text": "Estimates of the profit run from one hundred and fifty to two hundred million dollars, depending on who counted.",
+  "thomas": false
+ },
+ {
+  "id": "e7",
+  "text": "So who was it?",
+  "thomas": true
+ },
+ {
+  "id": "f1",
+  "text": "Within a day, an on-chain researcher known as Eye published an alleged identity. Garrett Jin, a former exchange executive.",
+  "thomas": false
+ },
+ {
+  "id": "f2",
+  "text": "Jin answered in public. The fund isn't mine, he wrote. It's my clients'.",
+  "thomas": false
+ },
+ {
+  "id": "f3",
+  "text": "He called the short a partial hedge. And he wrote that his firm cannot predict when the President may retaliate against China.",
+  "thomas": false
+ },
+ {
+  "id": "f4",
+  "text": "Three days after the first thread, Eye wrote that Jin was probably just a frontman. The sources were anonymous.",
+  "thomas": false
+ },
+ {
+  "id": "f5",
+  "text": "That is not proof of anything. Other researchers doubted the link.",
+  "thomas": false
+ },
+ {
+  "id": "f6",
+  "text": "And Galaxy Research, the firm that counted the minutes, wrote that it had no way to prove the insider story.",
+  "thomas": false
+ },
+ {
+  "id": "f7",
+  "text": "A short before bad news is not, by itself, a crime.",
+  "thomas": true
+ },
+ {
+  "id": "f8",
+  "text": "China had announced new export controls the day before. The first tariff post was public for almost six hours. Anyone could read it.",
+  "thomas": false
+ },
+ {
+  "id": "g1",
+  "text": "Binance paid. More than three hundred and twenty-eight million dollars, to users hit by the broken prices.",
+  "thomas": false
+ },
+ {
+  "id": "g1b",
+  "text": "It also announced a three hundred million dollar relief programme, and one hundred million in loans.",
+  "thomas": false
+ },
+ {
+  "id": "g2",
+  "text": "And it moved the fix forward. From the fourteenth to the eleventh. The day after the crash.",
+  "thomas": false
+ },
+ {
+  "id": "g3",
+  "text": "But in its own report, months later, Binance said the two failures did not cause the crash. About three quarters of the liquidations, it said, came before the prices broke.",
+  "thomas": false
+ },
+ {
+  "id": "g4",
+  "text": "Rival exchanges dispute that. As of the date this video was made, the argument is still open.",
+  "thomas": false
+ },
+ {
+  "id": "h1",
+  "text": "The twenty-ninth of September, 2026. Almost a year later.",
+  "thomas": false
+ },
+ {
+  "id": "h2",
+  "text": "James Comer, chairman of the House Oversight Committee, writes to the co-founder of Hyperliquid.",
+  "thomas": false
+ },
+ {
+  "id": "h3",
+  "text": "He describes a large short, placed before a tariff decision that was not yet public.",
+  "thomas": false
+ },
+ {
+  "id": "h3b",
+  "text": "He calls the trade, quote, precisely timed to a nonpublic government decision.",
+  "thomas": false
+ },
+ {
+  "id": "h4",
+  "text": "The letter names no trader. It accuses Hyperliquid of no wrongdoing. It asks for records by the thirteenth of October.",
+  "thomas": false
+ },
+ {
+  "id": "h5",
+  "text": "As of the date this video was made, there's no public reply.",
+  "thomas": true
+ },
+ {
+  "id": "h6",
+  "text": "In the November elections, control of the House passed to the Democrats. The committee gets a new chairman in January.",
+  "thomas": false
+ },
+ {
+  "id": "h7",
+  "text": "Whether anyone keeps asking, we don't know.",
+  "thomas": true
+ },
+ {
+  "id": "k1",
+  "text": "So here is what the ledger says.",
+  "thomas": false
+ },
+ {
+  "id": "k2",
+  "text": "Eighty million in. On a Thursday afternoon.",
+  "thomas": false
+ },
+ {
+  "id": "k3",
+  "text": "One hundred and fifty million out. On a Friday night.",
+  "thomas": false
+ },
+ {
+  "id": "k4",
+  "text": "Fifteen withdrawals. Each one a single dollar short of ten million.",
+  "thomas": false
+ },
+ {
+  "id": "k5",
+  "text": "And an address that still has no name.",
+  "thomas": false
+ },
+ {
+  "id": "k6",
+  "text": "If that changes, we'll update the description below.",
+  "thomas": true
+ },
+ {
+  "id": "k7",
+  "text": "I'm Thomas Archer. This is Siphon Files.",
+  "thomas": true
+ }
+]
