@@ -1,0 +1,587 @@
+1
+00:00:01,200 --> 00:00:05,729
+Jumat malam. Bitcoin anjlok 13% dalam sekitar 35 menit.
+
+2
+00:00:06,629 --> 00:00:11,082
+Ia menyentuh harga terendah dalam hampir 3 tahun. Di bawah $42.000.
+
+3
+00:00:13,582 --> 00:00:17,255
+Tidak ada yang meretasnya. Tidak ada kunci yang dicuri. Tidak ada koin yang diambil.
+
+4
+00:00:18,154 --> 00:00:21,096
+Namun, beberapa orang yang membangunnya sudah menjual.
+
+5
+00:00:21,996 --> 00:00:25,422
+Selama tiga hari, dunia diberi tahu bahwa AI telah menemukan sesuatu.
+
+6
+00:00:25,462 --> 00:00:26,787
+Dan tidak ada yang mau mengatakan apa.
+
+7
+00:00:27,687 --> 00:00:32,488
+Bitcoin pernah jatuh seperti ini. Berkali-kali. Dan setiap kali, ia kembali.
+
+8
+00:00:33,388 --> 00:00:36,052
+Jadi minggu ini, orang-orang mengajukan pertanyaan lain.
+
+9
+00:00:36,652 --> 00:00:37,807
+Apakah kali ini akan sama?
+
+10
+00:00:44,057 --> 00:00:47,586
+Semua yang ada di sini berlaku per 5 Desember 2026.
+
+11
+00:00:51,586 --> 00:00:54,325
+Tepat 13 tahun lalu, pada 5 Desember 2013,
+
+12
+00:00:54,365 --> 00:00:58,784
+bank sentral China meminta bank-banknya menjauhi Bitcoin.
+
+13
+00:00:59,384 --> 00:01:01,393
+Bitcoin baru saja melewati $1.000.
+
+14
+00:01:01,433 --> 00:01:03,614
+Dalam beberapa minggu, nilainya hilang sekitar separuh.
+
+15
+00:01:04,213 --> 00:01:09,027
+Dua bulan kemudian, Mt. Gox, bursa terbesar saat itu, menghentikan penarikan.
+
+16
+00:01:09,067 --> 00:01:10,146
+Lalu bursa itu runtuh.
+
+17
+00:01:10,746 --> 00:01:15,961
+Pada Januari 2015, Bitcoin di bawah $200. Turun sekitar 85%.
+
+18
+00:01:16,662 --> 00:01:19,607
+Ia kembali. Dua tahun kemudian, ia mencetak rekor tertinggi baru.
+
+19
+00:01:20,507 --> 00:01:26,088
+September 2017. China melarang penjualan token dan memerintahkan bursanya ditutup.
+
+20
+00:01:26,128 --> 00:01:27,976
+Bitcoin turun sekitar 40%.
+
+21
+00:01:28,576 --> 00:01:31,730
+Tiga bulan kemudian, harganya hampir $20.000.
+
+22
+00:01:32,229 --> 00:01:34,266
+Lalu jatuh 84%.
+
+23
+00:01:35,066 --> 00:01:39,864
+Maret 2020. Pandemi. Bitcoin kehilangan sekitar separuh nilainya dalam sehari.
+
+24
+00:01:40,464 --> 00:01:43,517
+Pada akhir tahun itu, harganya di atas $20.000.
+
+25
+00:01:44,317 --> 00:01:48,354
+Mei 2021. China melarang penambangan. Bitcoin turun separuh.
+
+26
+00:01:49,054 --> 00:01:56,451
+November 2022. FTX runtuh. Bitcoin jatuh ke sekitar $15.000. Turun 77%.
+
+27
+00:01:57,051 --> 00:01:59,558
+16 bulan kemudian, ia mencetak rekor baru.
+
+28
+00:02:00,458 --> 00:02:06,886
+Satu situs mencatatnya. Per 1 Desember, Bitcoin telah dinyatakan mati 486 kali.
+
+29
+00:02:07,686 --> 00:02:11,504
+Nama yang paling sering ada di daftar itu adalah Peter Schiff, investor emas.
+
+30
+00:02:12,104 --> 00:02:16,560
+Minggu ini ia menulis bahwa pemegang Bitcoin berharap harganya kembali, seperti biasa.
+
+31
+00:02:16,600 --> 00:02:18,653
+Dan bahwa kali ini, mereka sebaiknya menjual.
+
+32
+00:02:19,552 --> 00:02:22,485
+Lalu apa yang berbeda kali ini? Bukan besarnya kejatuhan.
+
+33
+00:02:23,185 --> 00:02:30,602
+Dari puncaknya pada Oktober 2025, dekat $126.000, Bitcoin turun sekitar dua pertiga.
+
+34
+00:02:30,642 --> 00:02:33,852
+Pada 2018 dan 2022, ia jatuh lebih dalam.
+
+35
+00:02:34,652 --> 00:02:36,332
+Yang berbeda adalah sasarannya.
+
+36
+00:02:37,031 --> 00:02:42,133
+Setiap kejatuhan sebelumnya menghantam sesuatu di sekitar Bitcoin. Sebuah bursa. Sebuah pemerintah.
+
+37
+00:02:42,173 --> 00:02:46,580
+Sebuah penipuan. Kali ini, ketakutannya soal matematika yang menjaga setiap koin.
+
+38
+00:02:50,580 --> 00:02:53,221
+Untuk membelanjakan bitcoin, Anda menandatangani dengan kunci privat.
+
+39
+00:02:53,261 --> 00:02:56,389
+Siapa pun bisa memeriksa tanda tangan itu dengan kunci publik Anda.
+
+40
+00:02:56,989 --> 00:02:59,922
+Dari kunci privat ke kunci publik itu mudah.
+
+41
+00:02:59,962 --> 00:03:02,166
+Kembali ke belakang diyakini mustahil.
+
+42
+00:03:02,206 --> 00:03:04,786
+Keamanan Bitcoin bertumpu pada pintu satu arah itu.
+
+43
+00:03:05,487 --> 00:03:09,130
+Selama bertahun-tahun, ancaman bagi pintu itu hanya punya satu nama. Komputer kuantum.
+
+44
+00:03:09,170 --> 00:03:11,863
+Mesin yang belum ada dalam ukuran yang dibutuhkan.
+
+45
+00:03:12,463 --> 00:03:16,550
+Pada musim gugur 2026, muncul nama kedua. AI.
+
+46
+00:03:17,350 --> 00:03:21,602
+Pada November, Anthropic dan OpenAI masing-masing menerbitkan klaim bukti atas sebuah
+
+47
+00:03:21,642 --> 00:03:24,938
+masalah yang dikerjakan para matematikawan sejak 1970-an.
+
+48
+00:03:25,638 --> 00:03:29,948
+Pada 25 November, ilmuwan komputer Scott Aaronson menulis bahwa ia
+
+49
+00:03:29,988 --> 00:03:34,522
+hampir yakin laboratorium AI sedang memegang bom. Dalam kriptografi.
+
+50
+00:03:35,222 --> 00:03:37,864
+Dua hari kemudian, investor Chamath Palihapitiya,
+
+51
+00:03:37,904 --> 00:03:40,224
+yang pernah memprediksi Bitcoin seharga satu juta dolar,
+
+52
+00:03:40,264 --> 00:03:43,322
+bertanya dalam esai apakah ia pasti akan jatuh ke nol.
+
+53
+00:03:44,022 --> 00:03:48,938
+Adam Back, yang karyanya dikutip dalam white paper Bitcoin, menjawab dalam 6 kata.
+
+54
+00:03:51,639 --> 00:03:54,312
+Pada 30 November, Anthropic menerbitkan 4 makalah.
+
+55
+00:03:54,352 --> 00:03:58,692
+Sebuah serangan teoretis pada matematika di balik standar pascakuantum yang baru.
+
+56
+00:03:59,392 --> 00:04:02,268
+Dalam kata-katanya sendiri, hasilnya tidak memiliki konsekuensi praktis
+
+57
+00:04:02,308 --> 00:04:05,280
+di dunia nyata bagi sistem keamanan saat ini.
+
+58
+00:04:06,180 --> 00:04:08,260
+Hampir tidak ada yang mengutip kalimat itu.
+
+59
+00:04:12,460 --> 00:04:13,177
+2 Desember.
+
+60
+00:04:13,217 --> 00:04:18,377
+NSA, CISA, dan kantor siber Gedung Putih menerbitkan pernyataan bersama.
+
+61
+00:04:18,978 --> 00:04:23,622
+Perusahaan AI Amerika, katanya, telah mengungkap temuan yang memengaruhi
+
+62
+00:04:23,662 --> 00:04:27,074
+keamanan sebagian kriptografi yang digunakan saat ini.
+
+63
+00:04:27,773 --> 00:04:28,947
+Pernyataan itu tidak menyebut algoritma apa pun.
+
+64
+00:04:28,987 --> 00:04:33,512
+Dan menambahkan bahwa kemajuan ini bukan ancaman yang langsung dan meluas.
+
+65
+00:04:36,013 --> 00:04:39,136
+NSA meminta pemilik sistem keamanan nasional untuk
+
+66
+00:04:39,176 --> 00:04:41,830
+beralih ke kriptografi pascakuantum. Segera.
+
+67
+00:04:42,530 --> 00:04:46,430
+8 perusahaan teknologi terbesar mendukung panduan itu dalam pernyataan bersama.
+
+68
+00:04:47,130 --> 00:04:50,494
+Malam itu, waktu California, CEO Cloudflare,
+
+69
+00:04:50,534 --> 00:04:53,258
+Matthew Prince, mulai menjawab pertanyaan di X.
+
+70
+00:04:53,958 --> 00:04:57,871
+Ditanya apakah AI telah membobol RSA, enkripsi di balik ikon gembok di
+
+71
+00:04:57,911 --> 00:05:01,969
+browser Anda, ia menjawab: "Ada hal yang lebih buruk dari itu." Kemudian ia menghapusnya.
+
+72
+00:05:02,770 --> 00:05:04,747
+Lalu ia menulis: "Jangan abaikan ini.
+
+73
+00:05:04,787 --> 00:05:07,980
+Ya, kami diberi tahu tentang sesuatu. Ya, ini masalah besar."
+
+74
+00:05:08,779 --> 00:05:11,272
+Ditanya sistem mana yang terdampak, ia menulis:
+
+75
+00:05:11,312 --> 00:05:14,938
+"Anggap saja apa pun yang memakai RSA atau kriptografi kurva eliptik."
+
+76
+00:05:15,838 --> 00:05:18,719
+Bitcoin menandatangani setiap transaksi dengan kurva eliptik.
+
+77
+00:05:22,319 --> 00:05:28,668
+Kamis, 3 Desember. Bitcoin jatuh hingga 14%, ke sekitar $50.800.
+
+78
+00:05:29,368 --> 00:05:31,663
+BitPaine, pendukung Bitcoin yang terkenal,
+
+79
+00:05:31,703 --> 00:05:34,699
+menulis bahwa ia telah menjual kira-kira separuh bitcoinnya.
+
+80
+00:05:34,739 --> 00:05:38,066
+Ia merasa wajib secara moral memberi tahu pengikutnya.
+
+81
+00:05:38,866 --> 00:05:41,048
+Beberapa menit kemudian, Hunter Beast membalas.
+
+82
+00:05:41,548 --> 00:05:43,276
+Ia salah satu penulis BIP-360.
+
+83
+00:05:43,316 --> 00:05:47,768
+Usulan yang ditulis untuk melindungi Bitcoin dari serangan seperti ini.
+
+84
+00:05:48,468 --> 00:05:51,246
+"Jujur saja," tulisnya. "Saya juga baru menjual.
+
+85
+00:05:51,286 --> 00:05:54,404
+Saya hidup dari bitcoin, dan saya tidak bisa menanggung volatilitasnya."
+
+86
+00:05:55,304 --> 00:05:58,580
+Dua hari kemudian, ia menambahkan bahwa ia tidak punya informasi rahasia.
+
+87
+00:05:58,620 --> 00:06:02,555
+Pasar itu irasional, tulisnya, dan tagihannya dalam dolar.
+
+88
+00:06:03,355 --> 00:06:06,299
+Di blockchain, sesuatu yang lain mulai bergerak.
+
+89
+00:06:06,339 --> 00:06:10,541
+Koin yang ditambang pada hari-hari awal Bitcoin. Tak tersentuh sekitar 17 tahun.
+
+90
+00:06:11,141 --> 00:06:15,251
+Pemiliknya memindahkannya ke alamat yang menyembunyikan kunci publik.
+
+91
+00:06:15,291 --> 00:06:19,681
+Hampir 3.000 koin dalam sehari, menurut hitungan Hunter Beast. "Kenapa sekarang?" tanyanya.
+
+92
+00:06:20,481 --> 00:06:25,179
+Elon Musk mengunggah bahwa bitcoin Anda aman. Untuk sekarang. Dengan emoji tertawa.
+
+93
+00:06:25,879 --> 00:06:29,450
+Michael Saylor menulis bahwa belum ada serangan AI atau kuantum yang praktis terhadap
+
+94
+00:06:29,490 --> 00:06:32,586
+kriptografi Bitcoin yang pernah ditunjukkan secara publik.
+
+95
+00:06:33,285 --> 00:06:36,603
+Peter Schiff bertanya bagaimana kabar emas digital itu.
+
+96
+00:06:37,503 --> 00:06:40,484
+Hari itu, Financial Times melaporkan bahwa
+
+97
+00:06:40,524 --> 00:06:43,308
+temuan itu berasal dari OpenAI dan Anthropic.
+
+98
+00:06:43,348 --> 00:06:48,734
+Dan bahwa, menurut dua orang yang mengetahuinya, temuan itu tidak membobol RSA-2048.
+
+99
+00:06:49,534 --> 00:06:52,993
+Malam itu, 9 pengembang Bitcoin menerbitkan pernyataan bersama.
+
+100
+00:06:53,033 --> 00:06:55,958
+Tanda tangan pascakuantum kini menjadi prioritas utama mereka.
+
+101
+00:07:00,158 --> 00:07:03,437
+Jumat. Bitcoin turun di bawah $50.000.
+
+102
+00:07:04,137 --> 00:07:09,750
+Pada malam hari, waktu New York, ia turun sekitar 13% dalam kira-kira 35 menit.
+
+103
+00:07:09,790 --> 00:07:10,889
+Di bawah $42.000.
+
+104
+00:07:13,189 --> 00:07:17,213
+Taruhan dengan leverage hampir $4 miliar dilikuidasi dalam sehari.
+
+105
+00:07:18,012 --> 00:07:20,058
+Sabtu pagi, satu peringatan lagi.
+
+106
+00:07:20,098 --> 00:07:25,179
+Dompet berlabel Satoshi Nakamoto oleh firma analitik Arkham memindahkan 50 bitcoin.
+
+107
+00:07:25,219 --> 00:07:26,610
+Harga turun lagi.
+
+108
+00:07:27,210 --> 00:07:30,857
+Pada Sabtu sore, Bitcoin di bawah $41.000.
+
+109
+00:07:30,897 --> 00:07:33,662
+Harga terendahnya sejak Januari 2024.
+
+110
+00:07:34,461 --> 00:07:37,989
+Itu bukan Satoshi. Seorang pengembang melacak koin itu ke penambang awal.
+
+111
+00:07:38,029 --> 00:07:41,125
+Dan Cointelegraph melaporkan bahwa Arkham mengatakan sistemnya telah
+
+112
+00:07:41,165 --> 00:07:43,328
+diretas untuk menambahkan label Satoshi palsu.
+
+113
+00:07:44,229 --> 00:07:47,590
+Hari yang sama, analis Willy Woo memberi tahu pelanggannya
+
+114
+00:07:47,630 --> 00:07:49,512
+bahwa ia telah menjual 80% bitcoinnya.
+
+115
+00:07:53,512 --> 00:07:55,737
+Lalu, apa yang sebenarnya dilakukan Bitcoin soal ini?
+
+116
+00:07:56,437 --> 00:08:00,522
+BIP-360, usulan Hunter Beast, menambahkan jenis output baru yang
+
+117
+00:08:00,562 --> 00:08:03,552
+tidak mengungkap kunci publik sampai dibelanjakan.
+
+118
+00:08:03,592 --> 00:08:08,684
+Usulan ini masuk ke repositori usulan Bitcoin pada Februari. Masih berupa draf.
+
+119
+00:08:09,484 --> 00:08:12,912
+Ke-9 pengembang itu, di antaranya beberapa kontributor Bitcoin yang
+
+120
+00:08:12,952 --> 00:08:17,963
+paling dikenal, menjanjikan draf hingga akhir Januari 2027. Tanda tangan pascakuantum.
+
+121
+00:08:18,003 --> 00:08:20,214
+Cara memakainya dalam skrip Bitcoin.
+
+122
+00:08:20,254 --> 00:08:22,445
+Dan setidaknya satu jenis output baru.
+
+123
+00:08:23,245 --> 00:08:25,590
+Mereka mengkaji tanda tangan berbasis hash.
+
+124
+00:08:25,630 --> 00:08:29,095
+Keluarga matematika yang sama yang sudah mengamankan penambangan Bitcoin.
+
+125
+00:08:29,795 --> 00:08:32,761
+Masalahnya adalah ukuran. Tanda tangan saat ini 64 byte.
+
+126
+00:08:32,801 --> 00:08:35,623
+Yang standar berbasis hash mencapai ribuan.
+
+127
+00:08:36,424 --> 00:08:40,227
+Dan tidak ada pembaruan yang bisa memindahkan koin dengan sendirinya. Pemiliknya harus memindahkannya.
+
+128
+00:08:41,027 --> 00:08:44,256
+Menurut berbagai perkiraan, 6,5 hingga 7 juta bitcoin
+
+129
+00:08:44,296 --> 00:08:48,225
+kunci publiknya sudah ada di blockchain. Sekitar sepertiga dari semua koin.
+
+130
+00:08:48,265 --> 00:08:51,242
+Sekitar satu juta di antaranya dikaitkan dengan Satoshi.
+
+131
+00:08:52,042 --> 00:08:54,961
+Tak ada yang tahu berapa banyak pemiliknya yang akan memindahkannya.
+
+132
+00:08:55,861 --> 00:08:59,413
+Adopsi, tulis para pengembang, akan bergantung pada pengguna Bitcoin.
+
+133
+00:08:59,453 --> 00:09:00,821
+Seperti usulan lainnya.
+
+134
+00:09:04,420 --> 00:09:06,429
+Jadi, apakah kali ini akan sama?
+
+135
+00:09:07,329 --> 00:09:10,451
+Inilah yang tercatat, per tanggal video ini dibuat.
+
+136
+00:09:11,152 --> 00:09:15,623
+Belum ada yang menunjukkan secara publik cara memulihkan kunci privat Bitcoin. Tidak dengan AI.
+
+137
+00:09:15,663 --> 00:09:17,282
+Tidak dengan komputer kuantum.
+
+138
+00:09:18,082 --> 00:09:22,271
+Pemerintah AS mengatakan temuan itu bukan ancaman yang langsung dan meluas.
+
+139
+00:09:22,311 --> 00:09:23,858
+Pemerintah belum mengatakan apa temuan itu.
+
+140
+00:09:24,657 --> 00:09:28,866
+Solusinya ada di atas kertas. Belum ada di jaringan.
+
+141
+00:09:29,766 --> 00:09:33,009
+Setiap kejatuhan sebelumnya adalah soal kepercayaan pada manusia.
+
+142
+00:09:33,049 --> 00:09:36,879
+Bursa, pemerintah, pendiri. Bitcoin bertahan melewati semuanya.
+
+143
+00:09:37,679 --> 00:09:39,554
+Yang ini soal kepercayaan pada matematika.
+
+144
+00:09:39,594 --> 00:09:42,884
+Dan orang-orang yang paling paham matematika baru itu tidak bicara.
+
+145
+00:09:43,884 --> 00:09:49,573
+Hingga Sabtu, Bitcoin telah jatuh di bawah $41.000. Dan tidak ada gembok yang terbuka.
+
+146
+00:09:50,773 --> 00:09:53,492
+Jika itu berubah, kami akan memperbarui deskripsi di bawah.
+
+147
+00:09:54,492 --> 00:09:55,759
+Ini Siphon Files.

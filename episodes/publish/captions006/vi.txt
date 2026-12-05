@@ -1,0 +1,147 @@
+Tối thứ Sáu. Bitcoin giảm 13% trong khoảng 35 phút.
+Nó chạm mức giá thấp nhất trong gần 3 năm. Dưới 42.000 $.
+Không ai hack nó. Không khóa nào bị đánh cắp. Không đồng coin nào bị lấy.
+Vậy mà một số người đã xây dựng nó đã bán từ trước.
+Suốt ba ngày, thế giới được cho biết rằng AI đã tìm ra điều gì đó.
+Và không ai chịu nói đó là gì.
+Bitcoin từng sụp đổ như thế này. Nhiều lần. Và lần nào nó cũng quay lại.
+Vì vậy tuần này, mọi người đặt ra một câu hỏi khác.
+Lần này có giống như trước không?
+Mọi thông tin ở đây tính đến ngày 5 tháng 12 năm 2026.
+Đúng 13 năm trước, ngày 5 tháng 12 năm 2013,
+ngân hàng trung ương Trung Quốc yêu cầu các ngân hàng tránh xa Bitcoin.
+Bitcoin vừa vượt mốc 1.000 $.
+Trong vài tuần, nó mất khoảng một nửa.
+Hai tháng sau, Mt. Gox, sàn giao dịch lớn nhất thời đó, ngừng cho rút tiền.
+Rồi nó sụp đổ.
+Đến tháng 1 năm 2015, Bitcoin dưới 200 $. Giảm khoảng 85%.
+Nó đã quay lại. Hai năm sau, nó lập đỉnh mới.
+Tháng 9 năm 2017. Trung Quốc cấm bán token và ra lệnh đóng cửa các sàn.
+Bitcoin giảm khoảng 40%.
+Ba tháng sau, nó lên gần 20.000 $.
+Rồi giảm 84%.
+Tháng 3 năm 2020. Một đại dịch. Bitcoin mất khoảng một nửa giá trị trong một ngày.
+Đến cuối năm đó, nó trên 20.000 $.
+Tháng 5 năm 2021. Trung Quốc cấm đào coin. Bitcoin giảm một nửa.
+Tháng 11 năm 2022. FTX sụp đổ. Bitcoin giảm xuống khoảng 15.000 $. Giảm 77%.
+16 tháng sau, nó lập kỷ lục mới.
+Một trang web theo dõi điều này. Tính đến ngày 1 tháng 12, Bitcoin đã bị tuyên bố "chết" 486 lần.
+Cái tên xuất hiện nhiều nhất trong danh sách đó là Peter Schiff, nhà đầu tư vàng.
+Tuần này ông viết rằng người nắm giữ Bitcoin kỳ vọng nó sẽ quay lại, như mọi khi.
+Và rằng lần này, họ nên bán.
+Vậy lần này có gì khác? Không phải độ lớn của cú giảm.
+Từ đỉnh tháng 10 năm 2025, gần 126.000 $, Bitcoin đã giảm khoảng hai phần ba.
+Năm 2018 và 2022, nó còn giảm sâu hơn.
+Điều khác biệt là mục tiêu.
+Mỗi cú sụp trước đây đều nhắm vào thứ gì đó quanh Bitcoin. Một sàn giao dịch. Một chính phủ.
+Một vụ lừa đảo. Lần này, nỗi sợ là về toán học bảo vệ mọi đồng coin.
+Để chi tiêu một bitcoin, bạn ký bằng khóa riêng tư.
+Ai cũng có thể kiểm tra chữ ký đó bằng khóa công khai của bạn.
+Đi từ khóa riêng tư sang khóa công khai thì dễ.
+Đi ngược lại được cho là không thể.
+An ninh của Bitcoin dựa vào cánh cửa một chiều đó.
+Nhiều năm qua, mối đe dọa với cánh cửa đó chỉ có một cái tên. Máy tính lượng tử.
+Những cỗ máy chưa tồn tại ở quy mô cần thiết.
+Mùa thu năm 2026, một cái tên thứ hai xuất hiện. AI.
+Tháng 11, Anthropic và OpenAI mỗi bên công bố một bằng chứng được cho là giải
+bài toán mà các nhà toán học đã nghiên cứu từ thập niên 1970.
+Ngày 25 tháng 11, nhà khoa học máy tính Scott Aaronson viết rằng ông
+gần như chắc chắn các phòng thí nghiệm AI đang ngồi trên những quả bom. Trong mật mã học.
+Hai ngày sau, nhà đầu tư Chamath Palihapitiya,
+người từng dự đoán Bitcoin đạt một triệu đô la,
+đặt câu hỏi trong một bài luận rằng liệu nó có chắc chắn về 0 không.
+Adam Back, người có công trình được trích trong sách trắng Bitcoin, trả lời bằng 6 từ.
+Ngày 30 tháng 11, Anthropic công bố 4 bài báo.
+Một cuộc tấn công lý thuyết vào toán học đằng sau các tiêu chuẩn hậu lượng tử mới.
+Theo chính lời họ, kết quả không có hệ quả thực tế
+trong đời thực đối với các hệ thống an ninh hiện nay.
+Gần như không ai trích dẫn câu đó.
+Ngày 2 tháng 12.
+NSA, CISA và văn phòng an ninh mạng Nhà Trắng ra tuyên bố chung.
+Tuyên bố nói các công ty AI của Mỹ đã tiết lộ những phát hiện ảnh hưởng đến
+an ninh của một phần mật mã đang được sử dụng.
+Không nêu tên thuật toán nào.
+Và nói thêm rằng những tiến bộ này không phải là mối đe dọa tức thời và trên diện rộng.
+NSA yêu cầu chủ sở hữu các hệ thống an ninh quốc gia
+chuyển sang mật mã hậu lượng tử. Ngay lập tức.
+8 công ty công nghệ lớn nhất ủng hộ hướng dẫn này trong một tuyên bố chung.
+Tối hôm đó, giờ California, CEO của Cloudflare,
+Matthew Prince, bắt đầu trả lời câu hỏi trên X.
+Khi được hỏi AI đã phá RSA chưa, lớp mã hóa đằng sau biểu tượng ổ khóa trong
+trình duyệt, ông trả lời: "Có những thứ còn tệ hơn thế." Sau đó ông đã xóa nó.
+Rồi ông viết: "Đừng bỏ qua chuyện này.
+Vâng, chúng tôi đã được thông báo về một điều. Vâng, đó là chuyện lớn."
+Khi được hỏi hệ thống nào bị ảnh hưởng, ông viết:
+"Hãy giả định là mọi thứ dùng RSA hoặc mật mã đường cong elliptic."
+Bitcoin ký mọi giao dịch bằng đường cong elliptic.
+Thứ Năm, ngày 3 tháng 12. Bitcoin giảm tới 14%, xuống khoảng 50.800 $.
+BitPaine, một người ủng hộ Bitcoin nổi tiếng,
+viết rằng anh đã bán khoảng một nửa số bitcoin của mình.
+Anh nói mình thấy có nghĩa vụ đạo đức phải nói với người theo dõi.
+Vài phút sau, Hunter Beast trả lời.
+Anh là đồng tác giả của BIP-360.
+Đề xuất được viết để bảo vệ Bitcoin khỏi chính kiểu tấn công này.
+"Nói thật nhé," anh viết. "Tôi cũng vừa bán.
+Tôi sống bằng bitcoin, và tôi không thể chịu rủi ro biến động."
+Hai ngày sau, anh nói thêm rằng anh không có thông tin bí mật nào.
+Thị trường là phi lý, anh viết, và các hóa đơn của anh tính bằng đô la.
+Trên blockchain, một thứ khác bắt đầu chuyển động.
+Những đồng coin được đào từ những ngày đầu của Bitcoin. Không ai đụng tới trong khoảng 17 năm.
+Chủ sở hữu chuyển chúng sang các địa chỉ giữ kín khóa công khai.
+Gần 3.000 đồng trong một ngày, theo thống kê của Hunter Beast. "Sao lại là bây giờ?", anh hỏi.
+Elon Musk đăng rằng bitcoin của bạn an toàn. Cho đến giờ. Kèm biểu tượng cười.
+Michael Saylor viết rằng chưa có cuộc tấn công AI hay lượng tử thực tế nào vào
+mật mã của Bitcoin được chứng minh công khai.
+Peter Schiff hỏi món vàng kỹ thuật số đó đang thế nào.
+Ngày hôm đó, Financial Times đưa tin rằng
+các phát hiện đến từ OpenAI và Anthropic.
+Và theo hai người nắm được thông tin, chúng không phá được RSA-2048.
+Tối hôm đó, 9 nhà phát triển Bitcoin ra tuyên bố chung.
+Chữ ký hậu lượng tử giờ là ưu tiên hàng đầu của họ.
+Thứ Sáu. Bitcoin rơi xuống dưới 50.000 $.
+Buổi tối, giờ New York, nó giảm khoảng 13% trong chừng 35 phút.
+Dưới 42.000 $.
+Gần 4 tỷ $ các vị thế đòn bẩy bị thanh lý trong một ngày.
+Sáng thứ Bảy, thêm một cảnh báo.
+Một ví được công ty phân tích Arkham gắn nhãn Satoshi Nakamoto chuyển 50 bitcoin.
+Giá lại giảm.
+Chiều thứ Bảy, Bitcoin ở dưới 41.000 $.
+Mức giá thấp nhất kể từ tháng 1 năm 2024.
+Đó không phải Satoshi. Một nhà phát triển lần theo các đồng coin đến một thợ đào thời kỳ đầu.
+Và Cointelegraph đưa tin Arkham nói hệ thống của họ đã bị
+hack để thêm nhãn Satoshi giả.
+Cùng ngày, nhà phân tích Willy Woo nói với người đăng ký
+rằng ông đã bán 80% số bitcoin của mình.
+Vậy rốt cuộc Bitcoin đang làm gì với chuyện này?
+BIP-360, đề xuất của Hunter Beast, thêm một loại output mới
+không lộ khóa công khai cho đến khi được chi tiêu.
+Nó được đưa vào kho đề xuất của Bitcoin hồi tháng 2. Vẫn chỉ là bản nháp.
+9 nhà phát triển, trong đó có một số người đóng góp nổi tiếng
+nhất của Bitcoin, hứa đưa ra bản nháp trước cuối tháng 1 năm 2027. Một chữ ký hậu lượng tử.
+Một cách dùng nó trong script của Bitcoin.
+Và ít nhất một loại output mới.
+Họ đang xem xét chữ ký dựa trên hàm băm.
+Cùng họ toán học vốn đang bảo vệ việc đào Bitcoin.
+Vấn đề là kích thước. Chữ ký hiện nay là 64 byte.
+Các chữ ký tiêu chuẩn dựa trên hàm băm lên tới hàng nghìn.
+Và không bản nâng cấp nào tự chuyển được một đồng coin. Chủ sở hữu phải tự chuyển.
+Theo các ước tính khác nhau, từ 6,5 đến 7 triệu bitcoin
+đã có khóa công khai trên blockchain. Khoảng một phần ba tổng số coin.
+Khoảng một triệu trong số đó được cho là của Satoshi.
+Không ai biết bao nhiêu chủ sở hữu sẽ chuyển chúng.
+Việc áp dụng, các nhà phát triển viết, sẽ phụ thuộc vào người dùng Bitcoin.
+Như mọi đề xuất khác.
+Vậy, lần này có giống như trước không?
+Đây là những gì được ghi nhận, tính đến ngày video này được thực hiện.
+Chưa ai công khai cho thấy cách khôi phục khóa riêng tư Bitcoin. Không bằng AI.
+Không bằng máy tính lượng tử.
+Chính phủ Mỹ nói các phát hiện không phải mối đe dọa tức thời và trên diện rộng.
+Họ chưa nói đó là gì.
+Giải pháp có trên giấy. Nó chưa có trên mạng lưới.
+Mỗi cú sụp trước đây đều là về niềm tin vào con người.
+Sàn giao dịch, chính phủ, nhà sáng lập. Bitcoin đã sống sót qua tất cả.
+Lần này là về niềm tin vào toán học.
+Và những người hiểu rõ nhất về toán học mới thì không lên tiếng.
+Đến thứ Bảy, Bitcoin đã rơi xuống dưới 41.000 $. Và không ổ khóa nào bị mở.
+Nếu điều đó thay đổi, chúng tôi sẽ cập nhật phần mô tả bên dưới.
+Đây là Siphon Files.

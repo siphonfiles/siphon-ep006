@@ -1,0 +1,587 @@
+1
+00:00:01,200 --> 00:00:05,729
+Vineri noaptea. Bitcoin scade cu 13% în aproximativ 35 de minute.
+
+2
+00:00:06,629 --> 00:00:11,082
+Atinge cel mai mic preț din ultimii aproape 3 ani. Sub 42.000 $.
+
+3
+00:00:13,582 --> 00:00:17,255
+Nimeni nu l-a spart. Nicio cheie nu a fost furată. Nicio monedă nu a fost luată.
+
+4
+00:00:18,154 --> 00:00:21,096
+Și totuși, unii dintre cei care l-au construit vânduseră deja.
+
+5
+00:00:21,996 --> 00:00:25,422
+De trei zile, lumii i se spunea că AI-ul găsise ceva.
+
+6
+00:00:25,462 --> 00:00:26,787
+Și nimeni nu voia să spună ce.
+
+7
+00:00:27,687 --> 00:00:32,488
+Bitcoin s-a mai prăbușit așa. De multe ori. Și de fiecare dată și-a revenit.
+
+8
+00:00:33,388 --> 00:00:36,052
+Așa că săptămâna asta oamenii au pus o altă întrebare.
+
+9
+00:00:36,652 --> 00:00:37,807
+E și de data asta la fel?
+
+10
+00:00:44,057 --> 00:00:47,586
+Totul aici este valabil la 5 decembrie 2026.
+
+11
+00:00:51,586 --> 00:00:54,325
+Acum 13 ani, chiar azi, pe 5 decembrie 2013,
+
+12
+00:00:54,365 --> 00:00:58,784
+banca centrală a Chinei le-a cerut băncilor să stea departe de Bitcoin.
+
+13
+00:00:59,384 --> 00:01:01,393
+Bitcoin tocmai trecuse de 1.000 $.
+
+14
+00:01:01,433 --> 00:01:03,614
+În câteva săptămâni, a pierdut cam jumătate.
+
+15
+00:01:04,213 --> 00:01:09,027
+Două luni mai târziu, Mt. Gox, cea mai mare bursă a vremii, a oprit retragerile.
+
+16
+00:01:09,067 --> 00:01:10,146
+Apoi s-a prăbușit.
+
+17
+00:01:10,746 --> 00:01:15,961
+În ianuarie 2015, Bitcoin era sub 200 $. Cu aproximativ 85% mai jos.
+
+18
+00:01:16,662 --> 00:01:19,607
+Și-a revenit. Doi ani mai târziu, a atins un nou maxim.
+
+19
+00:01:20,507 --> 00:01:26,088
+Septembrie 2017. China interzice vânzările de tokenuri și ordonă închiderea burselor.
+
+20
+00:01:26,128 --> 00:01:27,976
+Bitcoin scade cu aproximativ 40%.
+
+21
+00:01:28,576 --> 00:01:31,730
+Trei luni mai târziu, ajungea aproape de 20.000 $.
+
+22
+00:01:32,229 --> 00:01:34,266
+Apoi a scăzut cu 84%.
+
+23
+00:01:35,066 --> 00:01:39,864
+Martie 2020. O pandemie. Bitcoin pierde cam jumătate din valoare într-o zi.
+
+24
+00:01:40,464 --> 00:01:43,517
+Până la sfârșitul acelui an, era peste 20.000 $.
+
+25
+00:01:44,317 --> 00:01:48,354
+Mai 2021. China interzice mineritul. Bitcoin se înjumătățește.
+
+26
+00:01:49,054 --> 00:01:56,451
+Noiembrie 2022. FTX se prăbușește. Bitcoin coboară la aproximativ 15.000 $. Minus 77%.
+
+27
+00:01:57,051 --> 00:01:59,558
+16 luni mai târziu, a stabilit un nou record.
+
+28
+00:02:00,458 --> 00:02:06,886
+Un site ține socoteala. La 1 decembrie, Bitcoin fusese declarat mort de 486 de ori.
+
+29
+00:02:07,686 --> 00:02:11,504
+Cel mai frecvent nume de pe acea listă este Peter Schiff, investitorul în aur.
+
+30
+00:02:12,104 --> 00:02:16,560
+Săptămâna asta, el a scris că deținătorii se așteaptă ca Bitcoin să revină, cum a făcut mereu.
+
+31
+00:02:16,600 --> 00:02:18,653
+Și că de data asta ar trebui să vândă.
+
+32
+00:02:19,552 --> 00:02:22,485
+Deci ce e diferit de data asta? Nu mărimea căderii.
+
+33
+00:02:23,185 --> 00:02:30,602
+De la vârful din octombrie 2025, aproape de 126.000 $, Bitcoin a pierdut cam două treimi.
+
+34
+00:02:30,642 --> 00:02:33,852
+În 2018 și 2022 a căzut și mai mult.
+
+35
+00:02:34,652 --> 00:02:36,332
+Ce e diferit este ținta.
+
+36
+00:02:37,031 --> 00:02:42,133
+Fiecare prăbușire de până acum a lovit ceva din jurul Bitcoin. O bursă. Un guvern.
+
+37
+00:02:42,173 --> 00:02:46,580
+O fraudă. De data asta, frica a privit matematica ce păzește fiecare monedă.
+
+38
+00:02:50,580 --> 00:02:53,221
+Ca să cheltui un bitcoin, semnezi cu o cheie privată.
+
+39
+00:02:53,261 --> 00:02:56,389
+Oricine poate verifica semnătura cu cheia ta publică.
+
+40
+00:02:56,989 --> 00:02:59,922
+Drumul de la cheia privată la cheia publică e ușor.
+
+41
+00:02:59,962 --> 00:03:02,166
+Drumul înapoi este considerat imposibil.
+
+42
+00:03:02,206 --> 00:03:04,786
+Securitatea Bitcoin se sprijină pe această ușă cu sens unic.
+
+43
+00:03:05,487 --> 00:03:09,130
+Ani la rând, amenințarea la adresa acestei uși a avut un singur nume. Calculatoarele cuantice.
+
+44
+00:03:09,170 --> 00:03:11,863
+Mașini care încă nu există la dimensiunea necesară.
+
+45
+00:03:12,463 --> 00:03:16,550
+În toamna lui 2026 a apărut un al doilea nume. AI-ul.
+
+46
+00:03:17,350 --> 00:03:21,602
+În noiembrie, Anthropic și OpenAI au publicat fiecare o demonstrație revendicată a unei
+
+47
+00:03:21,642 --> 00:03:24,938
+probleme la care matematicienii lucrau din anii 1970.
+
+48
+00:03:25,638 --> 00:03:29,948
+Pe 25 noiembrie, informaticianul Scott Aaronson a scris că era
+
+49
+00:03:29,988 --> 00:03:34,522
+aproape sigur că laboratoarele de AI stau pe niște bombe. În criptografie.
+
+50
+00:03:35,222 --> 00:03:37,864
+Două zile mai târziu, investitorul Chamath Palihapitiya,
+
+51
+00:03:37,904 --> 00:03:40,224
+care a prezis cândva un Bitcoin de un milion de dolari,
+
+52
+00:03:40,264 --> 00:03:43,322
+s-a întrebat într-un eseu dacă va ajunge inevitabil la zero.
+
+53
+00:03:44,022 --> 00:03:48,938
+Adam Back, a cărui lucrare e citată în documentul fondator Bitcoin, a răspuns în 6 cuvinte.
+
+54
+00:03:51,639 --> 00:03:54,312
+Pe 30 noiembrie, Anthropic a publicat 4 lucrări.
+
+55
+00:03:54,352 --> 00:03:58,692
+Un atac teoretic asupra matematicii din noile standarde post-cuantice.
+
+56
+00:03:59,392 --> 00:04:02,268
+În propriile cuvinte, rezultatele nu au consecințe practice,
+
+57
+00:04:02,308 --> 00:04:05,280
+în lumea reală, pentru sistemele de securitate de astăzi.
+
+58
+00:04:06,180 --> 00:04:08,260
+Aproape nimeni n-a citat această frază.
+
+59
+00:04:12,460 --> 00:04:13,177
+2 decembrie.
+
+60
+00:04:13,217 --> 00:04:18,377
+NSA, CISA și biroul cibernetic al Casei Albe publică o declarație comună.
+
+61
+00:04:18,978 --> 00:04:23,622
+Companiile americane de AI, se spune, au dezvăluit descoperiri care afectează
+
+62
+00:04:23,662 --> 00:04:27,074
+securitatea unei părți din criptografia folosită în prezent.
+
+63
+00:04:27,773 --> 00:04:28,947
+Nu numește niciun algoritm.
+
+64
+00:04:28,987 --> 00:04:33,512
+Și adaugă că aceste progrese nu reprezintă o amenințare imediată și generalizată.
+
+65
+00:04:36,013 --> 00:04:39,136
+NSA le cere proprietarilor sistemelor de securitate națională să
+
+66
+00:04:39,176 --> 00:04:41,830
+treacă la criptografia post-cuantică. Imediat.
+
+67
+00:04:42,530 --> 00:04:46,430
+8 dintre cele mai mari companii de tehnologie susțin recomandarea într-o declarație comună.
+
+68
+00:04:47,130 --> 00:04:50,494
+În aceeași seară, ora Californiei, directorul general al Cloudflare,
+
+69
+00:04:50,534 --> 00:04:53,258
+Matthew Prince, începe să răspundă la întrebări pe X.
+
+70
+00:04:53,958 --> 00:04:57,871
+Întrebat dacă AI-ul a spart RSA, criptarea din spatele lacătului din
+
+71
+00:04:57,911 --> 00:05:01,969
+browser, răspunde: „Sunt lucruri mai rele decât atât.” Mai târziu a șters mesajul.
+
+72
+00:05:02,770 --> 00:05:04,747
+Apoi scrie: „Nu ignorați asta.
+
+73
+00:05:04,787 --> 00:05:07,980
+Da, am fost informați despre ceva. Da, e un lucru important.”
+
+74
+00:05:08,779 --> 00:05:11,272
+Întrebat ce sisteme sunt afectate, a scris:
+
+75
+00:05:11,312 --> 00:05:14,938
+„Presupuneți că orice folosește RSA sau criptografie pe curbe eliptice.”
+
+76
+00:05:15,838 --> 00:05:18,719
+Bitcoin semnează fiecare tranzacție cu curbe eliptice.
+
+77
+00:05:22,319 --> 00:05:28,668
+Joi, 3 decembrie. Bitcoin scade cu până la 14%, la aproximativ 50.800 $.
+
+78
+00:05:29,368 --> 00:05:31,663
+BitPaine, un susținător cunoscut al Bitcoin,
+
+79
+00:05:31,703 --> 00:05:34,699
+scrie că și-a vândut aproximativ jumătate din bitcoin.
+
+80
+00:05:34,739 --> 00:05:38,066
+Spune că se simte obligat moral să le spună urmăritorilor săi.
+
+81
+00:05:38,866 --> 00:05:41,048
+Câteva minute mai târziu, Hunter Beast îi răspunde.
+
+82
+00:05:41,548 --> 00:05:43,276
+Este coautor al BIP-360.
+
+83
+00:05:43,316 --> 00:05:47,768
+Propunerea scrisă tocmai pentru a proteja Bitcoin de acest tip de atac.
+
+84
+00:05:48,468 --> 00:05:51,246
+„Să fiu sincer”, scrie el. „Am vândut și eu.
+
+85
+00:05:51,286 --> 00:05:54,404
+Trăiesc din bitcoin și nu-mi pot permite volatilitatea.”
+
+86
+00:05:55,304 --> 00:05:58,580
+Două zile mai târziu, a adăugat că nu avea nicio informație secretă.
+
+87
+00:05:58,620 --> 00:06:02,555
+Piețele sunt iraționale, a scris, iar facturile lui sunt în dolari.
+
+88
+00:06:03,355 --> 00:06:06,299
+Pe blockchain, altceva începe să se miște.
+
+89
+00:06:06,339 --> 00:06:10,541
+Monede minate în primele zile ale Bitcoin. Neatinse de aproximativ 17 ani.
+
+90
+00:06:11,141 --> 00:06:15,251
+Proprietarii le mută la adrese care țin cheia publică ascunsă.
+
+91
+00:06:15,291 --> 00:06:19,681
+Aproape 3.000 de monede într-o zi, după socoteala lui Hunter Beast. „De ce acum?”, întreabă el.
+
+92
+00:06:20,481 --> 00:06:25,179
+Elon Musk postează că bitcoinul tău e în siguranță. Deocamdată. Cu un emoji care râde.
+
+93
+00:06:25,879 --> 00:06:29,450
+Michael Saylor scrie că niciun atac practic, cu AI sau cuantic, asupra
+
+94
+00:06:29,490 --> 00:06:32,586
+criptografiei Bitcoin nu a fost demonstrat public.
+
+95
+00:06:33,285 --> 00:06:36,603
+Peter Schiff întreabă cum merge acel aur digital.
+
+96
+00:06:37,503 --> 00:06:40,484
+În aceeași zi, Financial Times relatează că
+
+97
+00:06:40,524 --> 00:06:43,308
+descoperirile au venit de la OpenAI și Anthropic.
+
+98
+00:06:43,348 --> 00:06:48,734
+Și că, potrivit a două persoane familiarizate cu ele, nu au spart RSA-2048.
+
+99
+00:06:49,534 --> 00:06:52,993
+În aceeași seară, 9 dezvoltatori Bitcoin publică o declarație comună.
+
+100
+00:06:53,033 --> 00:06:55,958
+Semnăturile post-cuantice sunt acum prioritatea lor numărul unu.
+
+101
+00:07:00,158 --> 00:07:03,437
+Vineri. Bitcoin coboară sub 50.000 $.
+
+102
+00:07:04,137 --> 00:07:09,750
+Seara, ora New York-ului, scade cu aproximativ 13% în circa 35 de minute.
+
+103
+00:07:09,790 --> 00:07:10,889
+Sub 42.000 $.
+
+104
+00:07:13,189 --> 00:07:17,213
+Pariuri cu efect de levier de aproape 4 miliarde $ sunt lichidate într-o zi.
+
+105
+00:07:18,012 --> 00:07:20,058
+Sâmbătă dimineață, încă o alertă.
+
+106
+00:07:20,098 --> 00:07:25,179
+Un portofel etichetat Satoshi Nakamoto de firma de analiză Arkham mută 50 de bitcoin.
+
+107
+00:07:25,219 --> 00:07:26,610
+Prețul scade din nou.
+
+108
+00:07:27,210 --> 00:07:30,857
+Sâmbătă după-amiază, Bitcoin e sub 41.000 $.
+
+109
+00:07:30,897 --> 00:07:33,662
+Cel mai mic preț din ianuarie 2024.
+
+110
+00:07:34,461 --> 00:07:37,989
+Nu era Satoshi. Un dezvoltator a urmărit monedele până la un miner timpuriu.
+
+111
+00:07:38,029 --> 00:07:41,125
+Iar Cointelegraph a relatat că Arkham a spus că sistemul său fusese
+
+112
+00:07:41,165 --> 00:07:43,328
+spart, ca să adauge etichete false cu Satoshi.
+
+113
+00:07:44,229 --> 00:07:47,590
+În aceeași zi, analistul Willy Woo le-a spus abonaților
+
+114
+00:07:47,630 --> 00:07:49,512
+că și-a vândut 80% din bitcoin.
+
+115
+00:07:53,512 --> 00:07:55,737
+Deci ce face, de fapt, Bitcoin în privința asta?
+
+116
+00:07:56,437 --> 00:08:00,522
+BIP-360, propunerea lui Hunter Beast, adaugă un nou tip de output care
+
+117
+00:08:00,562 --> 00:08:03,552
+nu dezvăluie cheia publică până când nu e cheltuit.
+
+118
+00:08:03,592 --> 00:08:08,684
+A fost adăugată în depozitul de propuneri Bitcoin în februarie. E încă o ciornă.
+
+119
+00:08:09,484 --> 00:08:12,912
+Cei 9 dezvoltatori, printre ei unii dintre cei mai cunoscuți
+
+120
+00:08:12,952 --> 00:08:17,963
+contributori Bitcoin, au promis ciorne până la sfârșitul lui ianuarie 2027. O semnătură post-cuantică.
+
+121
+00:08:18,003 --> 00:08:20,214
+Un mod de a o folosi în scripturile Bitcoin.
+
+122
+00:08:20,254 --> 00:08:22,445
+Și cel puțin un nou tip de output.
+
+123
+00:08:23,245 --> 00:08:25,590
+Se uită la semnături bazate pe funcții hash.
+
+124
+00:08:25,630 --> 00:08:29,095
+Aceeași familie de matematică ce securizează deja mineritul Bitcoin.
+
+125
+00:08:29,795 --> 00:08:32,761
+Problema e mărimea. Semnătura de azi are 64 de bytes.
+
+126
+00:08:32,801 --> 00:08:35,623
+Cele standard bazate pe hash ajung la mii.
+
+127
+00:08:36,424 --> 00:08:40,227
+Și niciun upgrade nu poate muta singur o monedă. Proprietarul ei trebuie s-o mute.
+
+128
+00:08:41,027 --> 00:08:44,256
+După diferite estimări, între 6,5 și 7 milioane de bitcoin
+
+129
+00:08:44,296 --> 00:08:48,225
+au deja cheia publică pe blockchain. Cam o treime din toate monedele.
+
+130
+00:08:48,265 --> 00:08:51,242
+Aproximativ un milion dintre ele sunt atribuite lui Satoshi.
+
+131
+00:08:52,042 --> 00:08:54,961
+Nimeni nu știe câți dintre proprietari le vor muta vreodată.
+
+132
+00:08:55,861 --> 00:08:59,413
+Adoptarea, au scris dezvoltatorii, va depinde de utilizatorii Bitcoin.
+
+133
+00:08:59,453 --> 00:09:00,821
+Ca la orice altă propunere.
+
+134
+00:09:04,420 --> 00:09:06,429
+Deci, e și de data asta la fel?
+
+135
+00:09:07,329 --> 00:09:10,451
+Iată ce e consemnat, la data la care a fost făcut acest video.
+
+136
+00:09:11,152 --> 00:09:15,623
+Nimeni nu a arătat public o metodă de a recupera o cheie privată Bitcoin. Nici cu AI.
+
+137
+00:09:15,663 --> 00:09:17,282
+Nici cu un calculator cuantic.
+
+138
+00:09:18,082 --> 00:09:22,271
+Guvernul SUA spune că descoperirile nu sunt o amenințare imediată și generalizată.
+
+139
+00:09:22,311 --> 00:09:23,858
+Nu a spus ce sunt.
+
+140
+00:09:24,657 --> 00:09:28,866
+Soluția există pe hârtie. Încă nu există în rețea.
+
+141
+00:09:29,766 --> 00:09:33,009
+Fiecare prăbușire de până acum a fost despre încrederea în oameni.
+
+142
+00:09:33,049 --> 00:09:36,879
+Burse, guverne, fondatori. Bitcoin le-a supraviețuit tuturor.
+
+143
+00:09:37,679 --> 00:09:39,554
+Aceasta e despre încrederea în matematică.
+
+144
+00:09:39,594 --> 00:09:42,884
+Iar cei care știu cel mai mult despre noua matematică nu spun nimic.
+
+145
+00:09:43,884 --> 00:09:49,573
+Până sâmbătă, Bitcoin coborâse sub 41.000 $. Și niciun lacăt nu fusese deschis.
+
+146
+00:09:50,773 --> 00:09:53,492
+Dacă asta se schimbă, vom actualiza descrierea de mai jos.
+
+147
+00:09:54,492 --> 00:09:55,759
+Acesta este Siphon Files.
